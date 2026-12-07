@@ -88,7 +88,9 @@ def render_home(site, studies):
     rows = []
     for e in site["expertise"]:
         links = " ".join(
-            f'<a href="work/{w}.html">{esc(by_slug[w]["district"])}</a>' for w in e["work"]
+            f'<a href="work/{w}.html">{esc(by_slug[w]["district"])}</a>' if isinstance(w, str)
+            else f'<span>{esc(w["label"])}</span>'
+            for w in e["work"]
         )
         rows.append(f'''        <li class="expertise-row">
           <span class="expertise-rule" aria-hidden="true"></span>

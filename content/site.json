@@ -1,5 +1,5 @@
 {
-  "_note": "Site-wide settings. Leave email or linkedin null until verified; the build shows a labeled placeholder and --release refuses to build.",
+  "_note": "Site-wide settings. Leave email or linkedin null until verified; the build shows a labeled placeholder and --release refuses to build. Expertise 'work' items: a case-study slug renders as a link; {\"label\": ...} renders as plain text for work without a case page.",
   "year": 2026,
   "email": "jaime@storefrontmastery.com",
   "linkedin": "https://linkedin.com/in/izurietavarea",
@@ -30,11 +30,23 @@
       ]
     },
     {
-      "title": "Design and regulatory advisory",
-      "summary": "Aligning physical interventions and regulatory frameworks with commercial objectives.",
+      "title": "Design guidelines and regulatory advisory",
+      "summary": "Writing the design guidelines and code recommendations that decide what a district's storefronts and signs can become, and helping staff apply them.",
       "work": [
         "perth-amboy",
-        "merced"
+        {
+          "label": "Panama City, Florida"
+        }
+      ]
+    },
+    {
+      "title": "Storefront upgrade program design",
+      "summary": "Designing the whole program that turns grant money into storefront changes: how businesses enter, how storefronts are assessed, and how designs reach owners and contractors.",
+      "work": [
+        "merced",
+        {
+          "label": "Kearny, New Jersey"
+        }
       ]
     },
     {

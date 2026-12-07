@@ -995,6 +995,7 @@ a.ring-btn { text-decoration: none; }
   transition: border-color 180ms ease;
 }
 .expertise-evidence a:hover { border-bottom-color: var(--accent); }
+.expertise-evidence span:not(.micro-label) { font-size: 14px; line-height: 17px; color: var(--muted-alt); padding-bottom: 3px; }
 
 /* Case pages */
 .case-hero { min-height: 0; padding-bottom: 96px; }
