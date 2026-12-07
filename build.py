@@ -244,6 +244,13 @@ def render_section(site, studies, data):
     )
 
 
+def section_links(links):
+    if not links:
+        return ""
+    ls = "".join(f'<a href="{esc(u)}">{esc(label)}</a>' for label, u in links)
+    return f'<div class="expertise-evidence">{ls}</div>'
+
+
 def render_case(site, studies, i):
     s = studies[i]
     n = len(studies)
@@ -272,6 +279,7 @@ def render_case(site, studies, i):
             <span class="micro-label evidence-tag">Evidence: <b>{esc(sec["tag"])}</b></span>
             {paras}
             {pending_box(sec.get("pending", []))}
+            {section_links(sec.get("links", []))}
           </div>
           {wide_fig}
         </li>''')

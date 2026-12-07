@@ -125,7 +125,7 @@
       ],
       "place": "Downtown Merced, California",
       "discipline": "Storefront upgrade program design",
-      "summary": "United Way of Merced County wanted to fund storefront upgrades downtown. I designed the program: who runs it, who qualifies, what the money buys, how the work gets built and how the investment is protected for three years. The pilot storefront is built, and the friction it met produced a new tool.",
+      "summary": "United Way of Merced County wanted to fund storefront upgrades downtown. I designed the program: who runs it, who qualifies, what the money buys, how the work gets built and how the investment is protected for three years. The pilot storefront is built.",
       "card": "The design of a downtown storefront upgrade program: roles, eligibility, funding terms, a three-year maintenance commitment and a mentorship accelerator. Its pilot, Lover's Deli, is built.",
       "meta": [
         [
@@ -141,11 +141,6 @@
         [
           "Pilot",
           "Lover's Deli, built, with a ribbon cutting",
-          null
-        ],
-        [
-          "Also produced",
-          "Two field apps: the Storefront Performance Scorecard and Corridor Vital Signs",
           null
         ]
       ],
@@ -198,7 +193,7 @@
           "tag": "Documented",
           "body": [
             "Lover's Deli was the first business through the program. The owner rejected my first design, which replaced his hand-painted wordmark. The revised design kept it, and the storefront is now built: the original wordmark, a green and white striped awning, a checkerboard tile base and a round blade sign.",
-            "The friction in that first conversation changed how the program starts for every business after it."
+            "The friction in that first conversation changed how the program starts: owners now rate their own storefront before any design work. That step later grew into two field apps."
           ],
           "image": {
             "base": "lovers-deli-before-after",
@@ -209,18 +204,129 @@
             "wide": true,
             "alt": "Lover's Deli side by side: the storefront before the program, and the finished storefront with its hand-painted wordmark, green and white striped awning and checkerboard tile base.",
             "caption": "Lover's Deli before the program, and after."
+          },
+          "links": [
+            [
+              "How the friction became two field apps",
+              "field-apps.html"
+            ]
+          ]
+        },
+        {
+          "title": "What changed",
+          "tag": "Documented",
+          "body": [
+            "The pilot storefront is built. The owners, their staff and local officials marked the opening with a ribbon cutting.",
+            "The program moved on to a second group of businesses in October 2026, with owners rating their storefronts before design begins."
+          ],
+          "image": {
+            "base": "lovers-deli-ribbon-cutting",
+            "sizes": [
+              600,
+              768
+            ],
+            "alt": "The Lover's Deli team, holding a certificate, with local officials in front of the finished storefront at the ribbon cutting."
           }
         },
         {
-          "id": "from-friction-to-an-app",
-          "title": "From friction to two apps",
+          "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "An owner who meets a consultant through a finished proposal hears, in effect: who are you, and why are you telling me my awning needs changing? Every recommendation then has to win an argument. I treated that as a design problem and changed the first question.",
-            "Before any design work, owners now rate their own storefront with me on a one-page scorecard: five dimensions scored 1 to 5, out of 25, and every element marked keep, open to change or replace. Anything marked keep stays out of the recommendations. The conversation starts from: my awning needs changing, how do we fix this?",
-            "The scorecard then became the first of two field apps, the Storefront Performance Scorecard. It scores a storefront line by line across five vital signs, puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work.",
-            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so a program can fund fixes that help many storefronts at once.",
-            "The second app, Corridor Vital Signs, takes the same idea up one scale. It reads a whole commercial corridor on five dimensions and twenty indicators, and labels every score by the evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied. Storefront and corridor scores stay separate, because they answer different questions."
+            "The program described here is the design I delivered to United Way of Merced County, which administers the program. I do not claim that every element runs as I designed it. The pilot storefront is documented in photographs. I do not claim sales or foot traffic results."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "District plans often end with a recommendation to start a storefront program. This is the next step: a program designed so the money lands on the right businesses, changes whole blocks and stays maintained."
+          ]
+        }
+      ],
+      "district": "Downtown Merced, California",
+      "featured": true,
+      "frame_partial": "merced-program-map.html",
+      "frame_status": "Program design, delivered"
+    },
+    {
+      "slug": "field-apps",
+      "featured": false,
+      "title_lines": [
+        "Two field",
+        "apps"
+      ],
+      "place": "Storefront Performance Scorecard and Corridor Vital Signs",
+      "district": "Field apps: Storefront Performance Scorecard and Corridor Vital Signs",
+      "discipline": "Applied technology",
+      "summary": "A design proposal met resistance from a business owner in Merced. Instead of arguing the design, I changed the first question the owner is asked. That change became a paper scorecard, then two field apps: one that scores a storefront and one that reads a whole corridor.",
+      "card": "Two field apps that grew out of one stalled conversation: a storefront scorecard owners help complete, and a corridor reading a downtown manager can compare across a district.",
+      "meta": [
+        [
+          "Origin",
+          "The Downtown Merced storefront program, 2026",
+          null
+        ],
+        [
+          "Built",
+          "Storefront Performance Scorecard and Corridor Vital Signs",
+          null
+        ],
+        [
+          "For",
+          "Downtown organizations, program managers and business owners",
+          null
+        ],
+        [
+          "Evidence",
+          "The paper scorecard and a sample report",
+          null
+        ]
+      ],
+      "frame": "The paper scorecard owners filled in with me, and the first page of a report from the app, shown with sample data.",
+      "image": {
+        "base": "scorecard-pdf-to-app",
+        "sizes": [
+          1200,
+          2400
+        ],
+        "alt": "Left: the one-page Storefront Performance Scorecard owners filled in with Jaime. Right: the first page of a report from the Scorecard app, with an overall score of 50 of 100 and five vital signs rated healthy, watch or critical.",
+        "label": "From paper to app"
+      },
+      "sections": [
+        {
+          "title": "Context",
+          "tag": "Documented",
+          "body": [
+            "In 2026 I designed a storefront upgrade program for United Way of Merced County and served as its design consultant. The first business through it, Lover's Deli, rejected my first design. The storefront got built, but the conversation that got it there is what this case is about."
+          ],
+          "links": [
+            [
+              "The program: Downtown Merced",
+              "merced.html"
+            ]
+          ]
+        },
+        {
+          "title": "The problem",
+          "tag": "Observed",
+          "body": [
+            "The design was not the real problem. The order of the conversation was. An owner who meets a consultant through a finished proposal hears, in effect: who are you, and why are you telling me my awning needs changing? Every recommendation then has to win an argument.",
+            "When owners have already looked hard at their own storefront, the conversation starts somewhere else: my awning needs changing, how do we fix this?"
+          ]
+        },
+        {
+          "title": "Changing the question",
+          "tag": "Documented",
+          "body": [
+            "Before any design work, owners now rate their own storefront with me on a one-page scorecard: five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, each scored 1 to 5, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
+            "Rating the storefront together moves the conversation from defending a proposal to fixing a problem the owner has already named."
+          ]
+        },
+        {
+          "title": "Storefront Performance Scorecard",
+          "tag": "Documented",
+          "body": [
+            "The paper scorecard became the first app. It scores a storefront line by line across five vital signs (upper facade, sign, windows, entrance funnel and lighting), puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work."
           ],
           "viewers": [
             {
@@ -256,41 +362,36 @@
           ]
         },
         {
-          "title": "What changed",
+          "title": "Corridor Vital Signs",
           "tag": "Documented",
           "body": [
-            "The pilot storefront is built. The owners, their staff and local officials marked the opening with a ribbon cutting.",
-            "The program moved on to a second group of businesses in October 2026, with owners rating their storefronts before design begins."
-          ],
-          "image": {
-            "base": "lovers-deli-ribbon-cutting",
-            "sizes": [
-              600,
-              768
-            ],
-            "alt": "The Lover's Deli team, holding a certificate, with local officials in front of the finished storefront at the ribbon cutting."
-          }
+            "The second app takes the same idea up one scale. It reads a whole commercial corridor on five dimensions and twenty indicators, and labels every score by the evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.",
+            "Storefront and corridor scores stay separate, because they answer different questions at different scales."
+          ]
+        },
+        {
+          "title": "What it gives a downtown manager",
+          "tag": "Documented",
+          "body": [
+            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so a program can fund fixes that help many storefronts at once instead of one at a time.",
+            "The corridor reading puts those storefronts in context: what the street as a whole is doing well, and where it loses people."
+          ]
         },
         {
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "The program described here is the design I delivered to United Way of Merced County, which administers the program. I do not claim that every element runs as I designed it. The pilot storefront is documented in photographs. I do not claim sales or foot traffic results."
+            "The paper scorecard and the app's report format are shown here, the report with sample data. I do not claim measured business outcomes from either app."
           ]
         },
         {
           "title": "Relevance to advisory teams",
           "tag": "Inferred",
           "body": [
-            "District plans often end with a recommendation to start a storefront program. This is the next step: a program designed so the money lands on the right businesses, changes whole blocks and stays maintained.",
-            "And when a program stalls in the conversation between the expert and the owner, I treat the friction as a design problem, change the process, and build the tools the next engagement can use."
+            "Most implementation programs fail in the conversation between the expert and the person who has to say yes. When a project stalls there, I treat the friction as a design problem, change the process, and build the tools the next engagement can use."
           ]
         }
-      ],
-      "district": "Downtown Merced, California",
-      "featured": true,
-      "frame_partial": "merced-program-map.html",
-      "frame_status": "Program design, delivered"
+      ]
     },
     {
       "slug": "kearny",

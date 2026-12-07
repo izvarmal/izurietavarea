@@ -50,11 +50,7 @@
       "title": "Visual communication and applied technology",
       "summary": "Making complex findings accessible, using AI-assisted workflows where they demonstrably improve the work.",
       "work": [
-        {
-          "slug": "merced",
-          "anchor": "from-friction-to-an-app",
-          "label": "Downtown Merced, California: from friction to two scoring apps"
-        }
+        "field-apps"
       ]
     }
   ]
