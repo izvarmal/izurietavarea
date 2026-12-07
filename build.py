@@ -53,7 +53,7 @@ def contact_items(site):
 
 def work_items(studies, prefix):
     return "\n".join(
-        f'          <li><a href="{prefix}{s["slug"]}.html">{esc(s["place"])}</a></li>' for s in studies
+        f'          <li><a href="{prefix}{s["slug"]}.html">{esc(s["district"])}</a></li>' for s in studies
     )
 
 
@@ -78,7 +78,7 @@ def render_home(site, studies):
         cells.append(f'''        <a href="work/{s["slug"]}.html" class="work-cell">
           <div class="work-cell-top">
             <span class="micro-label">Where</span>
-            <span class="work-place">{esc(s["place"])}</span>
+            <span class="work-place">{esc(s["district"])}</span>
           </div>
           <div class="work-cell-bottom">
             <span class="micro-label">{esc(s["discipline"])}</span>
@@ -88,7 +88,7 @@ def render_home(site, studies):
     rows = []
     for e in site["expertise"]:
         links = " ".join(
-            f'<a href="work/{w}.html">{esc(by_slug[w]["place"])}</a>' for w in e["work"]
+            f'<a href="work/{w}.html">{esc(by_slug[w]["district"])}</a>' for w in e["work"]
         )
         rows.append(f'''        <li class="expertise-row">
           <span class="expertise-rule" aria-hidden="true"></span>
@@ -137,8 +137,8 @@ def render_case(site, studies, i):
         discipline=esc(s["discipline"]), summary=esc(s["summary"]),
         meta_items="\n".join(meta), frame=esc(s["frame"]), place=esc(s["place"]),
         sections="\n".join(secs),
-        prev_href=f'{prev_s["slug"]}.html', prev_place=esc(prev_s["place"]),
-        next_href=f'{next_s["slug"]}.html', next_place=esc(next_s["place"]),
+        prev_href=f'{prev_s["slug"]}.html', prev_place=esc(prev_s["district"]),
+        next_href=f'{next_s["slug"]}.html', next_place=esc(next_s["district"]),
     )
     return page(
         dict(title=esc(f'{s["place"]}: {s["discipline"]} | Jaime Izurieta'),

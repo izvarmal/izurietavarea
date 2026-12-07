@@ -95,7 +95,8 @@
             "Many district strategies stall at the point where individual business owners have to do something. This is the part of an engagement I can carry: talking with owners in their own terms, giving them changes they can make this season, and keeping them engaged long enough for a program to take hold."
           ]
         }
-      ]
+      ],
+      "district": "Downtown Grand Rapids, Michigan"
     },
     {
       "slug": "merced",
@@ -114,8 +115,8 @@
           null
         ],
         [
-          "Business",
-          "Lover's Deli, downtown Merced",
+          "District",
+          "Downtown Merced; Lover's Deli was the program's pilot",
           null
         ],
         [
@@ -191,7 +192,8 @@
             "Most implementation programs fail in the conversation between the expert and the person who has to say yes. This case shows what I do when a project stalls there: I treat the friction as a design problem, change the process, and turn the change into a tool the next engagement can use."
           ]
         }
-      ]
+      ],
+      "district": "Downtown Merced, California"
     },
     {
       "slug": "perth-amboy",
@@ -279,7 +281,8 @@
             "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code the way a designer and a merchant would, then help staff apply it one application at a time. That is the contribution here."
           ]
         }
-      ]
+      ],
+      "district": "Downtown Perth Amboy, New Jersey"
     },
     {
       "slug": "idea-factory",
@@ -372,7 +375,8 @@
             "The method fits at the front of a larger engagement: a short field immersion that gives the team a grounded read of the district, the businesses and the organization before the expensive work starts."
           ]
         }
-      ]
+      ],
+      "district": "Five downtowns, four states"
     }
   ]
 }
