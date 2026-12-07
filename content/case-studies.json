@@ -258,8 +258,8 @@
       "place": "Storefront Performance Scorecard and Corridor Vital Signs",
       "district": "Two field apps: Scorecard and Corridor Vital Signs",
       "discipline": "Applied technology",
-      "summary": "A design proposal met resistance from a business owner in Merced. Instead of arguing the design, I changed the first question the owner is asked. That change became a paper scorecard, then two field apps: one that scores a storefront and one that reads a whole corridor.",
-      "card": "Two field apps that grew out of one stalled conversation: a storefront scorecard owners help complete, and a corridor reading a downtown manager can compare across a district.",
+      "summary": "In Merced, business owners met my storefront proposals with one question: who are you, and why are you telling me my awning needs changing? A paper scorecard that owners fill in themselves changed it to: my awning needs changing, how do we fix it? The Storefront Performance Scorecard app is the technical evolution of that paper scorecard, and Corridor Vital Signs carries the same approach to a whole corridor.",
+      "card": "A paper scorecard that owners fill in themselves, and the two field apps it became: one scores a storefront, the other reads a whole corridor.",
       "meta": [
         [
           "Origin",
@@ -288,7 +288,7 @@
           "title": "Context",
           "tag": "Documented",
           "body": [
-            "In 2026 I designed a storefront upgrade program for United Way of Merced County and served as its design consultant. The first business through it, Lover's Deli, rejected my first design. The storefront got built, but the conversation that got it there is what this case is about."
+            "In 2026 I designed a storefront upgrade program for United Way of Merced County and served as its design consultant. Lover's Deli, the first business through it, rejected my first design."
           ],
           "links": [
             [
@@ -298,19 +298,19 @@
           ]
         },
         {
-          "title": "The problem",
+          "title": "The owner's question",
           "tag": "Observed",
           "body": [
-            "The design was not the real problem. The order of the conversation was. An owner who meets a consultant through a finished proposal hears, in effect: who are you, and why are you telling me my awning needs changing? Every recommendation then has to win an argument.",
-            "When owners have already looked hard at their own storefront, the conversation starts somewhere else: my awning needs changing, how do we fix this?"
+            "When an owner's first contact with the program is a finished proposal, the owner's question is: who are you, and why are you telling me my awning needs changing?",
+            "Every recommendation then has to win an argument against that question, however good the design is."
           ]
         },
         {
-          "title": "Changing the question",
+          "title": "The tool that shifts the question",
           "tag": "Documented",
           "body": [
-            "Before any design work, owners now rate their own storefront with me on a one-page scorecard: five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, each scored 1 to 5, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
-            "Rating the storefront together moves the conversation from defending a proposal to fixing a problem the owner has already named."
+            "Before any design work, owners now fill in a one-page scorecard themselves. It rates the storefront from 1 to 5 on five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
+            "Once owners have scored their own storefront, the question becomes theirs: my awning needs changing, how do we fix it? The design conversation starts from a problem the owner has already named."
           ],
           "image": {
             "base": "scorecard-pdf-to-app",
@@ -327,7 +327,7 @@
           "title": "Storefront Performance Scorecard",
           "tag": "Documented",
           "body": [
-            "The paper scorecard became the first app. It scores a storefront line by line across five vital signs (upper facade, sign, windows, entrance funnel and lighting), puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work."
+            "The app is the technical evolution of the paper scorecard. It replaces five 1-to-5 scores with line-by-line scoring across five vital signs (upper facade, sign, windows, entrance funnel and lighting), ranks the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work."
           ],
           "viewers": [
             {
@@ -366,7 +366,7 @@
           "title": "Corridor Vital Signs",
           "tag": "Documented",
           "body": [
-            "The second app takes the same idea up one scale. It reads a whole commercial corridor on five dimensions and twenty indicators, and labels every score by the evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.",
+            "The second app carries the same approach to a whole commercial corridor. It reads the corridor on five dimensions and twenty indicators, and labels every score by the evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.",
             "Storefront and corridor scores stay separate, because they answer different questions at different scales."
           ]
         },
@@ -389,7 +389,7 @@
           "title": "Relevance to advisory teams",
           "tag": "Inferred",
           "body": [
-            "Most implementation programs fail in the conversation between the expert and the person who has to say yes. When a project stalls there, I treat the friction as a design problem, change the process, and build the tools the next engagement can use."
+            "Most implementation programs stall in the conversation between the expert and the person who has to say yes. When that happens, I look for the question behind the resistance, design a tool that changes it, and then build the tool so it scales."
           ]
         }
       ],
