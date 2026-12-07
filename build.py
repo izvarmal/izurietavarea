@@ -123,7 +123,14 @@ def render_section(site, studies, data):
     rows = []
     for r in data["rows"]:
         parts = [f'<span class="micro-label">{esc(r["label"])}</span>']
+        wide_parts = []
         parts += [f'<p class="expertise-summary">{esc(t)}</p>' for t in r.get("body", [])]
+        if r.get("image"):
+            im = r["image"]
+            srcset = ", ".join(f'assets/img/{im["base"]}-{w}.jpg {w}w' for w in im["sizes"])
+            cls = "row-figure wide expertise-content" if im.get("wide") else "row-figure"
+            (wide_parts if im.get("wide") else parts).append(f'<figure class="{cls}"><img src="assets/img/{im["base"]}-{im["sizes"][0]}.jpg" srcset="{srcset}" '
+                         f'sizes="{"(max-width: 1000px) 100vw, 960px" if im.get("wide") else "220px"}" alt="{esc(im["alt"])}" loading="lazy" decoding="async"></figure>')
         if r.get("pyramid"):
             n = len(r["pyramid"])
             items = "".join(
@@ -141,6 +148,7 @@ def render_section(site, studies, data):
           <div class="expertise-summary-wrap expertise-content">
             {"".join(parts)}
           </div>
+          {"".join(wide_parts)}
         </li>''')
     f = data["frame"]
     fb = frame_body({"image": f["image"], "caption": f["caption"], "frame": f["caption"]}, prefix="")

@@ -1058,3 +1058,9 @@ a.ring-btn { text-decoration: none; }
   .site-nav { flex-wrap: wrap; gap: 0 16px; }
   .site-nav a { font-size: 13px; }
 }
+
+/* Images inside framework and writing rows */
+.row-figure { margin-top: 22px; }
+.row-figure img { display: block; width: 100%; max-width: 220px; height: auto; border: 1px solid var(--rule); }
+.row-figure.wide { grid-column: 1 / -1; margin-top: 40px; }
+.row-figure.wide img { max-width: 960px; margin: 0 auto; }

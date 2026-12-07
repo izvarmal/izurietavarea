@@ -7,7 +7,7 @@
     "Writing"
   ],
   "role_title": "Books, essays and opinion",
-  "role_desc": "I write to work out what the field work is telling me, and to give owners and district managers tools they can use without hiring anyone. I write in English and Spanish.",
+  "role_desc": "I write to work out what the field work is telling me, and to give owners and district managers tools they can use without hiring anyone.",
   "frame": {
     "image": {
       "base": "perfect-sign-cover",
@@ -39,7 +39,7 @@
     },
     {
       "title": "Main Street Mavericks",
-      "label": "Book, 2024",
+      "label": "Book, Storyfront Publishing, 2024",
       "body": [
         "Innovation, leadership and a bright future for Main Street businesses. The book looks at local businesses through product, value proposition and operations, and proposes a collaborative path in which the strongest businesses lift the rest of the street. Its taxonomy of Main Street businesses still informs how I read a district."
       ],
@@ -92,13 +92,6 @@
       "label": "Editor and contributor",
       "body": [
         "I edit and write for Southern Urbanism Magazine, including its America 250 essay series."
-      ]
-    },
-    {
-      "title": "Opinion in Spanish",
-      "label": "Columnist, El Expreso, Ecuador",
-      "body": [
-        "Until 2026 I wrote an opinion column for the Ecuadorian newspaper El Expreso, in Spanish, on cities, economics and public life."
       ]
     }
   ]
