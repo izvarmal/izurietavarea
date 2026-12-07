@@ -278,20 +278,11 @@
         ],
         [
           "Evidence",
-          "The paper scorecard and a sample report",
+          "A walkthrough video, the paper scorecard and a sample report",
           null
         ]
       ],
-      "frame": "The paper scorecard owners filled in with me, and the first page of a report from the app, shown with sample data.",
-      "image": {
-        "base": "scorecard-pdf-to-app",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "Left: the one-page Storefront Performance Scorecard owners filled in with Jaime. Right: the first page of a report from the Scorecard app, with an overall score of 50 of 100 and five vital signs rated healthy, watch or critical.",
-        "label": "From paper to app"
-      },
+      "frame": "Corridor Vital Signs walkthrough video.",
       "sections": [
         {
           "title": "Context",
@@ -320,7 +311,17 @@
           "body": [
             "Before any design work, owners now rate their own storefront with me on a one-page scorecard: five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, each scored 1 to 5, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
             "Rating the storefront together moves the conversation from defending a proposal to fixing a problem the owner has already named."
-          ]
+          ],
+          "image": {
+            "base": "scorecard-pdf-to-app",
+            "sizes": [
+              1200,
+              2400
+            ],
+            "alt": "Left: the one-page Storefront Performance Scorecard owners filled in with Jaime. Right: the first page of a report from the Scorecard app, with an overall score of 50 of 100 and five vital signs rated healthy, watch or critical.",
+            "caption": "Left: the paper scorecard owners filled in with me. Right: the first page of a report from the app, shown with sample data.",
+            "wide": true
+          }
         },
         {
           "title": "Storefront Performance Scorecard",
@@ -391,7 +392,16 @@
             "Most implementation programs fail in the conversation between the expert and the person who has to say yes. When a project stalls there, I treat the friction as a design problem, change the process, and build the tools the next engagement can use."
           ]
         }
-      ]
+      ],
+      "video": {
+        "src": "corridor-vital-signs.mp4",
+        "poster": "corridor-vital-signs-poster.jpg",
+        "width": 720,
+        "height": 900,
+        "alt": "Corridor Vital Signs walkthrough: count the corridor, rate every storefront from a phone, and the scorecard fills itself into a report.",
+        "caption": "Corridor Vital Signs, in 41 seconds: count the corridor, rate every storefront on a phone, and the report builds itself."
+      },
+      "frame_status": "Walkthrough video, 41 seconds"
     },
     {
       "slug": "kearny",

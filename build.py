@@ -154,6 +154,12 @@ def dims(base, w):
 def frame_body(s, prefix="../"):
     if s.get("frame_partial"):
         return (T / "partials" / s["frame_partial"]).read_text()
+    if s.get("video"):
+        v = s["video"]
+        return (f'<figure class="frame-figure frame-video"><video controls playsinline preload="metadata" '
+                f'poster="{prefix}assets/video/{v["poster"]}" width="{v["width"]}" height="{v["height"]}" aria-label="{esc(v["alt"])}">'
+                f'<source src="{prefix}assets/video/{v["src"]}" type="video/mp4"></video>'
+                f'<figcaption class="frame-label">{esc(v["caption"])}</figcaption></figure>')
     img = s.get("image")
     if not img:
         return (f'<div class="frame-center-note"><p>{esc(s["frame"])}</p>'
