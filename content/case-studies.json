@@ -193,6 +193,26 @@
           }
         },
         {
+          "title": "From a PDF to an app",
+          "tag": "Documented",
+          "body": [
+            "The self-assessment started as a one-page PDF that I filled in with each owner. It scores the storefront from 1 to 5 on five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
+            "Rating the storefront together is what moved the conversation from defending a proposal to fixing a problem the owner had already named.",
+            "The PDF then became the Storefront Performance Scorecard app. It scores the storefront line by line across five vital signs (upper facade, sign, windows, entrance funnel and lighting), puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work.",
+            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so the program can fund solutions that fix many storefronts at once instead of one at a time."
+          ],
+          "image": {
+            "base": "scorecard-pdf-to-app",
+            "sizes": [
+              1200,
+              2400
+            ],
+            "alt": "Left: the one-page Storefront Performance Scorecard that owners filled in with Jaime, scoring Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution from 1 to 5, out of 25. Right: the first page of a report from the Scorecard app, with an overall score of 50 of 100 and five vital signs rated healthy, watch or critical.",
+            "caption": "Left: the paper scorecard owners filled in with me. Right: the first page of a report from the app, shown with sample data.",
+            "wide": true
+          }
+        },
+        {
           "title": "What was delivered",
           "tag": "Documented",
           "body": [

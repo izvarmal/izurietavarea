@@ -59,15 +59,24 @@
       "title": "Storefront Performance Scorecard",
       "label": "Field app, storefront level",
       "body": [
-        "Scores a storefront from 1 to 5 on five dimensions: Legibility, Invitation, Condition and Care, Brand Coherence, and District Contribution, for a total out of 25. The owner's own rating comes first, which is the step that changed how design conversations start.",
-        "It produces a report with practical priorities. It is built to open a conversation with the operator."
+        "It began as a one-page PDF that owners filled in with me, scoring their storefront from 1 to 5 on Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, out of 25. The owner's own rating comes first, which is the step that changed how design conversations start.",
+        "The app version scores each storefront line by line across five vital signs, ranks what to fix first, and produces a report with a palette, a concept budget and a verification checklist. Scored in batches, storefronts can be compared across a district, which shows the problems they share."
       ],
       "links": [
         [
           "How the self-rating started: Lover's Deli",
           "work/merced.html"
         ]
-      ]
+      ],
+      "image": {
+        "base": "scorecard-pdf-to-app",
+        "sizes": [
+          1200,
+          2400
+        ],
+        "alt": "The paper Storefront Performance Scorecard beside the first page of a report from the Scorecard app, shown with sample data.",
+        "wide": true
+      }
     },
     {
       "title": "Corridor Vital Signs",
