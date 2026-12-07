@@ -44,10 +44,18 @@ def seo(html, path):
     return html.replace(marker.strip(), tags).replace('content="summary"', 'content="summary_large_image"')
 
 
+def asset_version(name):
+    """Short content hash, appended to asset URLs so browsers never use a stale copy."""
+    import hashlib
+    return hashlib.sha1((ROOT / "src" / "assets" / name).read_bytes()).hexdigest()[:10]
+
+
 def page(head_kw, body, footer_kw):
     head = (T / "_head.html").read_text()
     foot = (T / "_footer.html").read_text()
     # fill head and footer separately so body slots are not touched twice
+    head_kw = dict(head_kw, css_v=asset_version("site.css"))
+    footer_kw = dict(footer_kw, js_v=asset_version("site.js"))
     return fill(head, **head_kw) + "\n" + body + "\n" + fill(foot, **footer_kw)
 
 
@@ -120,7 +128,7 @@ def render_home(site, studies):
     return page(
         dict(title=esc(site["home_title"]), description=esc(site["home_description"]), og_type="website", root="", home=""),
         body,
-        dict(contact_items=contact_items(site), email=esc(site["email"]), work_items=work_items(studies, "work/"), year=site["year"], root=""),
+        dict(contact_items=contact_items(site), email=esc(site["email"]), work_map=(T / "partials" / "work-map.svg").read_text(), work_items=work_items(studies, "work/"), year=site["year"], root=""),
     )
 
 
@@ -253,7 +261,7 @@ def render_section(site, studies, data):
     return page(
         dict(title=esc(data["title"]), description=esc(data["description"]), og_type="website", root="", home="index.html"),
         body,
-        dict(contact_items=contact_items(site), email=esc(site["email"]), work_items=work_items(studies, "work/"), year=site["year"], root=""),
+        dict(contact_items=contact_items(site), email=esc(site["email"]), work_map=(T / "partials" / "work-map.svg").read_text(), work_items=work_items(studies, "work/"), year=site["year"], root=""),
     )
 
 
@@ -311,7 +319,7 @@ def render_case(site, studies, i):
         dict(title=esc(f'{s["place"]}: {s["discipline"]} | Jaime Izurieta'),
              description=esc(s["summary"]), og_type="article", root="../", home="../index.html"),
         body,
-        dict(contact_items=contact_items(site), email=esc(site["email"]), work_items=work_items(studies, ""), year=site["year"], root="../"),
+        dict(contact_items=contact_items(site), email=esc(site["email"]), work_map=(T / "partials" / "work-map.svg").read_text(), work_items=work_items(studies, ""), year=site["year"], root="../"),
     )
 
 
@@ -338,6 +346,7 @@ def check_links(out):
             if re.match(r"^(https?:|mailto:|tel:)", r):
                 continue
             path, _, frag = r.partition("#")
+            path = path.partition("?")[0]
             target = (f.parent / path).resolve() if path else f
             if not target.exists():
                 errors.append(f"{f.relative_to(out.resolve())}: missing {r}")

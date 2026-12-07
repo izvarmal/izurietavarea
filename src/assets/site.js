@@ -160,16 +160,15 @@
   });
 })();
 
-// Contact dialog: "Discuss a collaboration" opens a short form that is emailed to Jaime
+// Contact form at the end of every page: emailed to Jaime through FormSubmit
 (function () {
-  var dlg = document.getElementById('contact-dialog');
-  if (!dlg || typeof dlg.showModal !== 'function') return; // without <dialog> support the link falls back to the footer contact
-  var form = dlg.querySelector('form');
+  var section = document.getElementById('contact');
+  if (!section) return;
+  var form = section.querySelector('.contact-form');
   var send = form.querySelector('.contact-send');
   var summary = form.querySelector('.contact-error-summary');
-  var toast = document.querySelector('.contact-toast');
+  var thanks = section.querySelector('.contact-thanks');
   var ENDPOINT = 'https://formsubmit.co/ajax/jaime@storefrontmastery.com';
-  var opener = null;
   var fields = {
     name: function (v) { return v.trim().length > 0; },
     email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); },
@@ -186,20 +185,12 @@
     el.addEventListener('blur', function () { if (el.value || el.getAttribute('aria-invalid')) check(el); });
     el.addEventListener('input', function () { if (el.getAttribute('aria-invalid') === 'true') check(el); });
   });
-  document.querySelectorAll('[data-open-contact]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      opener = a;
-      summary.hidden = true;
-      dlg.showModal();
-      form.elements.name.focus();
+  // "Discuss a collaboration" and the menu's Contact land on the form, ready to type
+  document.querySelectorAll('a[href="#contact"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      setTimeout(function () { form.elements.name.focus({ preventScroll: true }); }, 450);
     });
   });
-  dlg.querySelectorAll('[data-close-contact]').forEach(function (b) {
-    b.addEventListener('click', function () { dlg.close(); });
-  });
-  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-  dlg.addEventListener('close', function () { if (opener) opener.focus(); });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var bad = Object.keys(fields).filter(function (n) { return !check(form.elements[n]); });
@@ -213,9 +204,9 @@
       summary.focus();
       return;
     }
-    if (form.elements._honey.value) { dlg.close(); return; }
+    if (form.elements._honey.value) { form.hidden = true; thanks.hidden = false; return; }
     send.disabled = true;
-    send.textContent = 'Sending…';
+    send.textContent = 'Sending\u2026';
     fetch(ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
@@ -231,13 +222,12 @@
     }).then(function (r) {
       if (!r.ok) throw new Error('send failed');
       return r.json();
-    }).then(function (j) {
-      if (j && (j.success === false || j.success === 'false')) throw new Error('send failed');
+    }).then(function (res) {
+      if (res && (res.success === false || res.success === 'false')) throw new Error('send failed');
       form.reset();
-      Object.keys(fields).forEach(function (n) { form.elements[n].removeAttribute('aria-invalid'); });
-      dlg.close();
-      toast.hidden = false;
-      setTimeout(function () { toast.hidden = true; }, 4000);
+      form.hidden = true;
+      thanks.hidden = false;
+      thanks.focus();
     }).catch(function () {
       summary.innerHTML = 'The note could not be sent. Please try again, or email <a href="mailto:jaime@storefrontmastery.com">jaime@storefrontmastery.com</a>. What you wrote is still here.';
       summary.hidden = false;
