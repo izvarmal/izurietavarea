@@ -145,7 +145,7 @@
         ],
         [
           "Also produced",
-          "The Storefront Performance Scorecard app",
+          "Two field apps: the Storefront Performance Scorecard and Corridor Vital Signs",
           null
         ]
       ],
@@ -213,13 +213,14 @@
         },
         {
           "id": "from-friction-to-an-app",
-          "title": "From friction to an app",
+          "title": "From friction to two apps",
           "tag": "Documented",
           "body": [
             "An owner who meets a consultant through a finished proposal hears, in effect: who are you, and why are you telling me my awning needs changing? Every recommendation then has to win an argument. I treated that as a design problem and changed the first question.",
             "Before any design work, owners now rate their own storefront with me on a one-page scorecard: five dimensions scored 1 to 5, out of 25, and every element marked keep, open to change or replace. Anything marked keep stays out of the recommendations. The conversation starts from: my awning needs changing, how do we fix this?",
-            "The scorecard then became the Storefront Performance Scorecard app. It scores a storefront line by line across five vital signs, puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work.",
-            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so a program can fund fixes that help many storefronts at once."
+            "The scorecard then became the first of two field apps, the Storefront Performance Scorecard. It scores a storefront line by line across five vital signs, puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work.",
+            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so a program can fund fixes that help many storefronts at once.",
+            "The second app, Corridor Vital Signs, takes the same idea up one scale. It reads a whole commercial corridor on five dimensions and twenty indicators, and labels every score by the evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied. Storefront and corridor scores stay separate, because they answer different questions."
           ],
           "viewers": [
             {
@@ -282,7 +283,7 @@
           "tag": "Inferred",
           "body": [
             "District plans often end with a recommendation to start a storefront program. This is the next step: a program designed so the money lands on the right businesses, changes whole blocks and stays maintained.",
-            "And when a program stalls in the conversation between the expert and the owner, I treat the friction as a design problem, change the process, and build the tool the next engagement can use."
+            "And when a program stalls in the conversation between the expert and the owner, I treat the friction as a design problem, change the process, and build the tools the next engagement can use."
           ]
         }
       ],
