@@ -250,13 +250,13 @@
     },
     {
       "slug": "field-apps",
-      "featured": false,
+      "featured": true,
       "title_lines": [
         "Two field",
         "apps"
       ],
       "place": "Storefront Performance Scorecard and Corridor Vital Signs",
-      "district": "Field apps: Storefront Performance Scorecard and Corridor Vital Signs",
+      "district": "Two field apps: Scorecard and Corridor Vital Signs",
       "discipline": "Applied technology",
       "summary": "A design proposal met resistance from a business owner in Merced. Instead of arguing the design, I changed the first question the owner is asked. That change became a paper scorecard, then two field apps: one that scores a storefront and one that reads a whole corridor.",
       "card": "Two field apps that grew out of one stalled conversation: a storefront scorecard owners help complete, and a corridor reading a downtown manager can compare across a district.",

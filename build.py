@@ -116,7 +116,7 @@ def render_home(site, studies):
             <div class="expertise-evidence"><span class="micro-label">See the work</span>{links}</div>
           </div>
         </li>''')
-    body = fill((T / "home.html").read_text(), work_cells="\n".join(cells), expertise_rows="\n".join(rows))
+    body = fill((T / "home.html").read_text(), work_cells="\n".join(cells), expertise_rows="\n".join(rows), work_count=len(cells))
     return page(
         dict(title=esc(site["home_title"]), description=esc(site["home_description"]), og_type="website", root="", home=""),
         body,
