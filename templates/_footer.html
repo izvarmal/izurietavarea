@@ -24,6 +24,29 @@
     </div>
   </footer>
 
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+    <form class="contact-form" novalidate>
+      <div class="contact-head">
+        <h2 class="contact-title" id="contact-dialog-title">Discuss a collaboration</h2>
+        <button type="button" class="contact-close" data-close-contact aria-label="Close">&times;</button>
+      </div>
+      <p class="contact-intro">Tell me briefly about your team and the engagement. I reply from {{email}}.</p>
+      <div class="contact-error-summary" role="alert" tabindex="-1" hidden></div>
+      <label class="contact-field"><span>Name</span>
+        <input type="text" name="name" autocomplete="name" required maxlength="120"><em class="field-error" hidden>Please enter your name.</em></label>
+      <label class="contact-field"><span>Email</span>
+        <input type="email" name="email" autocomplete="email" required maxlength="200"><em class="field-error" hidden>Please enter an email address like name@example.com.</em></label>
+      <label class="contact-field"><span>Message <small>(up to 1,000 characters)</small></span>
+        <textarea name="message" rows="5" required maxlength="1000"></textarea><em class="field-error" hidden>Please write a short message.</em></label>
+      <input type="text" name="_honey" class="contact-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="contact-actions">
+        <button type="button" class="contact-cancel" data-close-contact>Cancel</button>
+        <button type="submit" class="contact-send">Send</button>
+      </div>
+    </form>
+  </dialog>
+  <div class="contact-toast" role="status" aria-live="polite" hidden>Thank you. Your note is on its way.</div>
+
   <div class="footer-bar" role="contentinfo" aria-label="Location and copyright">
     <span>Montclair, New Jersey</span>
     <span>© {{year}} Jaime Izurieta</span>

@@ -120,7 +120,7 @@ def render_home(site, studies):
     return page(
         dict(title=esc(site["home_title"]), description=esc(site["home_description"]), og_type="website", root="", home=""),
         body,
-        dict(contact_items=contact_items(site), work_items=work_items(studies, "work/"), year=site["year"], root=""),
+        dict(contact_items=contact_items(site), email=esc(site["email"]), work_items=work_items(studies, "work/"), year=site["year"], root=""),
     )
 
 
@@ -253,7 +253,7 @@ def render_section(site, studies, data):
     return page(
         dict(title=esc(data["title"]), description=esc(data["description"]), og_type="website", root="", home="index.html"),
         body,
-        dict(contact_items=contact_items(site), work_items=work_items(studies, "work/"), year=site["year"], root=""),
+        dict(contact_items=contact_items(site), email=esc(site["email"]), work_items=work_items(studies, "work/"), year=site["year"], root=""),
     )
 
 
@@ -311,7 +311,7 @@ def render_case(site, studies, i):
         dict(title=esc(f'{s["place"]}: {s["discipline"]} | Jaime Izurieta'),
              description=esc(s["summary"]), og_type="article", root="../", home="../index.html"),
         body,
-        dict(contact_items=contact_items(site), work_items=work_items(studies, ""), year=site["year"], root="../"),
+        dict(contact_items=contact_items(site), email=esc(site["email"]), work_items=work_items(studies, ""), year=site["year"], root="../"),
     )
 
 
