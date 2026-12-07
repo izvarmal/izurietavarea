@@ -1116,14 +1116,16 @@ a.ring-btn { text-decoration: none; }
 }
 @media (prefers-reduced-motion: reduce) { .stage-img img { transition: none; } .stage-card:hover .stage-img img { transform: none; } }
 
-/* Back to expertise, end of each case study */
-.back-row { padding: 56px var(--margin) 8px; display: flex; justify-content: center; }
-.back-btn { display: inline-flex; align-items: center; gap: 12px; padding: 16px 30px; border: 1px solid var(--accent); border-radius: 999px; font-size: 17px; line-height: 20px; font-weight: 400; color: var(--ink); transition: background-color 220ms ease, color 220ms ease; }
-.back-btn .back-arrow { transition: transform 220ms ease; }
-.back-btn:hover, .back-btn:focus-visible { background: var(--accent); color: #121111; outline: none; }
-.back-btn:hover .back-arrow, .back-btn:focus-visible .back-arrow { transform: translateX(-4px); }
-.back-btn:focus-visible { box-shadow: 0 0 0 3px rgba(215,165,130,0.35); }
-@media (prefers-reduced-motion: reduce) { .back-btn, .back-btn .back-arrow { transition: none; } }
+/* Back to expertise, end of each case study: a solid primary button */
+.back-row { padding: 64px var(--margin) 16px; display: flex; justify-content: center; }
+.back-btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 56px; padding: 0 34px; border-radius: 999px; background: var(--accent); color: #121111; font-size: 17px; line-height: 20px; font-weight: 400; letter-spacing: 0.1px; box-shadow: 0 0 0 1px rgba(215,165,130,0.4), 0 10px 30px -12px rgba(215,165,130,0.55); transition: background-color 200ms ease, transform 200ms ease; }
+.back-btn .back-arrow { font-size: 20px; line-height: 1; transition: transform 200ms ease; }
+.back-btn:hover { background: #f5f5f5; color: #121111; }
+.back-btn:hover .back-arrow { transform: translateX(-4px); }
+.back-btn:active { transform: scale(0.98); }
+.back-btn:focus-visible { outline: 2px solid #f5f5f5; outline-offset: 4px; }
+@media (max-width: 760px) { .back-btn { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .back-btn, .back-btn .back-arrow { transition: none; } .back-btn:active { transform: none; } }
 
 /* Persistent header and footer bar */
 html { scroll-padding-top: 96px; }
@@ -1138,3 +1140,13 @@ body { padding-bottom: 40px; }
   body { padding-bottom: 36px; }
 }
 @media (prefers-reduced-motion: reduce) { .site-header { transition: none; } }
+
+/* UX audit fixes: contrast on gray frames, target sizes */
+.full-bleed-frame:not(.photo-bleed) .frame-label { color: #9a9a9a; }
+.expertise-evidence a, .footer-links a { display: inline-flex; align-items: center; min-height: 28px; }
+.ring-btn { min-width: 40px; min-height: 40px; }
+@media (max-width: 760px) {
+  .expertise-evidence a, .footer-links a { min-height: 44px; }
+  .ring-btn { min-width: 44px; min-height: 44px; }
+  .text-cta { min-height: 44px; }
+}
