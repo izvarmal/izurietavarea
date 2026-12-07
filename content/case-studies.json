@@ -120,86 +120,136 @@
     {
       "slug": "merced",
       "title_lines": [
-        "Lover's",
-        "Deli"
+        "Downtown",
+        "Merced"
       ],
-      "place": "Lover's Deli, Merced, California",
-      "discipline": "Designing the process, not only the storefront",
-      "summary": "The first storefront in Merced's upgrade program met resistance from its owner. The fix was to change the first question the owner is asked, and that change became two field apps. The storefront is now built.",
-      "card": "The pilot storefront in Merced's downtown upgrade program, now built. The owner pushed back on the first design, and the friction led to a new first step, owners rating their own storefront, which became two scoring apps.",
+      "place": "Downtown Merced, California",
+      "discipline": "Storefront upgrade program design",
+      "summary": "United Way of Merced County wanted to fund storefront upgrades downtown. I designed the program: who runs it, who qualifies, what the money buys, how the work gets built and how the investment is protected for three years. The pilot storefront is built, and the friction it met produced a new tool.",
+      "card": "The design of a downtown storefront upgrade program: roles, eligibility, funding terms, a three-year maintenance commitment and a mentorship accelerator. Its pilot, Lover's Deli, is built.",
       "meta": [
         [
           "Client",
-          "United Way of Merced County, Merced Downtown Storefront Program",
+          "United Way of Merced County",
           null
         ],
         [
-          "District",
-          "Downtown Merced; Lover's Deli was the program's pilot",
+          "Delivered",
+          "Program design, as the BLOOM Business Accelerator and Storefront Upgrade Program",
           null
         ],
         [
-          "Status",
-          "Built, with a ribbon cutting",
+          "Pilot",
+          "Lover's Deli, built, with a ribbon cutting",
           null
         ],
         [
-          "Outcome",
-          "A finished storefront, a new intake method and two field apps",
+          "Also produced",
+          "The Storefront Performance Scorecard app",
           null
         ]
       ],
-      "frame": "Lover's Deli before the program, and after.",
+      "frame": "How the Merced storefront upgrade program works: five roles and four phases.",
       "sections": [
         {
           "title": "Client and context",
           "tag": "Documented",
           "body": [
-            "United Way of Merced County runs the Merced Downtown Storefront Program, which funds cosmetic upgrades for downtown businesses. I was contracted to produce up to nine storefront reports, each with a design proposal and implementation guidance for the contractor. Lover's Deli, a deli in downtown Merced, was the pilot: the first business through the program."
+            "United Way of Merced County funds a storefront program for businesses in downtown Merced, California. Before the first storefront was designed, I wrote the program itself: who runs it, who qualifies, what the money pays for, how the work gets built and how the investment is protected afterward.",
+            "I delivered it as the BLOOM Business Accelerator and Storefront Upgrade Program. The program runs under United Way's own name. Within it, Storefront Mastery is the design consultant, contracted for up to nine storefront reports."
           ]
         },
         {
           "title": "The problem",
           "tag": "Documented",
           "body": [
-            "The program had a bigger goal than nine nicer storefronts. It wanted the street to say that downtown Merced is a place where businesses are welcome and invest in themselves, so I aimed for bold design moves. My first proposal for Lover's Deli replaced the hand-painted wordmark, added a steel canopy over the entrance recess and framed the door in a bright color.",
-            "The owner, Eli, went through it item by item and pushed back. The hand-painted script was his brand, and he did not want a rebrand. He wanted the wordmark lit at night, a traditional green and white awning, and the old-school deli character he had built inside. Some of his objections were simply right: a flat steel canopy in the Central Valley would collect debris and radiate heat onto customers."
+            "Downtown Merced's storefronts were a weak link in the street experience. A grant that fixes one facade at a time, with nobody checking on it afterward, buys a photograph, not a better street.",
+            "So the program had to pick businesses likely to last, cluster the work so whole blocks change, and keep storefronts cared for after the contractor leaves."
           ]
         },
         {
-          "title": "What I observed",
-          "tag": "Observed",
-          "body": [
-            "The design was not the real problem. The order of the conversation was. An owner who meets a consultant for the first time through a finished proposal hears, in effect: who are you, and why are you telling me my awning needs changing? Every recommendation then has to win an argument.",
-            "When owners have already looked hard at their own storefront, the conversation starts somewhere else: my awning looks terrible, how do we fix this?"
-          ]
-        },
-        {
-          "title": "My role",
+          "title": "How the program works",
           "tag": "Documented",
           "body": [
-            "I revised the proposal around what the owner valued. The revised design kept the hand-painted wordmark, proposed lighting it with gooseneck fixtures, added a striped awning in the deli's green and white, and carried a green and white checkerboard along the base of the storefront, a pattern the owners chose because it matched their interior. I also offered an alternative and said plainly which one I would pick and why, leaving the choice to them.",
-            "Then I changed the method for every business that followed. Before any design work, owners now rate their own storefront against a structured checklist. Design starts from their own diagnosis instead of mine."
+            "Five roles, each with one job. A program manager in a Merced office runs intake and oversight. United Way, as grantor, signs the contracts and pays. The Hispanic Chamber of Commerce, as accountability partner, keeps the list of pre-approved contractors and checks on maintenance for three years. Storefront Mastery works with each owner on a compliant design. A general contractor draws, permits and builds.",
+            "Four phases: selection, design and procurement, construction and closeout, and three years of maintenance. Every step has a named output and a named party responsible for it."
+          ],
+          "viewers": [
+            {
+              "title": "The program document",
+              "pages": [
+                "merced-program-p1",
+                "merced-program-p2",
+                "merced-program-p3",
+                "merced-program-p4",
+                "merced-program-p5",
+                "merced-program-p6",
+                "merced-program-p7",
+                "merced-program-p8",
+                "merced-program-p9",
+                "merced-program-p10",
+                "merced-program-p11",
+                "merced-program-p12",
+                "merced-program-p13",
+                "merced-program-p14",
+                "merced-program-p15",
+                "merced-program-p16",
+                "merced-program-p17",
+                "merced-program-p18"
+              ],
+              "sizes": [
+                640,
+                1275
+              ],
+              "caption": "All 18 pages, as delivered: foundation, roles, workflow, eligibility, funding, implementation and the accelerator."
+            }
+          ]
+        },
+        {
+          "title": "Who qualifies, and what it pays for",
+          "tag": "Documented",
+          "body": [
+            "Locally owned, independent businesses in the downtown commercial districts, with at least three years in operation, three months of cash reserves, a three-year business plan and three years left on the lease. The Hispanic Chamber helps with the business plan where one is missing.",
+            "Priority goes to density: corners, historic and gateway buildings, long-standing local businesses, and two or more businesses on the same block applying together. Two or three upgrades on one block change the experience of the whole block.",
+            "The money covers what the street sees: signs, awnings, paint, exterior lighting, windows and doors, graphics, restored historic details, accessibility, displays up to 2 feet deep and outdoor furniture. It does not cover interiors, roofs, security systems or equipment."
+          ]
+        },
+        {
+          "title": "Protecting the investment",
+          "tag": "Documented",
+          "body": [
+            "Awards of up to $10,000 are made in kind: the program builds the approved design, and no cash goes to the business. Owners contribute $250, or $150 if they belong to the Hispanic Chamber, and commit at least $500 a year to maintenance for three years. A business that closes within three years, except after a disaster or personal calamity, reimburses the program. The business owner and the property owner each sign their consent.",
+            "For owners who cannot cover their share up front, I proposed a revolving fund modeled on the Historic Savannah Foundation's: philanthropic seed money advances the owner's contribution interest-free over 12 to 24 months, and repayments fund the next round.",
+            "The accelerator, Immersive Local Lift, pairs each awarded business with successful local businesses on a rotating basis: a day inside a mentor's operation, workshops, and a peer-led lab for problems the whole district shares."
+          ]
+        },
+        {
+          "title": "The pilot: Lover's Deli",
+          "tag": "Documented",
+          "body": [
+            "Lover's Deli was the first business through the program. The owner rejected my first design, which replaced his hand-painted wordmark. The revised design kept it, and the storefront is now built: the original wordmark, a green and white striped awning, a checkerboard tile base and a round blade sign.",
+            "The friction in that first conversation changed how the program starts for every business after it."
           ],
           "image": {
-            "base": "lovers-deli-options",
+            "base": "lovers-deli-before-after",
             "sizes": [
               1200,
-              1500
+              1693
             ],
-            "alt": "Comparison sheet: the existing facade, an earlier proposal with a red entrance recess and channel letters, and a revised proposal that keeps the hand-painted wordmark and adds a green and white striped awning.",
-            "caption": "Design options shared with the owner, May 2026. The owner then chose a checkerboard base, which is what was built.",
-            "wide": true
+            "wide": true,
+            "alt": "Lover's Deli side by side: the storefront before the program, and the finished storefront with its hand-painted wordmark, green and white striped awning and checkerboard tile base.",
+            "caption": "Lover's Deli before the program, and after."
           }
         },
         {
-          "title": "From a PDF to an app",
+          "id": "from-friction-to-an-app",
+          "title": "From friction to an app",
           "tag": "Documented",
           "body": [
-            "The self-assessment started as a one-page PDF that I filled in with each owner. It scores the storefront from 1 to 5 on five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
-            "Rating the storefront together is what moved the conversation from defending a proposal to fixing a problem the owner had already named.",
-            "The PDF then became the Storefront Performance Scorecard app. It scores the storefront line by line across five vital signs (upper facade, sign, windows, entrance funnel and lighting), puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work.",
-            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so the program can fund solutions that fix many storefronts at once instead of one at a time."
+            "An owner who meets a consultant through a finished proposal hears, in effect: who are you, and why are you telling me my awning needs changing? Every recommendation then has to win an argument. I treated that as a design problem and changed the first question.",
+            "Before any design work, owners now rate their own storefront with me on a one-page scorecard: five dimensions scored 1 to 5, out of 25, and every element marked keep, open to change or replace. Anything marked keep stays out of the recommendations. The conversation starts from: my awning needs changing, how do we fix this?",
+            "The scorecard then became the Storefront Performance Scorecard app. It scores a storefront line by line across five vital signs, puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work.",
+            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so a program can fund fixes that help many storefronts at once."
           ],
           "viewers": [
             {
@@ -235,19 +285,11 @@
           ]
         },
         {
-          "title": "What was delivered",
-          "tag": "Documented",
-          "body": [
-            "The Lover's Deli storefront report and implementation guidelines for the contractor, approved and handed to the contractor in June 2026.",
-            "A self-assessment step at the start of every engagement, which grew into two field apps: the Storefront Performance Scorecard, for individual storefronts, and Corridor Vital Signs, for a whole commercial corridor."
-          ]
-        },
-        {
           "title": "What changed",
           "tag": "Documented",
           "body": [
-            "The storefront is built. The hand-painted wordmark stayed, now framed by a green and white striped awning, a green and white checkerboard tile base and a round blade sign. The owners, their staff and local officials marked the opening with a ribbon cutting.",
-            "The program moved on to a second group of businesses in October 2026, with owners rating their storefronts before design begins. Owners in later rounds still make their own calls, but the conversations start from agreement about what needs fixing."
+            "The pilot storefront is built. The owners, their staff and local officials marked the opening with a ribbon cutting.",
+            "The program moved on to a second group of businesses in October 2026, with owners rating their storefronts before design begins."
           ],
           "image": {
             "base": "lovers-deli-ribbon-cutting",
@@ -262,28 +304,22 @@
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "The finished storefront is documented in photographs. It differs from my last proposal where the owner chose differently, which is how it should be. I do not claim sales or foot traffic results, and I do not claim the apps have improved outcomes in Merced yet. What is documented is the friction, the change in method, the tools that came out of it and a storefront that got built."
+            "The program design is documented in the delivered document, shown above. It was never adopted under the BLOOM name, and I do not claim that every element runs as I wrote it. United Way administers the program. I do not claim sales or foot traffic results."
           ]
         },
         {
           "title": "Relevance to advisory teams",
           "tag": "Inferred",
           "body": [
-            "Most implementation programs fail in the conversation between the expert and the person who has to say yes. This case shows what I do when a project stalls there: I treat the friction as a design problem, change the process, and turn the change into a tool the next engagement can use."
+            "District plans often end with a recommendation to start a storefront program. This is the next step: a program designed so the money lands on the right businesses, changes whole blocks and stays maintained.",
+            "And when a program stalls in the conversation between the expert and the owner, I treat the friction as a design problem, change the process, and build the tool the next engagement can use."
           ]
         }
       ],
       "district": "Downtown Merced, California",
       "featured": true,
-      "image": {
-        "base": "lovers-deli-before-after",
-        "sizes": [
-          1200,
-          1693
-        ],
-        "alt": "Lover's Deli in downtown Merced before and after. Before: an all-black facade with the hand-painted Lovers Deli wordmark and bare windows. After: the same wordmark kept, a green and white striped awning over the windows, a green and white checkerboard tile base and a round blade sign.",
-        "label": "Before and after, 2026"
-      }
+      "frame_partial": "merced-program-map.html",
+      "frame_status": "Program design, delivered"
     },
     {
       "slug": "kearny",

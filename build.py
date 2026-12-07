@@ -103,7 +103,8 @@ def render_home(site, studies):
     for e in site["expertise"]:
         links = " ".join(
             f'<a href="work/{w}.html">{esc(by_slug[w]["district"])}</a>' if isinstance(w, str)
-            else f'<span>{esc(w["label"])}</span>'
+            else (f'<a href="work/{w["slug"]}.html#{w["anchor"]}">{esc(w["label"])}</a>' if w.get("slug")
+                  else f'<span>{esc(w["label"])}</span>')
             for w in e["work"]
         )
         rows.append(f'''        <li class="expertise-row">
@@ -123,13 +124,42 @@ def render_home(site, studies):
     )
 
 
+def jpeg_size(path):
+    """Width and height of a JPEG, read from its header, so images reserve space before they load."""
+    import struct
+    try:
+        with open(path, "rb") as f:
+            data = f.read()
+    except OSError:
+        return None
+    i = 2
+    while i < len(data) - 9:
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xC0, 0xC1, 0xC2):
+            h, w = struct.unpack(">HH", data[i + 5:i + 9])
+            return w, h
+        seg = struct.unpack(">H", data[i + 2:i + 4])[0]
+        i += 2 + seg
+    return None
+
+
+def dims(base, w):
+    s = jpeg_size(ROOT / "src" / "assets" / "img" / f"{base}-{w}.jpg")
+    return f' width="{s[0]}" height="{s[1]}"' if s else ""
+
+
 def frame_body(s, prefix="../"):
+    if s.get("frame_partial"):
+        return (T / "partials" / s["frame_partial"]).read_text()
     img = s.get("image")
     if not img:
         return (f'<div class="frame-center-note"><p>{esc(s["frame"])}</p>'
                 '<span>Frame reserved for authorized project material. Proposed designs will be labeled as proposals.</span></div>')
     srcset = ", ".join(f'{prefix}assets/img/{img["base"]}-{w}.jpg {w}w' for w in img["sizes"])
-    return (f'<figure class="frame-figure"><img src="{prefix}assets/img/{img["base"]}-{img["sizes"][0]}.jpg" srcset="{srcset}" '
+    return (f'<figure class="frame-figure"><img src="{prefix}assets/img/{img["base"]}-{img["sizes"][0]}.jpg"{dims(img["base"], img["sizes"][0])} srcset="{srcset}" '
             f'sizes="100vw" alt="{esc(img["alt"])}" loading="lazy" decoding="async"><figcaption class="frame-label">{esc(s.get("caption") or s["frame"])}</figcaption></figure>')
 
 
@@ -139,7 +169,7 @@ def row_figure(im, prefix):
     cls = "row-figure wide expertise-content" if wide else "row-figure"
     sizes = "(max-width: 1000px) 100vw, 960px" if wide else "(max-width: 760px) 100vw, 475px"
     cap = f'<figcaption class="frame-label">{esc(im["caption"])}</figcaption>' if im.get("caption") else ""
-    return (f'<figure class="{cls}"><img src="{prefix}assets/img/{im["base"]}-{im["sizes"][0]}.jpg" srcset="{srcset}" '
+    return (f'<figure class="{cls}"><img src="{prefix}assets/img/{im["base"]}-{im["sizes"][0]}.jpg"{dims(im["base"], im["sizes"][0])} srcset="{srcset}" '
             f'sizes="{sizes}" alt="{esc(im["alt"])}" loading="lazy" decoding="async">{cap}</figure>'), bool(wide)
 
 
@@ -234,7 +264,8 @@ def render_case(site, studies, i):
             if is_wide: wide_fig = fig
             else: paras += fig
         wide_fig += viewers_block(sec.get("viewers", []), "../")
-        secs.append(f'''        <li class="expertise-row">
+        sid = f' id="{esc(sec["id"])}"' if sec.get("id") else ""
+        secs.append(f'''        <li class="expertise-row"{sid}>
           <span class="expertise-rule" aria-hidden="true"></span>
           <h2 class="expertise-title expertise-content">{esc(sec["title"])}</h2>
           <div class="expertise-summary-wrap expertise-content">
@@ -250,7 +281,7 @@ def render_case(site, studies, i):
         title_lines=title_lines(s["title_lines"]),
         discipline=esc(s["discipline"]), summary=esc(s["summary"]),
         meta_items="\n".join(meta), frame=esc(s["frame"]), place=esc(s["place"]),
-        frame_body=frame_body(s), frame_status=esc(s["image"]["label"]) if s.get("image") else "Pending authorization",
+        frame_body=frame_body(s), frame_status=esc(s.get("frame_status") or (s["image"]["label"] if s.get("image") else "Pending authorization")),
         sections="\n".join(secs),
         prev_href=f'{prev_s["slug"]}.html', prev_place=esc(prev_s["district"]),
         next_href=f'{next_s["slug"]}.html', next_place=esc(next_s["district"]),

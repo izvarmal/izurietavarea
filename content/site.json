@@ -18,7 +18,6 @@
       "title": "Commercial experience strategy",
       "summary": "Identifying how physical conditions and customer behavior interact, and translating that into practical recommendations.",
       "work": [
-        "merced",
         "rochester",
         "grand-rapids"
       ]
@@ -51,7 +50,11 @@
       "title": "Visual communication and applied technology",
       "summary": "Making complex findings accessible, using AI-assisted workflows where they demonstrably improve the work.",
       "work": [
-        "merced"
+        {
+          "slug": "merced",
+          "anchor": "from-friction-to-an-app",
+          "label": "Downtown Merced, California: from friction to a scoring app"
+        }
       ]
     }
   ]
