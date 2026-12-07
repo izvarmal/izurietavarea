@@ -7,7 +7,7 @@
 
 No dependencies beyond the Python standard library.
 """
-import argparse, html, json, re, shutil, sys
+import argparse, html, json, os, re, shutil, sys
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -220,6 +220,72 @@ def viewers_block(vs, prefix):
     return f'<div class="doc-viewers expertise-content">{"".join(viewer_html(v, prefix) for v in vs)}</div>'
 
 
+FEED_URL = "https://storefrontmastery.substack.com/feed"
+
+
+def latest_substack(out):
+    """Latest post from The Vertical Sidewalk, read at build time. Returns None if the feed is unreachable,
+    so a failed fetch never breaks the build; the scheduled rebuild picks the next post up."""
+    import urllib.request, xml.etree.ElementTree as ET, email.utils, html as htmlmod
+    src = os.environ.get("SUBSTACK_FEED_FILE")
+    try:
+        if src:
+            raw = Path(src).read_bytes()
+        else:
+            req = urllib.request.Request(FEED_URL, headers={"User-Agent": "izurietavarea.com site build"})
+            raw = urllib.request.urlopen(req, timeout=15).read()
+        item = ET.fromstring(raw).find("channel/item")
+        if item is None:
+            return None
+        get = lambda tag: (item.findtext(tag) or "").strip()
+        title, link, sub = get("title"), get("link"), get("description")
+        if not title or not link.startswith("https://"):
+            return None
+        date = ""
+        if get("pubDate"):
+            d = email.utils.parsedate_to_datetime(get("pubDate"))
+            date = f"{d.strftime('%B')} {d.day}, {d.year}"
+        body = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
+        paras = [htmlmod.unescape(re.sub(r"<[^>]+>", "", p)).strip() for p in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S)]
+        paras = [p for p in paras if len(p) > 60]
+        excerpt = ""
+        if paras:
+            excerpt = paras[0]
+            if len(excerpt) > 320:
+                excerpt = excerpt[:320].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
+        image = None
+        enc = item.find("enclosure")
+        if enc is not None and (enc.get("type") or "").startswith("image/") and not src:
+            try:
+                data = urllib.request.urlopen(urllib.request.Request(enc.get("url"), headers={"User-Agent": "izurietavarea.com site build"}), timeout=15).read()
+                if len(data) < 3_000_000:
+                    (out / "assets" / "img").mkdir(parents=True, exist_ok=True)
+                    ext = ".png" if "png" in enc.get("type") else ".jpg"
+                    (out / "assets" / "img" / f"substack-latest{ext}").write_bytes(data)
+                    image = f"assets/img/substack-latest{ext}"
+            except Exception:
+                image = None
+        return {"title": title, "link": link, "subtitle": sub, "date": date, "excerpt": excerpt, "image": image}
+    except Exception as e:
+        print(f"Substack feed unavailable ({e.__class__.__name__}); building without the latest post.")
+        return None
+
+
+def latest_post_html(p):
+    if not p:
+        return ""
+    img = (f'<img class="latest-img" src="{esc(p["image"])}" alt="" loading="lazy" decoding="async">' if p.get("image") else "")
+    sub = f'<p class="latest-sub">{esc(p["subtitle"])}</p>' if p.get("subtitle") else ""
+    exc = f'<p class="latest-excerpt">{esc(p["excerpt"])}</p>' if p.get("excerpt") else ""
+    date = f'<span class="latest-date">{esc(p["date"])}</span>' if p.get("date") else ""
+    return (f'<a class="latest-post" href="{esc(p["link"])}" rel="noopener">{img}<div class="latest-body">'
+            f'<span class="micro-label">Latest essay</span>{date}<p class="latest-title">{esc(p["title"])}</p>{sub}{exc}'
+            f'<span class="latest-cta">Read on The Vertical Sidewalk <span aria-hidden="true">&rarr;</span></span></div></a>')
+
+
+LATEST = None
+
+
 def render_section(site, studies, data):
     rows = []
     for r in data["rows"]:
@@ -233,6 +299,8 @@ def render_section(site, studies, data):
             (wide_parts if im.get("wide") else parts).append(f'<figure class="{cls}"><img src="assets/img/{im["base"]}-{im["sizes"][0]}.jpg" srcset="{srcset}" '
                          f'sizes="{"(max-width: 1000px) 100vw, 960px" if im.get("wide") else "220px"}" alt="{esc(im["alt"])}" loading="lazy" decoding="async"></figure>')
         wide_parts.append(viewers_block(r.get("viewers", []), ""))
+        if r.get("latest_substack"):
+            wide_parts.append(f'<div class="latest-wrap expertise-content">{latest_post_html(LATEST)}</div>' if LATEST else "")
         if r.get("pyramid"):
             n = len(r["pyramid"])
             items = "".join(
@@ -356,6 +424,7 @@ def check_links(out):
 
 
 def main():
+    global LATEST
     ap = argparse.ArgumentParser()
     ap.add_argument("--release", action="store_true")
     ap.add_argument("--out", default="dist")
@@ -372,6 +441,7 @@ def main():
         if (SRC / extra).exists():
             shutil.copy(SRC / extra, out / extra)
     (out / ".nojekyll").write_text("")
+    LATEST = latest_substack(out)
 
     (out / "index.html").write_text(seo(render_home(site, studies), ""))
     for i, s in enumerate(studies):
