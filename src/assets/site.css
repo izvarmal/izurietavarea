@@ -1205,15 +1205,21 @@ body { padding-bottom: 40px; }
 @media (max-width: 760px) { .storefront-frame:has(.frame-video) { height: auto; } .frame-video video { width: 100%; max-height: none; } }
 
 /* Caption beside the video, centered as a group in the frame */
-.video-group { position: relative; z-index: 1; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; gap: clamp(32px, 5vw, 72px); padding: 18px 0; }
-.video-group .frame-video { flex: 0 1 auto; padding: 0; height: 100%; }
-.video-side { max-width: 340px; flex: 0 1 340px; }
+.storefront-frame:has(.video-group) { height: auto; }
+.video-group { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; gap: clamp(28px, 5vw, 72px); padding: 36px 0; }
+.video-group .frame-video { flex: 0 0 auto; padding: 0; gap: 10px; }
+.video-group .frame-video video { flex: none; display: block; height: min(70vh, 620px); width: auto; max-width: 100%; aspect-ratio: 4 / 5; background: #000; }
+.video-side { max-width: 340px; flex: 0 1 340px; min-width: 0; }
 .video-title { font-size: clamp(24px, 2.4vw, 34px); line-height: 1.15; font-weight: 300; color: var(--ink); margin: 10px 0 14px; text-wrap: balance; }
 .video-text { font-size: 16px; line-height: 24px; color: #c9c9c9; margin: 0 0 20px; }
 .video-steps { list-style: none; counter-reset: vs; margin: 0; padding: 0; display: grid; gap: 12px; border-top: 1px solid var(--rule); padding-top: 18px; }
 .video-steps li { counter-increment: vs; position: relative; padding-left: 34px; font-size: 15px; line-height: 21px; color: #c9c9c9; }
 .video-steps li::before { content: counter(vs, decimal-leading-zero); position: absolute; left: 0; top: 0; font-size: 13px; color: var(--accent); font-variant-numeric: tabular-nums; }
-@media (max-width: 1000px) { .storefront-frame:has(.video-group) { height: auto; } .video-group { flex-direction: column; align-items: stretch; } .video-side { max-width: none; } .video-group .frame-video { height: auto; } .frame-video video { width: 100%; max-height: none; } }
+@media (max-width: 700px) {
+  .video-group { flex-direction: column; align-items: center; padding: 24px 0; }
+  .video-side { max-width: 520px; flex: none; width: 100%; }
+  .video-group .frame-video video { height: auto; width: min(100%, calc(60vh * 0.8)); }
+}
 
 /* Contact dialog */
 .contact-dialog { width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 1px solid var(--rule); border-radius: 4px; background: #181717; color: var(--ink); }
