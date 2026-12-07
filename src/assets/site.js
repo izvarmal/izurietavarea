@@ -61,7 +61,7 @@
     var rect = storefrontFrame.getBoundingClientRect();
     var vh = window.innerHeight || 900;
     var progress = Math.min(1, Math.max(0, (vh - rect.top) / (vh + rect.height * 0.35)));
-    storefrontInner.style.opacity = (0.45 + progress * 0.55).toFixed(3);
+    storefrontInner.style.opacity = (0.75 + progress * 0.25).toFixed(3);
     storefrontInner.style.transform = 'scale(' + (1.04 - progress * 0.04).toFixed(4) + ')';
   }
 

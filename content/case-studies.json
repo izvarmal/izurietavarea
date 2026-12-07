@@ -276,15 +276,15 @@
           null
         ]
       ],
-      "frame": "Owner presentation, Kearny Storefront Program: who does what.",
+      "frame": "Nana Noodle House, Kearny: existing storefront and design rendering, 2026. Not yet built.",
       "image": {
-        "base": "kearny-roles",
+        "base": "kearny-nana-noodle-before-after",
         "sizes": [
           1200,
-          2200
+          1518
         ],
-        "alt": "Slide from the Kearny Storefront Program owner presentation showing four columns of responsibilities: the business owner, the designer, the contractor and the KUEZ.",
-        "label": "Program material, owner presentation"
+        "alt": "Nana Noodle House in Kearny, side by side: the existing red-brick storefront with a maroon awning, and the design rendering with the brick painted dark, a gold hexagon pattern across the facade, the Nana Noodle House logo high on the wall and the residential door framed in light.",
+        "label": "Design rendering, not yet built"
       },
       "sections": [
         {
@@ -308,7 +308,17 @@
             "The program terms: grants of up to $15,000 per storefront, a $150 entry fee, construction starting within 3 months and finishing within 12, and a 3-year maintenance covenant. The town pays approved contractors directly, so owners do not have to advance the grant-funded cost.",
             "The rules: who is eligible, what the money covers (signs, awnings, paint and restoration, windows and doors, exterior lighting, accessibility ramps, outdoor furniture, display design up to 2 feet deep) and what it does not (interior work, roofs and structure, security systems).",
             "The path: three steps, apply, design and build, with clear roles for the owner, the designer, the contractor and the KUEZ."
-          ]
+          ],
+          "image": {
+            "base": "kearny-roles",
+            "sizes": [
+              1200,
+              2200
+            ],
+            "alt": "Slide from the Kearny Storefront Program owner presentation showing four columns of responsibilities: the business owner, the designer, the contractor and the KUEZ.",
+            "caption": "From the owner presentation: who does what in the program.",
+            "wide": true
+          }
         },
         {
           "title": "What was delivered",
@@ -317,7 +327,17 @@
             "The storefront program design within the KUEZ five-year plan, prepared as a subconsultant to Mercer Planning.",
             "Owner-facing materials: a one-page program summary and a presentation that explains the program in plain language.",
             "Storefront designs for participating businesses, with guidance for the contractors who build them."
-          ]
+          ],
+          "image": {
+            "base": "kearny-stellas-before-after",
+            "sizes": [
+              1200,
+              1518
+            ],
+            "alt": "Stella's Empanadas in Kearny, side by side: the existing brick storefront with a flat sign and flags, and the design rendering with a navy awning carrying the name and phone number, gooseneck lamps, window boxes, an Argentine ribbon graphic on the glass and a café table on the sidewalk.",
+            "caption": "Stella's Empanadas: existing storefront and design rendering, 2026. Not yet built.",
+            "wide": true
+          }
         },
         {
           "title": "What changed",
