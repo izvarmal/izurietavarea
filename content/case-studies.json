@@ -33,7 +33,7 @@
           null
         ]
       ],
-      "frame": "Placeholder: workshop session or holiday window installation, Grand Rapids, pending authorization.",
+      "frame": "Placeholder: Experience Design Lab session, Grand Rapids, October 2023.",
       "sections": [
         {
           "title": "Client and context",
@@ -52,11 +52,11 @@
         },
         {
           "title": "What I observed",
-          "tag": "Pending",
-          "body": [],
-          "pending": [
-            "Two or three specific field observations from the 2022 Idea Factory report that shaped the workshop content"
-          ]
+          "tag": "Documented",
+          "body": [
+            "Downtown's crowds gathered in a few places, and Monroe Center sat just outside the edge most visitors drew in their heads. The 2022 report set its boundary around that gap: shifting the perceived edge of downtown to take in Monroe Center, and pulling foot traffic from the parts of downtown that already draw large numbers of people."
+          ],
+          "pending": []
         },
         {
           "title": "My role",
@@ -79,9 +79,6 @@
           "body": [
             "Asked in October 2026 whether the work had a measurable outcome, the organization said it could not answer definitively because it had not measured impacts. It reported a broad increase in the quality of, and attention to, storefront design and activation, especially around customer engagement.",
             "It sees this most clearly in its holiday window activation grant: installations have generally improved in quality, and interest in the grant has kept growing."
-          ],
-          "pending": [
-            "Permission from Downtown Grand Rapids Inc. to publish this account and to name the person who gave it"
           ]
         },
         {
@@ -103,99 +100,95 @@
     {
       "slug": "merced",
       "title_lines": [
-        "Merced"
+        "Lover's",
+        "Deli"
       ],
-      "place": "Merced, California",
-      "discipline": "Commercial experience and design strategy",
-      "summary": "A storefront upgrade program had funding for improvements. Each participating business needed a specific, buildable direction grounded in how its customers actually arrive and decide.",
-      "card": "Storefront design and experience recommendations for individual businesses in a downtown storefront upgrade program run by United Way of Merced County. Implementation is ongoing.",
+      "place": "Lover's Deli, Merced, California",
+      "discipline": "Designing the process, not only the storefront",
+      "summary": "The first storefront in Merced's upgrade program met resistance from its owner. The fix was not a better rendering. It was changing the first question the owner is asked, and that change became two field apps.",
+      "card": "The pilot storefront in Merced's downtown upgrade program. The owner pushed back on the first design, and the friction led to a new first step, owners rating their own storefront, which became two scoring apps.",
       "meta": [
         [
           "Client",
-          "United Way of Merced County",
+          "United Way of Merced County, Merced Downtown Storefront Program",
           null
         ],
         [
-          "Program",
-          "Merced Downtown Storefront Program",
+          "Business",
+          "Lover's Deli, downtown Merced",
           null
         ],
         [
-          "Status",
-          "Implementation ongoing, December 2026",
+          "Period",
+          "2026",
           null
         ],
         [
-          "Evidence",
-          "Deliverables documented; outcomes not yet",
+          "Outcome",
+          "A new intake method and two field apps",
           null
         ]
       ],
-      "frame": "Placeholder: existing condition photograph beside a clearly labeled proposed design, Merced, pending authorization.",
+      "frame": "Placeholder: Lover's Deli storefront before, beside the final proposed design (labeled as a proposal).",
       "sections": [
         {
           "title": "Client and context",
           "tag": "Documented",
           "body": [
-            "United Way of Merced County runs the Merced Downtown Storefront Program for businesses in downtown Merced, with a dedicated project manager. I was contracted to produce up to nine individual storefront reports, one per participating business. Work began with a first group of businesses, and a second group started in October 2026."
-          ],
-          "pending": []
+            "United Way of Merced County runs the Merced Downtown Storefront Program, which funds cosmetic upgrades for downtown businesses. I was contracted to produce up to nine storefront reports, each with a design proposal and implementation guidance for the contractor. Lover's Deli, a deli in downtown Merced, was the pilot: the first business through the program."
+          ]
         },
         {
           "title": "The problem",
-          "tag": "Pending",
+          "tag": "Documented",
           "body": [
-            "Upgrade funds tend to buy what a business owner already had in mind: a new sign, a coat of paint. The program needed each investment to change how the storefront performs for customers."
-          ],
-          "pending": [
-            "Confirm this framing against the program's stated goals in the contract or RFP"
+            "The program had a bigger goal than nine nicer storefronts. It wanted the street to say that downtown Merced is a place where businesses are welcome and invest in themselves, so I aimed for bold design moves. My first proposal for Lover's Deli replaced the hand-painted wordmark, added a steel canopy over the entrance recess and framed the door in a bright color.",
+            "The owner, Eli, went through it item by item and pushed back. The hand-painted script was his brand, and he did not want a rebrand. He wanted the wordmark lit at night, a traditional green and white awning, and the old-school deli character he had built inside. Some of his objections were simply right: a flat steel canopy in the Central Valley would collect debris and radiate heat onto customers."
           ]
         },
         {
           "title": "What I observed",
-          "tag": "Pending",
-          "body": [],
-          "pending": [
-            "One worked example, such as Lover's Deli: what the storefront was doing wrong at street level and why, with owner permission"
+          "tag": "Observed",
+          "body": [
+            "The design was not the real problem. The order of the conversation was. An owner who meets a consultant for the first time through a finished proposal hears, in effect: who are you, and why are you telling me my awning needs changing? Every recommendation then has to win an argument.",
+            "When owners have already looked hard at their own storefront, the conversation starts somewhere else: my awning looks terrible, how do we fix this?"
           ]
         },
         {
           "title": "My role",
           "tag": "Documented",
           "body": [
-            "For each business I assess the storefront, talk with the owner and write a report with a diagnosis, design and experience recommendations, and guidance that briefs the contractor, sign maker or fabricator on what to change and why. They produce the drawings, specifications and pricing.",
-            "The work continues after the report. I revise recommendations with owners, who sometimes choose to keep an element I proposed changing, and help them make specific choices, from redrawing an existing logo for new signage to selecting window shades that fit the storefront."
-          ],
-          "pending": [
-            "Whether behavioral design or AI-assisted methods were used; claim only what the project records show"
+            "I revised the proposal around what the owner valued. The final design kept the hand-painted wordmark and lit it with gooseneck fixtures, added a striped awning in the deli's green and white, and carried a green and white checkerboard along the base of the storefront, a pattern the owners chose because it matched their interior. I also offered an alternative and said plainly which one I would pick and why, leaving the choice to them.",
+            "Then I changed the method for every business that followed. Before any design work, owners now rate their own storefront against a structured checklist. Design starts from their own diagnosis instead of mine."
           ]
         },
         {
           "title": "What was delivered",
           "tag": "Documented",
           "body": [
-            "Individual storefront reports for participating businesses, including Lover's Deli, with revisions after owner feedback."
+            "The Lover's Deli storefront report and implementation guidelines for the contractor, approved and handed to the contractor in June 2026.",
+            "A self-assessment step at the start of every engagement, which grew into two field apps: the Storefront Performance Scorecard, for individual storefronts, and Corridor Vital Signs, for a whole commercial corridor."
           ]
         },
         {
           "title": "What changed",
-          "tag": "Pending",
+          "tag": "Documented",
           "body": [
-            "Implementation is ongoing as of December 2026. No completed storefronts are documented here yet."
+            "The program moved from the pilot to a second group of businesses in October 2026, with owners now rating their storefronts before design begins. Owners in later rounds have still made their own calls, such as keeping an element I proposed changing, but the conversations start from agreement about what needs fixing."
           ]
         },
         {
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "Any design image shown for this project is a proposal unless labeled as completed work. Outcomes will be added only with before and after documentation."
+            "Images on this page are proposals unless labeled otherwise; construction at Lover's Deli is a matter for the owner and contractor. I do not claim the apps have improved outcomes in Merced. What is documented is the friction, the change in method and the tools that came out of it."
           ]
         },
         {
           "title": "Relevance to advisory teams",
           "tag": "Inferred",
           "body": [
-            "Corridor plans often end with a recommendation to improve storefronts. This is the step after that: turning a program budget into specific changes at specific businesses, written so an owner can say yes and a contractor can price it."
+            "Most implementation programs fail in the conversation between the expert and the person who has to say yes. This case shows what I do when a project stalls there: I treat the friction as a design problem, change the process, and turn the change into a tool the next engagement can use."
           ]
         }
       ]
@@ -208,7 +201,7 @@
       ],
       "place": "Perth Amboy, New Jersey",
       "discipline": "Regulatory and institutional advisory",
-      "summary": "Perth Amboy rewrote the rules that decide what its storefronts and signs can look like. I wrote design guidelines and code recommendations, trained the people who apply the rules, and now review individual sign proposals against them.",
+      "summary": "Perth Amboy set out to change the rules that decide what its storefronts and signs look like. I wrote the recommendations and guidelines, then trained the people who apply them.",
       "card": "Design guidelines and code recommendations for Perth Amboy's storefront and sign rules, a compliance toolkit and workshop for the people who apply them, and ongoing review of individual sign proposals.",
       "meta": [
         [
@@ -218,12 +211,12 @@
         ],
         [
           "Period",
-          "2025 to present",
+          "2025 to 2026",
           null
         ],
         [
-          "Status",
-          "Rules in use; review of sign proposals ongoing",
+          "Scope",
+          "Code recommendations, design guidelines, compliance toolkit",
           null
         ],
         [
@@ -238,18 +231,14 @@
           "title": "Client and context",
           "tag": "Documented",
           "body": [
-            "The City of Perth Amboy's Department of Economic and Community Development hired me in 2025 to recommend upgrades to the city's storefront and sign rules and to show, with redesign examples, what those rules should produce. In February 2026 the City Council adopted Ordinance 2284-2026, which replaced the city's sign article and its sidewalk occupation rules."
-          ],
-          "pending": [
-            "Confirm which of my recommendations made it into Ordinance 2284-2026, so the site can say so precisely"
+            "The City of Perth Amboy's Department of Economic and Community Development hired me in 2025 to recommend upgrades to the city's storefront and sign rules, and to show, with redesign examples, what those rules should produce on the street."
           ]
         },
         {
           "title": "The problem",
-          "tag": "Pending",
-          "body": [],
-          "pending": [
-            "The city's original problem, in its own terms, from the 2025 proposal or kickoff notes"
+          "tag": "Inferred",
+          "body": [
+            "The existing rules allowed storefronts the city did not want, and the people applying them had little to point to when a proposal complied on paper and still failed the street. The city needed better rules and a clear picture of what good compliance looks like."
           ]
         },
         {
@@ -260,37 +249,27 @@
           ]
         },
         {
-          "title": "My role",
+          "title": "The path",
           "tag": "Documented",
           "body": [
-            "I wrote the design guidelines and the code recommendations. In July 2026 I ran a compliance workshop with three tools I developed: a storefront compliance checklist, a signage quick reference and a submission and routing guide, plus compliance guidelines that accompany the design guidelines. In August 2026 I sent the city a memorandum flagging sections that had not yet been amended, with updated draft text for the sign appendix (Appendix B, section 430-62)."
+            "2025: code upgrade recommendations and redesign examples, followed by design guidelines for storefronts and signs.",
+            "February 2026: the City Council adopted Ordinance 2284-2026, replacing the city's sign article and its sidewalk occupation rules.",
+            "July 2026: a compliance workshop with three tools I developed, a storefront compliance checklist, a signage quick reference and a submission and routing guide, plus compliance guidelines tied to the new ordinance.",
+            "August 2026: a memorandum flagging sections not yet amended, with updated draft text for the sign appendix."
           ]
         },
         {
-          "title": "What was delivered",
+          "title": "How the rules are used",
           "tag": "Documented",
           "body": [
-            "Code upgrade recommendations and redesign examples (2025).",
-            "Design guidelines (2025) and compliance guidelines tied to Ordinance 2284-2026 (2026).",
-            "A workshop and three-tool compliance toolkit (July 2026).",
-            "A memorandum and amended Appendix B draft (August 2026)."
-          ]
-        },
-        {
-          "title": "What changed",
-          "tag": "Documented",
-          "body": [
-            "The city now applies the new rules to real applications. City staff and the Perth Amboy Business Improvement Corporation send individual sign and storefront proposals to me for review, and the reviews settle concrete questions: how many items a corner business may show on each street, how much of a window can be covered, and when the answer is simply smaller lettering."
-          ],
-          "pending": [
-            "Whether the August 2026 Appendix B draft has been adopted"
+            "City staff and the Perth Amboy Business Improvement Corporation send individual sign and storefront proposals to me for review against the new rules. The reviews settle concrete questions: how many items a corner business may show on each street, how much of a window can be covered, and when the answer is simply smaller lettering."
           ]
         },
         {
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "Adoption of Ordinance 2284-2026 is a matter of public record. Which provisions trace to my recommendations is still to be confirmed. The work is advisory: legal review, adoption and enforcement belong to the city, and no economic effect is claimed."
+            "The work is advisory. Legal review, adoption and enforcement belong to the city, and no economic effect is claimed."
           ]
         },
         {
@@ -315,7 +294,7 @@
       "meta": [
         [
           "Communities",
-          "Grand Rapids MI, Arcadia FL, Plainfield NJ, Bound Brook NJ, Midtown Kansas City MO",
+          "Grand Rapids MI, Arcadia FL, Bound Brook NJ, Plainfield NJ, Midtown Kansas City MO",
           null
         ],
         [
@@ -334,27 +313,21 @@
           null
         ]
       ],
-      "frame": "Placeholder: field notebook page or report spread from an Idea Factory engagement, pending authorization.",
+      "frame": "Placeholder: field notebook page or report spread from an Idea Factory engagement.",
       "sections": [
         {
           "title": "Context",
           "tag": "Documented",
           "body": [
-            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Plainfield, New Jersey, for its special improvement district (2025); and Bound Brook, New Jersey.",
+            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Bound Brook, New Jersey (2024); and Plainfield, New Jersey, for its special improvement district (2025).",
             "In June 2025 I took part in a two-day charrette that Midtown KC Now organized with business and property owners on Westport Road in Kansas City, Missouri, aimed at making the stretch from Main Street to Broadway a shopping destination. I applied the same method there and delivered a Midtown KC Idea Factory report afterward."
-          ],
-          "pending": [
-            "Permission to name each client organization"
           ]
         },
         {
           "title": "The problem it addresses",
           "tag": "Inferred",
           "body": [
-            "Downtown organizations often need a direction before they can justify a full study. Across these engagements a pattern appears to recur: the organization and its own businesses are not really talking to each other."
-          ],
-          "pending": [
-            "Validate the recurring pattern against all four reports before stating it as a finding"
+            "Downtown organizations often need a direction before they can justify a full study, and they need it from someone who has walked their streets rather than read about them. A fresh pair of eyes, given a few days, sees what people who walk the district every day have stopped noticing."
           ]
         },
         {
@@ -376,9 +349,6 @@
           "tag": "Documented",
           "body": [
             "A diagnostic report for each community, including Midtown Kansas City, where the report followed the charrette."
-          ],
-          "pending": [
-            "One authorized report spread or diagram to show the reasoning, not only the result"
           ]
         },
         {
@@ -386,9 +356,6 @@
           "tag": "Documented",
           "body": [
             "Grand Rapids went on to commission workshops with its businesses (see the Grand Rapids case study). The organization in Bound Brook has since disbanded, so follow-up there is not possible."
-          ],
-          "pending": [
-            "What Plainfield and Arcadia did with their reports, if documented"
           ]
         },
         {
