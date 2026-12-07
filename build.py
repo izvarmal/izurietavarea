@@ -109,14 +109,50 @@ def render_home(site, studies):
     )
 
 
-def frame_body(s):
+def frame_body(s, prefix="../"):
     img = s.get("image")
     if not img:
         return (f'<div class="frame-center-note"><p>{esc(s["frame"])}</p>'
                 '<span>Frame reserved for authorized project material. Proposed designs will be labeled as proposals.</span></div>')
-    srcset = ", ".join(f'../assets/img/{img["base"]}-{w}.jpg {w}w' for w in img["sizes"])
-    return (f'<figure class="frame-figure"><img src="../assets/img/{img["base"]}-{img["sizes"][0]}.jpg" srcset="{srcset}" '
-            f'sizes="100vw" alt="{esc(img["alt"])}" loading="lazy" decoding="async"><figcaption class="frame-label">{esc(s["frame"])}</figcaption></figure>')
+    srcset = ", ".join(f'{prefix}assets/img/{img["base"]}-{w}.jpg {w}w' for w in img["sizes"])
+    return (f'<figure class="frame-figure"><img src="{prefix}assets/img/{img["base"]}-{img["sizes"][0]}.jpg" srcset="{srcset}" '
+            f'sizes="100vw" alt="{esc(img["alt"])}" loading="lazy" decoding="async"><figcaption class="frame-label">{esc(s.get("caption") or s["frame"])}</figcaption></figure>')
+
+
+def render_section(site, studies, data):
+    rows = []
+    for r in data["rows"]:
+        parts = [f'<span class="micro-label">{esc(r["label"])}</span>']
+        parts += [f'<p class="expertise-summary">{esc(t)}</p>' for t in r.get("body", [])]
+        if r.get("pyramid"):
+            n = len(r["pyramid"])
+            items = "".join(
+                f'<li style="--w:{40 + 60 * k / (n - 1):.1f}%"><span class="pyr-level">{esc(lv)}</span><span class="pyr-group">{esc(g)}</span></li>'
+                for k, (lv, g) in enumerate(r["pyramid"]))
+            parts.append(f'<ol class="pyramid" reversed aria-label="{esc(r["title"])}, from first contact at the bottom to belonging at the top">{items}</ol>')
+        if r.get("links"):
+            ls = "".join(
+                f'<a href="{esc(u)}"' + (' rel="noopener"' if u.startswith("http") else "") + f'>{esc(t)}</a>'
+                for t, u in r["links"])
+            parts.append(f'<div class="expertise-evidence">{ls}</div>')
+        rows.append(f'''        <li class="expertise-row">
+          <span class="expertise-rule" aria-hidden="true"></span>
+          <h2 class="expertise-title expertise-content">{esc(r["title"])}</h2>
+          <div class="expertise-summary-wrap expertise-content">
+            {"".join(parts)}
+          </div>
+        </li>''')
+    f = data["frame"]
+    fb = frame_body({"image": f["image"], "caption": f["caption"], "frame": f["caption"]}, prefix="")
+    body = fill((T / "section-page.html").read_text(),
+        title_lines=title_lines(data["title_lines"]), role_title=esc(data["role_title"]), role_desc=esc(data["role_desc"]),
+        top_left=esc(f["top_left"]), top_right=esc(f["top_right"]), bottom_left=esc(f["bottom_left"]), bottom_right=esc(f["bottom_right"]),
+        frame_body=fb, nav_label=esc(data["nav"].title()), rows="\n".join(rows))
+    return page(
+        dict(title=esc(data["title"]), description=esc(data["description"]), og_type="website", root="", home="index.html"),
+        body,
+        dict(contact_items=contact_items(site), work_items=work_items(studies, "work/"), year=site["year"], root=""),
+    )
 
 
 def render_case(site, studies, i):
@@ -213,6 +249,9 @@ def main():
     (out / "index.html").write_text(render_home(site, studies))
     for i, s in enumerate(studies):
         (out / "work" / f'{s["slug"]}.html').write_text(render_case(site, studies, i))
+    for name in ("frameworks", "writing"):
+        data = json.loads((C / f"{name}.json").read_text())
+        (out / f"{name}.html").write_text(render_section(site, studies, data))
 
     errors = check_links(out)
     for e in errors:

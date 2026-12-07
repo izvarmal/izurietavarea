@@ -1,0 +1,50 @@
+{
+  "slug": "frameworks",
+  "nav": "FRAMEWORKS",
+  "title": "Frameworks and tools | Jaime Izurieta",
+  "description": "The frameworks and field tools Jaime Izurieta built to diagnose commercial districts, align business owners and turn findings into action.",
+  "title_lines": ["Frameworks"],
+  "role_title": "Systems I built to make the work repeatable",
+  "role_desc": "Each tool came out of a real engagement, usually from a point where the work kept stalling the same way. They give owners, district managers and advisory teams a shared language and a sequence to follow.",
+  "frame": {
+    "image": {"base": "storyfront-hospitality", "sizes": [1200, 2200], "alt": "Front and back of card 12, Hospitality, from the Storyfront Deck: the idea, when to play it, its rating and combinations on the front; four moves, a done-when test, a quick win and a trap on the back."},
+    "caption": "Card 12, Hospitality, from the Storyfront Deck, second edition.",
+    "top_left": "Tool", "top_right": "Storyfront Deck", "bottom_left": "Frameworks", "bottom_right": "Design and content, Jaime J. Izurieta"
+  },
+  "rows": [
+    {
+      "title": "The Belonging Pyramid",
+      "label": "A model of the visit",
+      "body": ["How a passerby becomes part of a place, in seven steps. Most storefront advice stops at getting people through the door. The pyramid keeps going, through the sale and past it, to the reasons people return and start to feel the place is theirs.", "I use it to locate where a business or a district is losing people, and to choose the next intervention."],
+      "pyramid": [["Belonging", "Staying"], ["Loyalty", "Staying"], ["Return", "Staying"], ["Transaction", "Doing business"], ["Engagement", "Doing business"], ["Arrival", "Getting in"], ["Awareness", "Getting in"]]
+    },
+    {
+      "title": "Storyfront Deck",
+      "label": "A card game for owners and district managers",
+      "body": ["Forty-eight cards in six families: Choose, Transform, Brand, Stage, Build and Activate. Each card names a move, the symptom that calls for it, how essential it is, what it costs and how long it takes. The back gives four steps, a test for when it is done, a quick win for this week and the most common trap.", "Four games put the deck to work: a 15-minute quick fix for one owner, a plan from idea to opening, a storefront walk for an owner and a district manager, and a budget draft for a workshop of four to eight owners."],
+      "links": [["Used in the Grand Rapids Experience Design Lab", "work/grand-rapids.html"]]
+    },
+    {
+      "title": "Storefront Performance Scorecard",
+      "label": "Field app, storefront level",
+      "body": ["Scores a storefront from 1 to 5 on five dimensions: Legibility, Invitation, Condition and Care, Brand Coherence, and District Contribution, for a total out of 25. The owner's own rating comes first, which is the step that changed how design conversations start.", "It produces a report with practical priorities. It is built to open a conversation with the operator, not to reduce a business to a number."],
+      "links": [["How the self-rating started: Lover's Deli", "work/merced.html"]]
+    },
+    {
+      "title": "Corridor Vital Signs",
+      "label": "Field app, corridor level",
+      "body": ["Reads a whole commercial corridor on five dimensions and twenty indicators: Legibility, Invitation, Brand Coherence, Economic Contribution and Implementation Viability. Every score is labeled by the kind of evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.", "Corridor and storefront scores stay separate. They answer different questions at different scales."]
+    },
+    {
+      "title": "Idea Factory",
+      "label": "Rapid diagnosis",
+      "body": ["Two days in the field and three days of synthesis, producing a short list of strategies a downtown organization can act on. Used in Grand Rapids, Arcadia, Bound Brook, Plainfield and, inside a larger charrette, Midtown Kansas City."],
+      "links": [["Read the Idea Factory case study", "work/idea-factory.html"]]
+    },
+    {
+      "title": "The Storefront Transformation Guide",
+      "label": "Self-guided workbook",
+      "body": ["A workbook that takes an owner through the storefront in four acts, from the business's story to the details on the facade, for owners who will do the work themselves."]
+    }
+  ]
+}

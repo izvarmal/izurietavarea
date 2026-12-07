@@ -1,0 +1,46 @@
+  <main id="main">
+    <section class="hero case-hero" aria-label="Introduction">
+      <h1 class="hero-name">
+{{title_lines}}
+      </h1>
+      <div class="hero-intro">
+        <div class="hero-left hero-copy-group">
+          <p class="hero-role" style="margin-top: 0;">
+            <span class="hero-role-title">{{role_title}}</span>
+            <span class="hero-role-desc">{{role_desc}}</span>
+          </p>
+        </div>
+        <div class="hero-right hero-copy-group"></div>
+      </div>
+    </section>
+
+    <div class="full-bleed-frame storefront-frame">
+      <div class="full-bleed-inner" id="storefront-scroll-target">
+        <div class="frame-meta-row">
+          <span class="frame-label">{{top_left}}</span>
+          <span class="frame-label">{{top_right}}</span>
+        </div>
+        {{frame_body}}
+        <div class="frame-meta-row">
+          <span class="frame-label">{{bottom_left}}</span>
+          <span class="frame-label">{{bottom_right}}</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="case-body" aria-label="{{nav_label}}">
+      <ul class="expertise-list">
+{{rows}}
+      </ul>
+    </section>
+
+    <section class="collaboration" aria-labelledby="collaboration-heading">
+      <div class="collaboration-inner">
+        <h2 class="collaboration-statement" id="collaboration-heading">If your team has an engagement where this kind of work would help, I would like to hear about it.</h2>
+        <div class="collaboration-cta">
+          <a href="#contact" class="text-cta">Discuss a collaboration</a>
+        </div>
+      </div>
+      <div style="height: 156px;" aria-hidden="true"></div>
+    </section>
+  </main>

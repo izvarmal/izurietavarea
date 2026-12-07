@@ -1,0 +1,105 @@
+{
+  "slug": "writing",
+  "nav": "WRITING",
+  "title": "Writing and opinion | Jaime Izurieta",
+  "description": "Books, essays and reports by Jaime Izurieta on storefronts, downtowns, regulation and the economics of commercial districts.",
+  "title_lines": [
+    "Writing"
+  ],
+  "role_title": "Books, essays and opinion",
+  "role_desc": "I write to work out what the field work is telling me, and to give owners and district managers tools they can use without hiring anyone. I write in English and Spanish.",
+  "frame": {
+    "image": {
+      "base": "perfect-sign-cover",
+      "sizes": [
+        800,
+        1400
+      ],
+      "alt": "Cover of How To Choose The Perfect Sign: the title painted on the sign band of a dark green historic storefront with a large multi-pane window."
+    },
+    "caption": "How To Choose The Perfect Sign, a Storefront Mastery picture book. Cover photograph by the author.",
+    "top_left": "Books",
+    "top_right": "2020",
+    "bottom_left": "Writing",
+    "bottom_right": "Text and photographs, Jaime J. Izurieta"
+  },
+  "rows": [
+    {
+      "title": "The Vertical Sidewalk",
+      "label": "Essays, since 2020",
+      "body": [
+        "My newsletter on the ground floors that frame our walks around town: storefronts, downtowns, the rules that shape them and the economics underneath. Its essays argue, among other things, that every Main Street business is a hospitality business, and that regulatory friction holds back more commercial districts than weak demand does."
+      ],
+      "links": [
+        [
+          "Read The Vertical Sidewalk",
+          "https://storefrontmastery.substack.com"
+        ]
+      ]
+    },
+    {
+      "title": "Main Street Mavericks",
+      "label": "Book, 2024",
+      "body": [
+        "Innovation, leadership and a bright future for Main Street businesses. The book looks at local businesses through product, value proposition and operations, and proposes a collaborative path in which the strongest businesses lift the rest of the street. Its taxonomy of Main Street businesses still informs how I read a district."
+      ],
+      "links": [
+        [
+          "About the book",
+          "https://mainstreetmavericks.carrd.co"
+        ],
+        [
+          "Buy the e-book",
+          "https://storefrontmastery.gumroad.com/l/mainstreetmavericks"
+        ]
+      ]
+    },
+    {
+      "title": "The Ten No-B.S. Rules for Successful Storefront Design",
+      "label": "Book, third edition forthcoming in 2027",
+      "body": [
+        "Ten direct rules for owners and place managers who need decisions, not design jargon. The third edition, in English and Spanish, is in production for 2027."
+      ],
+      "links": [
+        [
+          "Books on Gumroad",
+          "https://storefrontmastery.gumroad.com"
+        ]
+      ]
+    },
+    {
+      "title": "How To Choose The Perfect Sign",
+      "label": "Picture book, 2020",
+      "body": [
+        "A short illustrated guide to brand types, typefaces, color, sign types, lighting, materials and sizing, for owners choosing a sign. All photographs are mine."
+      ]
+    },
+    {
+      "title": "Downtown Trends Report",
+      "label": "Annual report, since 2026",
+      "body": [
+        "A yearly read of the forces shaping downtowns and what they mean for district managers and business owners."
+      ],
+      "links": [
+        [
+          "Read the 2027 edition (PDF)",
+          "https://izvarmal.github.io/documents/2027-downtown-trends-report.pdf"
+        ]
+      ]
+    },
+    {
+      "title": "Southern Urbanism Magazine",
+      "label": "Editor and contributor",
+      "body": [
+        "I edit and write for Southern Urbanism Magazine, including its America 250 essay series."
+      ]
+    },
+    {
+      "title": "Opinion in Spanish",
+      "label": "Columnist, El Expreso, Ecuador",
+      "body": [
+        "Until 2026 I wrote an opinion column for the Ecuadorian newspaper El Expreso, in Spanish, on cities, economics and public life."
+      ]
+    }
+  ]
+}

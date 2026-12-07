@@ -198,6 +198,105 @@
       "featured": true
     },
     {
+      "slug": "kearny",
+      "featured": true,
+      "title_lines": [
+        "Kearny"
+      ],
+      "place": "Kearny, New Jersey",
+      "district": "Kearny Urban Enterprise Zone, New Jersey",
+      "discipline": "Storefront upgrade program design",
+      "summary": "Kearny's Urban Enterprise Zone had money for storefront improvements and needed a program that business owners would actually use. I designed the program at the planning stage and now design the storefronts that go through it.",
+      "card": "Design of the Kearny UEZ storefront program in the zone's five-year plan, owner-facing materials, and storefront designs for participating businesses, now in permitting.",
+      "meta": [
+        [
+          "Client",
+          "Kearny Urban Enterprise Zone (KUEZ)",
+          null
+        ],
+        [
+          "Program",
+          "KUEZ Storefront Program (Facade Improvement Program)",
+          null
+        ],
+        [
+          "Period",
+          "2025 to present",
+          null
+        ],
+        [
+          "Status",
+          "Participating storefronts in permitting, December 2026",
+          null
+        ]
+      ],
+      "frame": "Owner presentation, Kearny Storefront Program: who does what.",
+      "image": {
+        "base": "kearny-roles",
+        "sizes": [
+          1200,
+          2200
+        ],
+        "alt": "Slide from the Kearny Storefront Program owner presentation showing four columns of responsibilities: the business owner, the designer, the contractor and the KUEZ.",
+        "label": "Program material, owner presentation"
+      },
+      "sections": [
+        {
+          "title": "Client and context",
+          "tag": "Documented",
+          "body": [
+            "The Kearny Urban Enterprise Zone funds improvements for businesses in its district. As a subconsultant to Mercer Planning, I designed the storefront upgrade component of the KUEZ five-year plan: a program to get business owners to upgrade their storefronts. In 2025 the KUEZ brought me on as the program's facade design consultant."
+          ]
+        },
+        {
+          "title": "The problem",
+          "tag": "Inferred",
+          "body": [
+            "Facade grants often go unused or produce weak results. Owners do not know whether they qualify, what the money can pay for or who does what, and the design is left to whoever builds it. A program has to answer those questions before the first owner walks in."
+          ]
+        },
+        {
+          "title": "What I designed",
+          "tag": "Documented",
+          "body": [
+            "The program terms: grants of up to $15,000 per storefront, a $150 entry fee, construction starting within 3 months and finishing within 12, and a 3-year maintenance covenant. The town pays approved contractors directly, so owners do not have to advance the grant-funded cost.",
+            "The rules: who is eligible, what the money covers (signs, awnings, paint and restoration, windows and doors, exterior lighting, accessibility ramps, outdoor furniture, display design up to 2 feet deep) and what it does not (interior work, roofs and structure, security systems).",
+            "The path: three steps, apply, design and build, with clear roles for the owner, the designer, the contractor and the KUEZ."
+          ]
+        },
+        {
+          "title": "What was delivered",
+          "tag": "Documented",
+          "body": [
+            "The storefront program design within the KUEZ five-year plan, prepared as a subconsultant to Mercer Planning.",
+            "Owner-facing materials: a one-page program summary and a presentation that explains the program in plain language.",
+            "Storefront designs for participating businesses, with guidance for the contractors who build them."
+          ]
+        },
+        {
+          "title": "What changed",
+          "tag": "Documented",
+          "body": [
+            "The program is running. By December 2026, permits for participating storefronts were being processed by Kearny's construction code office, and sign designs had been approved by the fabricator for permitting."
+          ]
+        },
+        {
+          "title": "Evidence and limitations",
+          "tag": "Documented",
+          "body": [
+            "I designed the program at the planning stage. The final program guidelines were prepared by CGP&H, the program administrator, and the KUEZ runs the program. Approved contractors build the work. Construction is under way, so no finished storefronts or business results are claimed yet."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "District plans often end with a recommendation to start a facade program. This is the next step: designing the program so owners apply, the money buys the right things, and every party knows its job."
+          ]
+        }
+      ]
+    },
+    {
       "slug": "perth-amboy",
       "title_lines": [
         "Perth",
@@ -286,6 +385,89 @@
       ],
       "district": "Downtown Perth Amboy, New Jersey",
       "featured": true
+    },
+    {
+      "slug": "panama-city",
+      "featured": false,
+      "title_lines": [
+        "Panama",
+        "City"
+      ],
+      "place": "Panama City, Florida",
+      "district": "Downtown Panama City, Florida",
+      "discipline": "Design guidelines",
+      "summary": "Downtown Panama City's storefront rules were spread across a land development code and an ordinance written for lawyers and planners. I turned them into a guide a business owner can read.",
+      "card": "Building and storefront design guidelines that translate Panama City's land development code into plain language and examples for business owners.",
+      "meta": [
+        [
+          "Client",
+          "City of Panama City, Florida",
+          null
+        ],
+        [
+          "Document",
+          "Building and Storefront Design Guidelines for Downtown Panama City",
+          null
+        ],
+        [
+          "Date",
+          "March 2023",
+          null
+        ],
+        [
+          "Area",
+          "Downtown districts and Harrison Avenue",
+          null
+        ]
+      ],
+      "frame": "Signage spread from the Building and Storefront Design Guidelines for Downtown Panama City.",
+      "image": {
+        "base": "panama-city-signage",
+        "sizes": [
+          1200,
+          2400
+        ],
+        "alt": "Two pages of the Panama City guidelines: the signage code summarized with recommendations on a red panel, and the allowed sign types each illustrated with a photograph.",
+        "label": "Deliverable, design guidelines"
+      },
+      "sections": [
+        {
+          "title": "Client and context",
+          "tag": "Documented",
+          "body": [
+            "The City of Panama City, Florida, was rebuilding its historic downtown under a new strategic vision. Its storefront rules lived in the Unified Land Development Code, in the chapters on zoning, design standards and signs, and in Ordinance 2766, which amended them for downtown."
+          ]
+        },
+        {
+          "title": "The problem",
+          "tag": "Inferred",
+          "body": [
+            "Business owners, landlords and contractors had to decipher code language to learn what a storefront could be. Most would not, and the result is storefronts that comply by accident or not at all."
+          ]
+        },
+        {
+          "title": "What I delivered",
+          "tag": "Documented",
+          "body": [
+            "A 30-page guide for property owners, business owners, architects and contractors. Each topic, from the entrance and signs to awnings, lighting, display windows, materials, color, sidewalk use, security and historic preservation, follows the same pattern: the rule in plain language, recommendations, and photographs of practices to follow and to avoid.",
+            "It also includes a diagram of the parts of a storefront, a planning checklist, and a downtown color palette drawn from the existing facades along Harrison Avenue."
+          ]
+        },
+        {
+          "title": "Evidence and limitations",
+          "tag": "Documented",
+          "body": [
+            "The guide interprets the code; it does not replace it, and it says so on its first page. It applies to the downtown zoning districts and to Harrison Avenue properties up to 15th Street. No outcomes are claimed."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "A code update only works if the people who build storefronts understand it. This is the translation layer between the ordinance and the sidewalk, the same work I did later in Perth Amboy."
+          ]
+        }
+      ]
     },
     {
       "slug": "idea-factory",
@@ -380,188 +562,7 @@
         }
       ],
       "district": "Five downtowns, four states",
-      "featured": true
-    },
-    {
-      "slug": "kearny",
-      "featured": false,
-      "title_lines": [
-        "Kearny"
-      ],
-      "place": "Kearny, New Jersey",
-      "district": "Kearny Urban Enterprise Zone, New Jersey",
-      "discipline": "Storefront upgrade program design",
-      "summary": "Kearny's Urban Enterprise Zone had money for storefront improvements and needed a program that business owners would actually use. I designed the program, wrote its materials, and design the storefronts that go through it.",
-      "card": "Design of the Kearny UEZ storefront program, from its place in the zone's five-year plan to the guidelines, forms and owner materials, plus storefront designs for participating businesses.",
-      "meta": [
-        [
-          "Client",
-          "Kearny Urban Enterprise Zone (KUEZ)",
-          null
-        ],
-        [
-          "Program",
-          "KUEZ Storefront Program (Facade Improvement Program)",
-          null
-        ],
-        [
-          "Period",
-          "2025 to present",
-          null
-        ],
-        [
-          "Status",
-          "Participating storefronts in permitting, December 2026",
-          null
-        ]
-      ],
-      "frame": "Owner presentation, Kearny Storefront Program: who does what.",
-      "image": {
-        "base": "kearny-roles",
-        "sizes": [
-          1200,
-          2200
-        ],
-        "alt": "Slide from the Kearny Storefront Program owner presentation showing four columns of responsibilities: the business owner, the designer, the contractor and the KUEZ.",
-        "label": "Program material, owner presentation"
-      },
-      "sections": [
-        {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "The Kearny Urban Enterprise Zone funds improvements for businesses in its district. As a subconsultant to Mercer Planning, I designed the storefront upgrade component of the KUEZ five-year plan: a program to get business owners to upgrade their storefronts. In 2025 the KUEZ brought me on as the program's facade design consultant."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Inferred",
-          "body": [
-            "Facade grants often go unused or produce weak results. Owners do not know whether they qualify, what the money can pay for or who does what, and the design is left to whoever builds it. A program has to answer those questions before the first owner walks in."
-          ]
-        },
-        {
-          "title": "What I designed",
-          "tag": "Documented",
-          "body": [
-            "The program terms: grants of up to $15,000 per storefront, a $150 entry fee, construction starting within 3 months and finishing within 12, and a 3-year maintenance covenant. The town pays approved contractors directly, so owners do not have to advance the grant-funded cost.",
-            "The rules: who is eligible, what the money covers (signs, awnings, paint and restoration, windows and doors, exterior lighting, accessibility ramps, outdoor furniture, display design up to 2 feet deep) and what it does not (interior work, roofs and structure, security systems).",
-            "The path: three steps, apply, design and build, with clear roles for the owner, the designer, the contractor and the KUEZ."
-          ]
-        },
-        {
-          "title": "What was delivered",
-          "tag": "Documented",
-          "body": [
-            "The program guidelines, application forms, a one-page program summary and a presentation that explains the program to owners in plain language.",
-            "Storefront designs for participating businesses, with guidance for the contractors who build them."
-          ]
-        },
-        {
-          "title": "What changed",
-          "tag": "Documented",
-          "body": [
-            "The program is running. By December 2026, permits for participating storefronts were being processed by Kearny's construction code office, and sign designs had been approved by the fabricator for permitting."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "The KUEZ runs the program with CGP&H as administrator, and approved contractors build the work. Construction is under way, so no finished storefronts or business results are claimed yet."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "District plans often end with a recommendation to start a facade program. This is the next step: designing the program so owners apply, the money buys the right things, and every party knows its job."
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "panama-city",
-      "featured": false,
-      "title_lines": [
-        "Panama",
-        "City"
-      ],
-      "place": "Panama City, Florida",
-      "district": "Downtown Panama City, Florida",
-      "discipline": "Design guidelines",
-      "summary": "Downtown Panama City's storefront rules were spread across a land development code and an ordinance written for lawyers and planners. I turned them into a guide a business owner can read.",
-      "card": "Building and storefront design guidelines that translate Panama City's land development code into plain language and examples for business owners.",
-      "meta": [
-        [
-          "Client",
-          "City of Panama City, Florida",
-          null
-        ],
-        [
-          "Document",
-          "Building and Storefront Design Guidelines for Downtown Panama City",
-          null
-        ],
-        [
-          "Date",
-          "March 2023",
-          null
-        ],
-        [
-          "Area",
-          "Downtown districts and Harrison Avenue",
-          null
-        ]
-      ],
-      "frame": "Signage spread from the Building and Storefront Design Guidelines for Downtown Panama City.",
-      "image": {
-        "base": "panama-city-signage",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "Two pages of the Panama City guidelines: the signage code summarized with recommendations on a red panel, and the allowed sign types each illustrated with a photograph.",
-        "label": "Deliverable, design guidelines"
-      },
-      "sections": [
-        {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "The City of Panama City, Florida, was rebuilding its historic downtown under a new strategic vision. Its storefront rules lived in the Unified Land Development Code, in the chapters on zoning, design standards and signs, and in Ordinance 2766, which amended them for downtown."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Inferred",
-          "body": [
-            "Business owners, landlords and contractors had to decipher code language to learn what a storefront could be. Most would not, and the result is storefronts that comply by accident or not at all."
-          ]
-        },
-        {
-          "title": "What I delivered",
-          "tag": "Documented",
-          "body": [
-            "A 30-page guide for property owners, business owners, architects and contractors. Each topic, from the entrance and signs to awnings, lighting, display windows, materials, color, sidewalk use, security and historic preservation, follows the same pattern: the rule in plain language, recommendations, and photographs of practices to follow and to avoid.",
-            "It also includes a diagram of the parts of a storefront, a planning checklist, and a downtown color palette drawn from the existing facades along Harrison Avenue."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "The guide interprets the code; it does not replace it, and it says so on its first page. It applies to the downtown zoning districts and to Harrison Avenue properties up to 15th Street. No outcomes are claimed."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "A code update only works if the people who build storefronts understand it. This is the translation layer between the ordinance and the sidewalk, the same work I did later in Perth Amboy."
-          ]
-        }
-      ]
+      "featured": false
     }
   ]
 }
