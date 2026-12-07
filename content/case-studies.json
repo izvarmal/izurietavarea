@@ -201,16 +201,38 @@
             "The PDF then became the Storefront Performance Scorecard app. It scores the storefront line by line across five vital signs (upper facade, sign, windows, entrance funnel and lighting), puts the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work.",
             "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so the program can fund solutions that fix many storefronts at once instead of one at a time."
           ],
-          "image": {
-            "base": "scorecard-pdf-to-app",
-            "sizes": [
-              1200,
-              2400
-            ],
-            "alt": "Left: the one-page Storefront Performance Scorecard that owners filled in with Jaime, scoring Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution from 1 to 5, out of 25. Right: the first page of a report from the Scorecard app, with an overall score of 50 of 100 and five vital signs rated healthy, watch or critical.",
-            "caption": "Left: the paper scorecard owners filled in with me. Right: the first page of a report from the app, shown with sample data.",
-            "wide": true
-          }
+          "viewers": [
+            {
+              "title": "The paper scorecard",
+              "pages": [
+                "scorecard-pdf-p1",
+                "scorecard-pdf-p2",
+                "scorecard-pdf-p3"
+              ],
+              "sizes": [
+                640,
+                1275
+              ],
+              "caption": "Filled in with each owner. Three pages: the five dimensions, element disposition and the scoring rubric."
+            },
+            {
+              "title": "The app's report",
+              "pages": [
+                "scorecard-report-p1",
+                "scorecard-report-p2",
+                "scorecard-report-p3",
+                "scorecard-report-p4",
+                "scorecard-report-p5",
+                "scorecard-report-p6",
+                "scorecard-report-p7"
+              ],
+              "sizes": [
+                640,
+                1275
+              ],
+              "caption": "Seven pages, shown with sample data: score, priorities, prescription, budget, verification checklist and full scorecard."
+            }
+          ]
         },
         {
           "title": "What was delivered",

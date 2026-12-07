@@ -68,15 +68,38 @@
           "work/merced.html"
         ]
       ],
-      "image": {
-        "base": "scorecard-pdf-to-app",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "The paper Storefront Performance Scorecard beside the first page of a report from the Scorecard app, shown with sample data.",
-        "wide": true
-      }
+      "viewers": [
+        {
+          "title": "The paper scorecard",
+          "pages": [
+            "scorecard-pdf-p1",
+            "scorecard-pdf-p2",
+            "scorecard-pdf-p3"
+          ],
+          "sizes": [
+            640,
+            1275
+          ],
+          "caption": "Filled in with each owner. Three pages: the five dimensions, element disposition and the scoring rubric."
+        },
+        {
+          "title": "The app's report",
+          "pages": [
+            "scorecard-report-p1",
+            "scorecard-report-p2",
+            "scorecard-report-p3",
+            "scorecard-report-p4",
+            "scorecard-report-p5",
+            "scorecard-report-p6",
+            "scorecard-report-p7"
+          ],
+          "sizes": [
+            640,
+            1275
+          ],
+          "caption": "Seven pages, shown with sample data: score, priorities, prescription, budget, verification checklist and full scorecard."
+        }
+      ]
     },
     {
       "title": "Corridor Vital Signs",

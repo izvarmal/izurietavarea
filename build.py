@@ -143,6 +143,32 @@ def row_figure(im, prefix):
             f'sizes="{sizes}" alt="{esc(im["alt"])}" loading="lazy" decoding="async">{cap}</figure>'), bool(wide)
 
 
+def viewer_html(v, prefix):
+    """A page-by-page document viewer with previous/next arrows and a page counter."""
+    n = len(v["pages"])
+    items = []
+    for k, b in enumerate(v["pages"], 1):
+        srcset = ", ".join(f"{prefix}assets/img/{b}-{w}.jpg {w}w" for w in v["sizes"])
+        items.append(
+            f'<li class="doc-page" aria-roledescription="page" aria-label="Page {k} of {n}">'
+            f'<img src="{prefix}assets/img/{b}-{v["sizes"][0]}.jpg" srcset="{srcset}" '
+            f'sizes="(max-width: 760px) 86vw, 460px" alt="{esc(v["title"])}, page {k} of {n}" '
+            f'width="1275" height="1650" loading="lazy" decoding="async"></li>')
+    cap = f'<p class="frame-label doc-caption">{esc(v["caption"])}</p>' if v.get("caption") else ""
+    return (f'<figure class="doc-viewer" aria-roledescription="document viewer" aria-label="{esc(v["title"])}">'
+            f'<div class="doc-head"><span class="doc-title">{esc(v["title"])}</span>'
+            f'<div class="doc-controls"><button type="button" class="ring-btn doc-prev" aria-label="Previous page">&larr;</button>'
+            f'<span class="doc-count" aria-live="polite"><span class="doc-cur">1</span> / {n}</span>'
+            f'<button type="button" class="ring-btn doc-next" aria-label="Next page">&rarr;</button></div></div>'
+            f'<ol class="doc-track" tabindex="0">{"".join(items)}</ol>{cap}</figure>')
+
+
+def viewers_block(vs, prefix):
+    if not vs:
+        return ""
+    return f'<div class="doc-viewers expertise-content">{"".join(viewer_html(v, prefix) for v in vs)}</div>'
+
+
 def render_section(site, studies, data):
     rows = []
     for r in data["rows"]:
@@ -155,6 +181,7 @@ def render_section(site, studies, data):
             cls = "row-figure wide expertise-content" if im.get("wide") else "row-figure"
             (wide_parts if im.get("wide") else parts).append(f'<figure class="{cls}"><img src="assets/img/{im["base"]}-{im["sizes"][0]}.jpg" srcset="{srcset}" '
                          f'sizes="{"(max-width: 1000px) 100vw, 960px" if im.get("wide") else "220px"}" alt="{esc(im["alt"])}" loading="lazy" decoding="async"></figure>')
+        wide_parts.append(viewers_block(r.get("viewers", []), ""))
         if r.get("pyramid"):
             n = len(r["pyramid"])
             items = "".join(
@@ -206,6 +233,7 @@ def render_case(site, studies, i):
             fig, is_wide = row_figure(sec["image"], "../")
             if is_wide: wide_fig = fig
             else: paras += fig
+        wide_fig += viewers_block(sec.get("viewers", []), "../")
         secs.append(f'''        <li class="expertise-row">
           <span class="expertise-rule" aria-hidden="true"></span>
           <h2 class="expertise-title expertise-content">{esc(sec["title"])}</h2>

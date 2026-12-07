@@ -130,3 +130,32 @@
   set();
   window.addEventListener('scroll', set, { passive: true });
 })();
+
+// Document viewers: arrows, keyboard and swipe page through each report
+(function () {
+  document.querySelectorAll('.doc-viewer').forEach(function (v) {
+    var track = v.querySelector('.doc-track');
+    var pages = track.children.length;
+    var cur = v.querySelector('.doc-cur');
+    var prev = v.querySelector('.doc-prev');
+    var next = v.querySelector('.doc-next');
+    var index = function () { return Math.round(track.scrollLeft / track.clientWidth); };
+    var update = function () {
+      var i = index();
+      cur.textContent = i + 1;
+      prev.disabled = i === 0;
+      next.disabled = i === pages - 1;
+    };
+    var go = function (d) { track.scrollTo({ left: (index() + d) * track.clientWidth }); };
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    });
+    var t;
+    track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(update, 60); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+})();
