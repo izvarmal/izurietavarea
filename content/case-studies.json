@@ -1,0 +1,307 @@
+{
+  "_note": "Publishable case-study copy only. Fees, deal history and private notes live in internal/. 'pending' entries render as labeled placeholders in preview builds and block --release builds. Evidence tags follow the house scale: Documented, Reported, Observed, Proposed, Pending.",
+  "studies": [
+    {
+      "slug": "grand-rapids",
+      "title_lines": ["Grand", "Rapids"],
+      "place": "Grand Rapids, Michigan",
+      "discipline": "Business engagement and program adoption",
+      "summary": "A downtown organization needed its businesses to act on storefront activation. Workshops for owners came first; the client reported a change in attention and commissioned more.",
+      "card": "Workshops with downtown businesses on storefront activation. The client reported more attention to storefront design, stronger customer engagement and growing interest in a window activation grant, and commissioned additional workshops. The client noted the effects were not measured.",
+      "meta": [
+        ["Client", "Downtown organization, Grand Rapids", "Name the organization once permission is confirmed"],
+        ["Engagement", "Idea Factory diagnosis, then business workshops", null],
+        ["Status", "Repeat engagement", null],
+        ["Evidence", "Client-reported, not measured", null]
+      ],
+      "frame": "Placeholder: workshop session or holiday window installation, Grand Rapids, pending authorization.",
+      "sections": [
+        {
+          "title": "Client and context",
+          "tag": "Documented",
+          "body": [
+            "The client is a downtown organization in Grand Rapids, Michigan. The engagement began with an Idea Factory diagnosis of the district and continued with workshops for downtown business owners on storefront design and activation."
+          ],
+          "pending": ["Organization name and program name", "Dates of the diagnosis and of each workshop"]
+        },
+        {
+          "title": "The problem",
+          "tag": "Pending",
+          "body": [
+            "The organization had programs, including a window activation grant, that only work if business owners take them up. The working problem was how to get owners to see their storefronts as part of how they sell."
+          ],
+          "pending": ["Confirm this framing against the Idea Factory report and the original scope"]
+        },
+        {
+          "title": "What I observed",
+          "tag": "Pending",
+          "body": [],
+          "pending": ["Two or three specific field observations from the Idea Factory notes that shaped the workshop content"]
+        },
+        {
+          "title": "My role",
+          "tag": "Documented",
+          "body": [
+            "I led the field diagnosis and designed and delivered the workshops. The workshops gave owners practical activation strategies they could apply to their own storefronts, rather than a district plan they would have to wait for."
+          ],
+          "pending": ["Number of workshops and approximate attendance"]
+        },
+        {
+          "title": "What was delivered",
+          "tag": "Documented",
+          "body": [
+            "An Idea Factory diagnostic report for the district.",
+            "An initial workshop series for business owners, followed by additional workshops the client commissioned after the first engagement."
+          ]
+        },
+        {
+          "title": "What changed",
+          "tag": "Reported",
+          "body": [
+            "In October 2026 the client wrote that, since the workshops, they had noticed greater attention among businesses to storefront design and activation, a stronger emphasis on customer engagement, generally better holiday window installations and growing interest in the window activation grant.",
+            "The client also stated that these effects had not been measured."
+          ],
+          "pending": ["Written permission to cite the client's correspondence and to name its author"]
+        },
+        {
+          "title": "Evidence and limitations",
+          "tag": "Documented",
+          "body": [
+            "The observations above are the client's, reported in writing, with no baseline and no measurement. They do not show increased grant applications, sales or foot traffic, and I do not claim the workshops caused them. The strongest documented signal is commercial: the client bought more workshops."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "Many district strategies stall at the point where individual business owners have to do something. This is the part of an engagement I can carry: talking with owners in their own terms, giving them changes they can make this season, and keeping them engaged long enough for a program to take hold."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "merced",
+      "title_lines": ["Merced"],
+      "place": "Merced, California",
+      "discipline": "Commercial experience and design strategy",
+      "summary": "A storefront upgrade program had funding for improvements. Each participating business needed a specific, buildable direction grounded in how its customers actually arrive and decide.",
+      "card": "Storefront design and experience recommendations for individual businesses in a downtown storefront upgrade program run by United Way of Merced County. Implementation is ongoing.",
+      "meta": [
+        ["Client", "United Way of Merced County", null],
+        ["Program", "Merced Storefront Upgrade Program", null],
+        ["Status", "Implementation ongoing, December 2026", null],
+        ["Evidence", "Deliverables documented; outcomes not yet", null]
+      ],
+      "frame": "Placeholder: existing condition photograph beside a clearly labeled proposed design, Merced, pending authorization.",
+      "sections": [
+        {
+          "title": "Client and context",
+          "tag": "Documented",
+          "body": [
+            "United Way of Merced County runs the Merced Storefront Upgrade Program for businesses in downtown Merced. I was contracted to produce up to nine individual storefront reports, one per participating business."
+          ],
+          "pending": ["Program start date and number of reports delivered to date"]
+        },
+        {
+          "title": "The problem",
+          "tag": "Pending",
+          "body": [
+            "Upgrade funds tend to buy what a business owner already had in mind: a new sign, a coat of paint. The program needed each investment to change how the storefront performs for customers."
+          ],
+          "pending": ["Confirm this framing against the program's stated goals in the contract or RFP"]
+        },
+        {
+          "title": "What I observed",
+          "tag": "Pending",
+          "body": [],
+          "pending": ["One worked example, such as Lover's Deli: what the storefront was doing wrong at street level and why, with owner permission"]
+        },
+        {
+          "title": "My role",
+          "tag": "Documented",
+          "body": [
+            "For each business I assess the storefront from the sidewalk, talk with the owner and write a report with a diagnosis, design and experience recommendations, and guidance that briefs the contractor, sign maker or fabricator on what to change and why. They produce the drawings, specifications and pricing."
+          ],
+          "pending": ["Whether behavioral design, owner co-design or AI-assisted methods were used; claim only what the project records show"]
+        },
+        {
+          "title": "What was delivered",
+          "tag": "Documented",
+          "body": [
+            "Individual storefront reports for participating businesses, including Lover's Deli in downtown Merced."
+          ]
+        },
+        {
+          "title": "What changed",
+          "tag": "Pending",
+          "body": [
+            "Implementation is ongoing as of December 2026. No completed storefronts are documented here yet."
+          ]
+        },
+        {
+          "title": "Evidence and limitations",
+          "tag": "Documented",
+          "body": [
+            "Any design image shown for this project is a proposal unless labeled as completed work. Outcomes will be added only with before and after documentation."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "Corridor plans often end with a recommendation to improve storefronts. This is the step after that: turning a program budget into specific changes at specific businesses, written so an owner can say yes and a contractor can price it."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "perth-amboy",
+      "title_lines": ["Perth", "Amboy"],
+      "place": "Perth Amboy, New Jersey",
+      "discipline": "Regulatory and institutional advisory",
+      "summary": "A city updated the rules that decide what its storefronts can look like. The work connected those rules to commercial objectives and helped officials apply them.",
+      "card": "A retail design code refresh: code upgrades, design guidelines and capacity building for officials on the new retail design rules.",
+      "meta": [
+        ["Client", "City of Perth Amboy", "Confirm the contracting department or agency"],
+        ["Scope", "Code upgrades and design guidelines", null],
+        ["Status", "Delivered", "Confirm adoption status before stating it"],
+        ["Evidence", "Deliverables documented", null]
+      ],
+      "frame": "Placeholder: excerpt from the design guidelines or an annotated code diagram, Perth Amboy, pending authorization.",
+      "sections": [
+        {
+          "title": "Client and context",
+          "tag": "Documented",
+          "body": [
+            "Perth Amboy commissioned a refresh of the parts of its code that govern retail design, along with design guidelines and sessions to bring officials up to date on the new rules."
+          ],
+          "pending": ["Year of the engagement and the specific code sections covered (signage, storefront, facade, design review)"]
+        },
+        {
+          "title": "The problem",
+          "tag": "Pending",
+          "body": [],
+          "pending": ["The original regulatory problem, in the city's terms, from the scope or kickoff records"]
+        },
+        {
+          "title": "What I observed",
+          "tag": "Pending",
+          "body": [],
+          "pending": ["One or two examples of storefronts that complied with the old code and still failed the street"]
+        },
+        {
+          "title": "My role",
+          "tag": "Documented",
+          "body": [
+            "I reviewed the existing provisions, wrote the code upgrades and the design guidelines, and ran capacity-building sessions so the officials who administer the rules understand what changed and why."
+          ],
+          "pending": ["Confirm whether draft ordinance language and business-facing guidelines were part of the deliverable"]
+        },
+        {
+          "title": "What was delivered",
+          "tag": "Documented",
+          "body": [
+            "Code upgrade recommendations, design guidelines and capacity-building sessions for city officials."
+          ]
+        },
+        {
+          "title": "What changed",
+          "tag": "Pending",
+          "body": [],
+          "pending": ["Adoption status of the code changes. Until confirmed, the site makes no claim of adoption or implementation."]
+        },
+        {
+          "title": "Evidence and limitations",
+          "tag": "Documented",
+          "body": [
+            "The work is advisory. Legal review, adoption and enforcement belong to the city. No economic effect is claimed."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code as a designer and as a merchant would. That is the contribution here."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "idea-factory",
+      "title_lines": ["Idea", "Factory"],
+      "place": "Idea Factory",
+      "discipline": "Rapid multidisciplinary strategic diagnosis",
+      "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize, used by four downtown organizations.",
+      "card": "A cross-project look at a rapid diagnostic method used in four communities. Two field days, three reporting days. A pattern to test: weak engagement between downtown organizations and their own businesses.",
+      "meta": [
+        ["Communities", "Grand Rapids, Bound Brook, Plainfield, Arcadia", "Confirm Arcadia's state"],
+        ["Format", "Two field days, three reporting days", null],
+        ["Follow-on", "Grand Rapids commissioned workshops", null],
+        ["Evidence", "Method and deliverables documented", null]
+      ],
+      "frame": "Placeholder: field notebook page or report spread from an Idea Factory engagement, pending authorization.",
+      "sections": [
+        {
+          "title": "Context",
+          "tag": "Documented",
+          "body": [
+            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Four downtown organizations have commissioned it: in Grand Rapids, Michigan; Bound Brook, New Jersey; Plainfield, New Jersey; and Arcadia."
+          ],
+          "pending": ["Arcadia's state and the client organization in each community, with permission to name them"]
+        },
+        {
+          "title": "The problem it addresses",
+          "tag": "Inferred",
+          "body": [
+            "Downtown organizations often need a direction before they can justify a full study. Across these engagements a pattern appears to recur: the organization and its own businesses are not really talking to each other."
+          ],
+          "pending": ["Validate the recurring pattern against all four reports before stating it as a finding"]
+        },
+        {
+          "title": "How it works",
+          "tag": "Documented",
+          "body": [
+            "Two days in the field: walking the district at different times, watching how people use the street, and talking with business owners in their shops. Three days of reporting: connecting what I saw with the organization's priorities and writing a small number of strategies it can act on."
+          ]
+        },
+        {
+          "title": "My role",
+          "tag": "Documented",
+          "body": [
+            "I do the fieldwork, the synthesis, the writing and the visual design of the report."
+          ]
+        },
+        {
+          "title": "What was delivered",
+          "tag": "Documented",
+          "body": [
+            "A diagnostic report for each of the four communities."
+          ],
+          "pending": ["One authorized report spread or diagram to show the reasoning, not only the result"]
+        },
+        {
+          "title": "What changed",
+          "tag": "Documented",
+          "body": [
+            "Grand Rapids went on to commission workshops with its businesses (see the Grand Rapids case study). The organization in Bound Brook has since disbanded, so follow-up there is not possible."
+          ],
+          "pending": ["What Plainfield and Arcadia did with their reports, if documented"]
+        },
+        {
+          "title": "Evidence and limitations",
+          "tag": "Documented",
+          "body": [
+            "Four engagements are a small sample. The reports record recommendations; outcomes depend on what each organization did next, which is documented in only one case."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "The method fits at the front of a larger engagement: a short field immersion that gives the team a grounded read of the district, the businesses and the organization before the expensive work starts."
+          ]
+        }
+      ]
+    }
+  ]
+}

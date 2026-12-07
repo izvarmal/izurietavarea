@@ -1,0 +1,225 @@
+#!/usr/bin/env python3
+"""Build the static site from templates/ and content/ into dist/.
+
+    python3 build.py            preview build (placeholders shown, labeled)
+    python3 build.py --release  refuses to build while any placeholder,
+                                pending item or unverified contact remains
+
+No dependencies beyond the Python standard library.
+"""
+import argparse, html, json, re, shutil, sys
+from html.parser import HTMLParser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+T = ROOT / "templates"
+C = ROOT / "content"
+SRC = ROOT / "src"
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def fill(tpl, **kw):
+    for k, v in kw.items():
+        tpl = tpl.replace("{{" + k + "}}", str(v))
+    left = re.findall(r"\{\{\w+\}\}", tpl)
+    if left:
+        sys.exit(f"Unfilled template slots: {sorted(set(left))}")
+    return tpl
+
+
+def page(head_kw, body, footer_kw):
+    head = (T / "_head.html").read_text()
+    foot = (T / "_footer.html").read_text()
+    # fill head and footer separately so body slots are not touched twice
+    return fill(head, **head_kw) + "\n" + body + "\n" + fill(foot, **footer_kw)
+
+
+def contact_items(site):
+    out = []
+    if site.get("email"):
+        e = esc(site["email"])
+        out.append(f'          <li><a href="mailto:{e}">{e}</a></li>')
+    else:
+        out.append('          <li><span>Email (pending verification)</span></li>')
+    if site.get("linkedin"):
+        out.append(f'          <li><a href="{esc(site["linkedin"])}" rel="me">LinkedIn</a></li>')
+    else:
+        out.append('          <li><span>LinkedIn (pending verification)</span></li>')
+    return "\n".join(out)
+
+
+def work_items(studies, prefix):
+    return "\n".join(
+        f'          <li><a href="{prefix}{s["slug"]}.html">{esc(s["place"])}</a></li>' for s in studies
+    )
+
+
+def title_lines(lines):
+    return "\n".join(
+        f'        <span class="mask-line"><span class="mask-line-inner" data-hero-line="{i}">{esc(l)}</span></span>'
+        for i, l in enumerate(lines, 1)
+    )
+
+
+def pending_box(items, label="Pending verification"):
+    if not items:
+        return ""
+    lis = "".join(f'<li class="placeholder-caption">{esc(p)}</li>' for p in items)
+    return f'<div class="pending-note"><span class="placeholder-tag">{label}</span><ul>{lis}</ul></div>'
+
+
+def render_home(site, studies):
+    by_slug = {s["slug"]: s for s in studies}
+    cells = []
+    for s in studies:
+        cells.append(f'''        <a href="work/{s["slug"]}.html" class="work-cell">
+          <div class="work-cell-top">
+            <span class="micro-label">Where</span>
+            <span class="work-place">{esc(s["place"])}</span>
+          </div>
+          <div class="work-cell-bottom">
+            <span class="micro-label">{esc(s["discipline"])}</span>
+            <p class="work-desc">{esc(s["card"])}</p>
+          </div>
+        </a>''')
+    rows = []
+    for e in site["expertise"]:
+        links = " ".join(
+            f'<a href="work/{w}.html">{esc(by_slug[w]["place"])}</a>' for w in e["work"]
+        )
+        rows.append(f'''        <li class="expertise-row">
+          <span class="expertise-rule" aria-hidden="true"></span>
+          <h3 class="expertise-title expertise-content">{esc(e["title"])}</h3>
+          <div class="expertise-summary-wrap expertise-content">
+            <span class="micro-label">What</span>
+            <p class="expertise-summary">{esc(e["summary"])}</p>
+            <div class="expertise-evidence"><span class="micro-label">See the work</span>{links}</div>
+          </div>
+        </li>''')
+    body = fill((T / "home.html").read_text(), work_cells="\n".join(cells), expertise_rows="\n".join(rows))
+    return page(
+        dict(title=esc(site["home_title"]), description=esc(site["home_description"]), og_type="website", root="", home=""),
+        body,
+        dict(contact_items=contact_items(site), work_items=work_items(studies, "work/"), year=site["year"], root=""),
+    )
+
+
+def render_case(site, studies, i):
+    s = studies[i]
+    n = len(studies)
+    prev_s, next_s = studies[(i - 1) % n], studies[(i + 1) % n]
+    meta = []
+    for label, value, todo in s["meta"]:
+        note = f'<span class="placeholder-caption">To confirm: {esc(todo)}</span>' if todo else ""
+        meta.append(
+            f'            <li><span class="footer-col-label">{esc(label)}</span>'
+            f'<p class="footer-name-value"><strong>{esc(value)}</strong></p>{note}</li>'
+        )
+    secs = []
+    for sec in s["sections"]:
+        paras = "".join(f'<p class="expertise-summary">{esc(p)}</p>' for p in sec["body"])
+        secs.append(f'''        <li class="expertise-row">
+          <span class="expertise-rule" aria-hidden="true"></span>
+          <h2 class="expertise-title expertise-content">{esc(sec["title"])}</h2>
+          <div class="expertise-summary-wrap expertise-content">
+            <span class="micro-label evidence-tag">Evidence: <b>{esc(sec["tag"])}</b></span>
+            {paras}
+            {pending_box(sec.get("pending", []))}
+          </div>
+        </li>''')
+    body = fill(
+        (T / "case-study.html").read_text(),
+        index=i + 1, total=n,
+        title_lines=title_lines(s["title_lines"]),
+        discipline=esc(s["discipline"]), summary=esc(s["summary"]),
+        meta_items="\n".join(meta), frame=esc(s["frame"]), place=esc(s["place"]),
+        sections="\n".join(secs),
+        prev_href=f'{prev_s["slug"]}.html', prev_place=esc(prev_s["place"]),
+        next_href=f'{next_s["slug"]}.html', next_place=esc(next_s["place"]),
+    )
+    return page(
+        dict(title=esc(f'{s["place"]}: {s["discipline"]} | Jaime Izurieta'),
+             description=esc(s["summary"]), og_type="article", root="../", home="../index.html"),
+        body,
+        dict(contact_items=contact_items(site), work_items=work_items(studies, ""), year=site["year"], root="../"),
+    )
+
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.refs, self.ids = [], set()
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if "id" in a:
+            self.ids.add(a["id"])
+        for k in ("href", "src"):
+            if a.get(k):
+                self.refs.append(a[k])
+
+
+def check_links(out):
+    pages, errors = {}, []
+    for f in out.rglob("*.html"):
+        p = Links(); p.feed(f.read_text()); pages[f.resolve()] = p
+    for f, p in pages.items():
+        for r in p.refs:
+            if re.match(r"^(https?:|mailto:|tel:)", r):
+                continue
+            path, _, frag = r.partition("#")
+            target = (f.parent / path).resolve() if path else f
+            if not target.exists():
+                errors.append(f"{f.relative_to(out.resolve())}: missing {r}")
+            elif frag and target.suffix == ".html" and frag not in pages[target].ids:
+                errors.append(f"{f.relative_to(out.resolve())}: missing anchor {r}")
+    return errors
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--release", action="store_true")
+    ap.add_argument("--out", default="dist")
+    args = ap.parse_args()
+
+    site = json.loads((C / "site.json").read_text())
+    studies = json.loads((C / "case-studies.json").read_text())["studies"]
+    out = ROOT / args.out
+    if out.exists():
+        shutil.rmtree(out)
+    (out / "work").mkdir(parents=True)
+    shutil.copytree(SRC / "assets", out / "assets")
+    for extra in ("CNAME",):
+        if (SRC / extra).exists():
+            shutil.copy(SRC / extra, out / extra)
+    (out / ".nojekyll").write_text("")
+
+    (out / "index.html").write_text(render_home(site, studies))
+    for i, s in enumerate(studies):
+        (out / "work" / f'{s["slug"]}.html').write_text(render_case(site, studies, i))
+
+    errors = check_links(out)
+    for e in errors:
+        print("LINK ERROR", e)
+
+    flagged = []
+    for f in sorted(out.rglob("*.html")):
+        t = f.read_text()
+        for word in ("Placeholder", "Pending verification", "pending verification", "To confirm"):
+            c = t.count(word)
+            if c:
+                flagged.append(f"{f.relative_to(out)}: {c} x '{word}'")
+    print(f"Built {len(list(out.rglob('*.html')))} pages into {out.relative_to(ROOT)}/")
+    if flagged:
+        print("Unresolved placeholders (fine for preview, blocked for release):")
+        for x in flagged:
+            print("  ", x)
+    if errors or (args.release and flagged):
+        sys.exit("Release blocked." if args.release else "Build has link errors.")
+
+
+if __name__ == "__main__":
+    main()

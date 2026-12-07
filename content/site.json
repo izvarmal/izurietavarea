@@ -1,0 +1,35 @@
+{
+  "_note": "Site-wide settings. Leave email or linkedin null until verified; the build shows a labeled placeholder and --release refuses to build.",
+  "year": 2026,
+  "email": null,
+  "linkedin": null,
+  "home_title": "Jaime Izurieta | Senior Place & Commercial Strategist",
+  "home_description": "Jaime Izurieta helps advisory teams understand commercial environments, uncover overlooked opportunities and develop strategies grounded in how businesses, people and places actually work.",
+  "expertise": [
+    {
+      "title": "Field intelligence",
+      "summary": "Understanding commercial environments through direct observation and business engagement.",
+      "work": ["idea-factory", "grand-rapids"]
+    },
+    {
+      "title": "Commercial experience strategy",
+      "summary": "Identifying how physical conditions and customer behavior interact, and translating that into practical recommendations.",
+      "work": ["merced", "grand-rapids"]
+    },
+    {
+      "title": "Strategic synthesis",
+      "summary": "Connecting fragmented observations, institutional priorities and opportunities into a coherent direction.",
+      "work": ["idea-factory"]
+    },
+    {
+      "title": "Design and regulatory advisory",
+      "summary": "Aligning physical interventions and regulatory frameworks with commercial objectives.",
+      "work": ["perth-amboy", "merced"]
+    },
+    {
+      "title": "Visual communication and applied technology",
+      "summary": "Making complex findings accessible, using AI-assisted workflows where they demonstrably improve the work.",
+      "work": ["merced"]
+    }
+  ]
+}
