@@ -121,3 +121,12 @@
     document.documentElement.classList.remove('js-ready');
   }
 })();
+
+// Compact the sticky header once the page scrolls
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  var set = function () { header.classList.toggle('is-scrolled', window.scrollY > 12); };
+  set();
+  window.addEventListener('scroll', set, { passive: true });
+})();
