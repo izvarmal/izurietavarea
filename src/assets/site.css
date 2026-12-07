@@ -1115,3 +1115,12 @@ a.ring-btn { text-decoration: none; }
   .stage-card { flex: 0 0 78vw; scroll-snap-align: start; }
 }
 @media (prefers-reduced-motion: reduce) { .stage-img img { transition: none; } .stage-card:hover .stage-img img { transform: none; } }
+
+/* Back to expertise, end of each case study */
+.back-row { padding: 56px var(--margin) 8px; display: flex; justify-content: center; }
+.back-btn { display: inline-flex; align-items: center; gap: 12px; padding: 16px 30px; border: 1px solid var(--accent); border-radius: 999px; font-size: 17px; line-height: 20px; font-weight: 400; color: var(--ink); transition: background-color 220ms ease, color 220ms ease; }
+.back-btn .back-arrow { transition: transform 220ms ease; }
+.back-btn:hover, .back-btn:focus-visible { background: var(--accent); color: #121111; outline: none; }
+.back-btn:hover .back-arrow, .back-btn:focus-visible .back-arrow { transform: translateX(-4px); }
+.back-btn:focus-visible { box-shadow: 0 0 0 3px rgba(215,165,130,0.35); }
+@media (prefers-reduced-motion: reduce) { .back-btn, .back-btn .back-arrow { transition: none; } }
