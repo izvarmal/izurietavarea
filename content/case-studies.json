@@ -33,7 +33,7 @@
           null
         ]
       ],
-      "frame": "Placeholder: Experience Design Lab session, Grand Rapids, October 2023.",
+      "frame": "Experience Design Lab, Downtown Grand Rapids, October 2023. Photo: Isabel Media Studios.",
       "sections": [
         {
           "title": "Client and context",
@@ -63,7 +63,16 @@
           "tag": "Documented",
           "body": [
             "I did the field diagnosis and wrote the report, then designed and taught the Experience Design Lab: a working session where owners applied the ideas to their own businesses, using the first edition of the Storyfront Deck, a card game I developed for owners. About 20 owners registered, including several who had come to the earlier sessions."
-          ]
+          ],
+          "image": {
+            "base": "grand-rapids-lab-table",
+            "sizes": [
+              1200,
+              2400
+            ],
+            "alt": "Jaime talking with two participants at a worktable covered with Storyfront Deck cards and handouts.",
+            "caption": "Working through the Storyfront Deck with participants. Photo: Isabel Media Studios."
+          }
         },
         {
           "title": "What was delivered",
@@ -97,7 +106,16 @@
         }
       ],
       "district": "Downtown Grand Rapids, Michigan",
-      "featured": true
+      "featured": true,
+      "image": {
+        "base": "grand-rapids-lab-room",
+        "sizes": [
+          1200,
+          2400
+        ],
+        "alt": "About twenty business owners and district staff seated at tables in a Grand Rapids shop with brick walls, watching Jaime present a slide titled The System, with Storyfront Deck cards on the screen.",
+        "label": "Experience Design Lab, 2023"
+      }
     },
     {
       "slug": "merced",
