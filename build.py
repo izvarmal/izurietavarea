@@ -30,6 +30,20 @@ def fill(tpl, **kw):
     return tpl
 
 
+SITE_URL = "https://izurietavarea.com/"
+SHARE_IMAGE = "assets/img/jaime-presenting-grand-rapids-1200.jpg"
+
+
+def seo(html, path):
+    """Absolute canonical URL and share image for each page."""
+    tags = (f'<link rel="canonical" href="{SITE_URL}{path}">\n'
+            f'  <meta property="og:url" content="{SITE_URL}{path}">\n'
+            f'  <meta property="og:image" content="{SITE_URL}{SHARE_IMAGE}">\n'
+            f'  <meta property="og:image:alt" content="Jaime Izurieta leading a workshop with business owners in downtown Grand Rapids.">')
+    marker = next(l for l in html.splitlines() if "og:image and canonical URL" in l)
+    return html.replace(marker.strip(), tags).replace('content="summary"', 'content="summary_large_image"')
+
+
 def page(head_kw, body, footer_kw):
     head = (T / "_head.html").read_text()
     foot = (T / "_footer.html").read_text()
@@ -270,12 +284,12 @@ def main():
             shutil.copy(SRC / extra, out / extra)
     (out / ".nojekyll").write_text("")
 
-    (out / "index.html").write_text(render_home(site, studies))
+    (out / "index.html").write_text(seo(render_home(site, studies), ""))
     for i, s in enumerate(studies):
-        (out / "work" / f'{s["slug"]}.html').write_text(render_case(site, studies, i))
+        (out / "work" / f'{s["slug"]}.html').write_text(seo(render_case(site, studies, i), f'work/{s["slug"]}.html'))
     for name in ("frameworks", "writing"):
         data = json.loads((C / f"{name}.json").read_text())
-        (out / f"{name}.html").write_text(render_section(site, studies, data))
+        (out / f"{name}.html").write_text(seo(render_section(site, studies, data), f"{name}.html"))
 
     errors = check_links(out)
     for e in errors:
