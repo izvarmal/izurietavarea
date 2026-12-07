@@ -244,7 +244,7 @@
         }
       ],
       "district": "Downtown Merced, California",
-      "featured": true,
+      "featured": false,
       "frame_partial": "merced-program-map.html",
       "frame_status": "Program design, delivered"
     },

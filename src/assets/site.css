@@ -1199,6 +1199,3 @@ body { padding-bottom: 40px; }
   .pm-phase + .pm-phase { border-left: 0; padding-left: 0; }
   .pm-roles { grid-template-columns: 1fr 1fr; }
 }
-
-/* Five selected cases */
-@media (min-width: 1001px) { .work-grid { grid-template-columns: repeat(5, 1fr); } }
