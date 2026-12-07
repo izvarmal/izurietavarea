@@ -3,16 +3,35 @@
   "studies": [
     {
       "slug": "grand-rapids",
-      "title_lines": ["Grand", "Rapids"],
+      "title_lines": [
+        "Grand",
+        "Rapids"
+      ],
       "place": "Grand Rapids, Michigan",
       "discipline": "Business engagement and program adoption",
-      "summary": "A downtown organization needed its businesses to act on storefront activation. Workshops for owners came first; the client reported a change in attention and commissioned more.",
-      "card": "Workshops with downtown businesses on storefront activation. The client reported more attention to storefront design, stronger customer engagement and growing interest in a window activation grant, and commissioned additional workshops. The client noted the effects were not measured.",
+      "summary": "Downtown Grand Rapids wanted its business owners to treat the storefront as part of how they sell. A field diagnosis came first; the organization brought me back for a workshop, and three years later reported a change in what owners do.",
+      "card": "Downtown Grand Rapids Inc. brought me in to get business owners thinking about their storefronts, then back for a workshop. Three years on, the organization reports better holiday window activations and growing interest in its window grant, while noting that nothing was measured.",
       "meta": [
-        ["Client", "Downtown organization, Grand Rapids", "Name the organization once permission is confirmed"],
-        ["Engagement", "Idea Factory diagnosis, then business workshops", null],
-        ["Status", "Repeat engagement", null],
-        ["Evidence", "Client-reported, not measured", null]
+        [
+          "Client",
+          "Downtown Grand Rapids Inc.",
+          null
+        ],
+        [
+          "Engagement",
+          "Idea Factory diagnosis (2022), Experience Design Lab workshop (2023)",
+          null
+        ],
+        [
+          "Status",
+          "Repeat engagement",
+          null
+        ],
+        [
+          "Evidence",
+          "Client-reported, not measured",
+          null
+        ]
       ],
       "frame": "Placeholder: workshop session or holiday window installation, Grand Rapids, pending authorization.",
       "sections": [
@@ -20,54 +39,56 @@
           "title": "Client and context",
           "tag": "Documented",
           "body": [
-            "The client is a downtown organization in Grand Rapids, Michigan. The engagement began with an Idea Factory diagnosis of the district and continued with workshops for downtown business owners on storefront design and activation."
-          ],
-          "pending": ["Organization name and program name", "Dates of the diagnosis and of each workshop"]
+            "Downtown Grand Rapids Inc. manages the downtown district in Grand Rapids, Michigan. In 2022 I did an Idea Factory field diagnosis of the district and delivered a report. In October 2023 the organization brought me back to run an Experience Design Lab for downtown business owners."
+          ]
         },
         {
           "title": "The problem",
-          "tag": "Pending",
+          "tag": "Reported",
           "body": [
-            "The organization had programs, including a window activation grant, that only work if business owners take them up. The working problem was how to get owners to see their storefronts as part of how they sell."
-          ],
-          "pending": ["Confirm this framing against the Idea Factory report and the original scope"]
+            "In the organization's words, one of the goals of bringing me to Grand Rapids was to get owners to think about improving their storefronts, both for their own retail experience and for the experience of the street as a whole.",
+            "The organization already ran programs that depend on owners taking part, including a holiday window activation grant."
+          ]
         },
         {
           "title": "What I observed",
           "tag": "Pending",
           "body": [],
-          "pending": ["Two or three specific field observations from the Idea Factory notes that shaped the workshop content"]
+          "pending": [
+            "Two or three specific field observations from the 2022 Idea Factory report that shaped the workshop content"
+          ]
         },
         {
           "title": "My role",
           "tag": "Documented",
           "body": [
-            "I led the field diagnosis and designed and delivered the workshops. The workshops gave owners practical activation strategies they could apply to their own storefronts, rather than a district plan they would have to wait for."
-          ],
-          "pending": ["Number of workshops and approximate attendance"]
+            "I did the field diagnosis and wrote the report, then designed and taught the Experience Design Lab: a working session where owners applied the ideas to their own businesses, using a card deck I developed for the purpose. About 20 owners registered, including several who had come to the earlier sessions."
+          ]
         },
         {
           "title": "What was delivered",
           "tag": "Documented",
           "body": [
-            "An Idea Factory diagnostic report for the district.",
-            "An initial workshop series for business owners, followed by additional workshops the client commissioned after the first engagement."
+            "A District Accelerator and Idea Factory report (June 2022).",
+            "The Experience Design Lab workshop and its printed materials (October 2023)."
           ]
         },
         {
           "title": "What changed",
           "tag": "Reported",
           "body": [
-            "In October 2026 the client wrote that, since the workshops, they had noticed greater attention among businesses to storefront design and activation, a stronger emphasis on customer engagement, generally better holiday window installations and growing interest in the window activation grant.",
-            "The client also stated that these effects had not been measured."
+            "Asked in October 2026 whether the work had a measurable outcome, the organization said it could not answer definitively because it had not measured impacts. It reported a broad increase in the quality of, and attention to, storefront design and activation, especially around customer engagement.",
+            "It sees this most clearly in its holiday window activation grant: installations have generally improved in quality, and interest in the grant has kept growing."
           ],
-          "pending": ["Written permission to cite the client's correspondence and to name its author"]
+          "pending": [
+            "Permission from Downtown Grand Rapids Inc. to publish this account and to name the person who gave it"
+          ]
         },
         {
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "The observations above are the client's, reported in writing, with no baseline and no measurement. They do not show increased grant applications, sales or foot traffic, and I do not claim the workshops caused them. The strongest documented signal is commercial: the client bought more workshops."
+            "These are the client's observations, given in writing three years after the work, with no baseline and no measurement. They do not show more grant applications, sales or foot traffic, and I do not claim the workshop caused them. The strongest documented signal is commercial: the organization hired me again."
           ]
         },
         {
@@ -81,16 +102,34 @@
     },
     {
       "slug": "merced",
-      "title_lines": ["Merced"],
+      "title_lines": [
+        "Merced"
+      ],
       "place": "Merced, California",
       "discipline": "Commercial experience and design strategy",
       "summary": "A storefront upgrade program had funding for improvements. Each participating business needed a specific, buildable direction grounded in how its customers actually arrive and decide.",
       "card": "Storefront design and experience recommendations for individual businesses in a downtown storefront upgrade program run by United Way of Merced County. Implementation is ongoing.",
       "meta": [
-        ["Client", "United Way of Merced County", null],
-        ["Program", "Merced Storefront Upgrade Program", null],
-        ["Status", "Implementation ongoing, December 2026", null],
-        ["Evidence", "Deliverables documented; outcomes not yet", null]
+        [
+          "Client",
+          "United Way of Merced County",
+          null
+        ],
+        [
+          "Program",
+          "Merced Downtown Storefront Program",
+          null
+        ],
+        [
+          "Status",
+          "Implementation ongoing, December 2026",
+          null
+        ],
+        [
+          "Evidence",
+          "Deliverables documented; outcomes not yet",
+          null
+        ]
       ],
       "frame": "Placeholder: existing condition photograph beside a clearly labeled proposed design, Merced, pending authorization.",
       "sections": [
@@ -98,9 +137,9 @@
           "title": "Client and context",
           "tag": "Documented",
           "body": [
-            "United Way of Merced County runs the Merced Storefront Upgrade Program for businesses in downtown Merced. I was contracted to produce up to nine individual storefront reports, one per participating business."
+            "United Way of Merced County runs the Merced Downtown Storefront Program for businesses in downtown Merced, with a dedicated project manager. I was contracted to produce up to nine individual storefront reports, one per participating business. Work began with a first group of businesses, and a second group started in October 2026."
           ],
-          "pending": ["Program start date and number of reports delivered to date"]
+          "pending": []
         },
         {
           "title": "The problem",
@@ -108,27 +147,34 @@
           "body": [
             "Upgrade funds tend to buy what a business owner already had in mind: a new sign, a coat of paint. The program needed each investment to change how the storefront performs for customers."
           ],
-          "pending": ["Confirm this framing against the program's stated goals in the contract or RFP"]
+          "pending": [
+            "Confirm this framing against the program's stated goals in the contract or RFP"
+          ]
         },
         {
           "title": "What I observed",
           "tag": "Pending",
           "body": [],
-          "pending": ["One worked example, such as Lover's Deli: what the storefront was doing wrong at street level and why, with owner permission"]
+          "pending": [
+            "One worked example, such as Lover's Deli: what the storefront was doing wrong at street level and why, with owner permission"
+          ]
         },
         {
           "title": "My role",
           "tag": "Documented",
           "body": [
-            "For each business I assess the storefront from the sidewalk, talk with the owner and write a report with a diagnosis, design and experience recommendations, and guidance that briefs the contractor, sign maker or fabricator on what to change and why. They produce the drawings, specifications and pricing."
+            "For each business I assess the storefront, talk with the owner and write a report with a diagnosis, design and experience recommendations, and guidance that briefs the contractor, sign maker or fabricator on what to change and why. They produce the drawings, specifications and pricing.",
+            "The work continues after the report. I revise recommendations with owners, who sometimes choose to keep an element I proposed changing, and help them make specific choices, from redrawing an existing logo for new signage to selecting window shades that fit the storefront."
           ],
-          "pending": ["Whether behavioral design, owner co-design or AI-assisted methods were used; claim only what the project records show"]
+          "pending": [
+            "Whether behavioral design or AI-assisted methods were used; claim only what the project records show"
+          ]
         },
         {
           "title": "What was delivered",
           "tag": "Documented",
           "body": [
-            "Individual storefront reports for participating businesses, including Lover's Deli in downtown Merced."
+            "Individual storefront reports for participating businesses, including Lover's Deli, with revisions after owner feedback."
           ]
         },
         {
@@ -156,16 +202,35 @@
     },
     {
       "slug": "perth-amboy",
-      "title_lines": ["Perth", "Amboy"],
+      "title_lines": [
+        "Perth",
+        "Amboy"
+      ],
       "place": "Perth Amboy, New Jersey",
       "discipline": "Regulatory and institutional advisory",
-      "summary": "A city updated the rules that decide what its storefronts can look like. The work connected those rules to commercial objectives and helped officials apply them.",
-      "card": "A retail design code refresh: code upgrades, design guidelines and capacity building for officials on the new retail design rules.",
+      "summary": "Perth Amboy rewrote the rules that decide what its storefronts and signs can look like. I wrote design guidelines and code recommendations, trained the people who apply the rules, and now review individual sign proposals against them.",
+      "card": "Design guidelines and code recommendations for Perth Amboy's storefront and sign rules, a compliance toolkit and workshop for the people who apply them, and ongoing review of individual sign proposals.",
       "meta": [
-        ["Client", "City of Perth Amboy", "Confirm the contracting department or agency"],
-        ["Scope", "Code upgrades and design guidelines", null],
-        ["Status", "Delivered", "Confirm adoption status before stating it"],
-        ["Evidence", "Deliverables documented", null]
+        [
+          "Client",
+          "City of Perth Amboy, Economic and Community Development",
+          null
+        ],
+        [
+          "Period",
+          "2025 to present",
+          null
+        ],
+        [
+          "Status",
+          "Rules in use; review of sign proposals ongoing",
+          null
+        ],
+        [
+          "Evidence",
+          "Deliverables and city records",
+          null
+        ]
       ],
       "frame": "Placeholder: excerpt from the design guidelines or an annotated code diagram, Perth Amboy, pending authorization.",
       "sections": [
@@ -173,71 +238,101 @@
           "title": "Client and context",
           "tag": "Documented",
           "body": [
-            "Perth Amboy commissioned a refresh of the parts of its code that govern retail design, along with design guidelines and sessions to bring officials up to date on the new rules."
+            "The City of Perth Amboy's Department of Economic and Community Development hired me in 2025 to recommend upgrades to the city's storefront and sign rules and to show, with redesign examples, what those rules should produce. In February 2026 the City Council adopted Ordinance 2284-2026, which replaced the city's sign article and its sidewalk occupation rules."
           ],
-          "pending": ["Year of the engagement and the specific code sections covered (signage, storefront, facade, design review)"]
+          "pending": [
+            "Confirm which of my recommendations made it into Ordinance 2284-2026, so the site can say so precisely"
+          ]
         },
         {
           "title": "The problem",
           "tag": "Pending",
           "body": [],
-          "pending": ["The original regulatory problem, in the city's terms, from the scope or kickoff records"]
+          "pending": [
+            "The city's original problem, in its own terms, from the 2025 proposal or kickoff notes"
+          ]
         },
         {
           "title": "What I observed",
-          "tag": "Pending",
-          "body": [],
-          "pending": ["One or two examples of storefronts that complied with the old code and still failed the street"]
+          "tag": "Observed",
+          "body": [
+            "Signs tend to fail in the same few ways: too many items competing on one facade, windows covered until the shop disappears behind them, and lettering cut in half by window mullions so it cannot be read from the sidewalk. A storefront is not a place to list every product or service. The rules have to make that clear without leaving room for case-by-case arguments."
+          ]
         },
         {
           "title": "My role",
           "tag": "Documented",
           "body": [
-            "I reviewed the existing provisions, wrote the code upgrades and the design guidelines, and ran capacity-building sessions so the officials who administer the rules understand what changed and why."
-          ],
-          "pending": ["Confirm whether draft ordinance language and business-facing guidelines were part of the deliverable"]
+            "I wrote the design guidelines and the code recommendations. In July 2026 I ran a compliance workshop with three tools I developed: a storefront compliance checklist, a signage quick reference and a submission and routing guide, plus compliance guidelines that accompany the design guidelines. In August 2026 I sent the city a memorandum flagging sections that had not yet been amended, with updated draft text for the sign appendix (Appendix B, section 430-62)."
+          ]
         },
         {
           "title": "What was delivered",
           "tag": "Documented",
           "body": [
-            "Code upgrade recommendations, design guidelines and capacity-building sessions for city officials."
+            "Code upgrade recommendations and redesign examples (2025).",
+            "Design guidelines (2025) and compliance guidelines tied to Ordinance 2284-2026 (2026).",
+            "A workshop and three-tool compliance toolkit (July 2026).",
+            "A memorandum and amended Appendix B draft (August 2026)."
           ]
         },
         {
           "title": "What changed",
-          "tag": "Pending",
-          "body": [],
-          "pending": ["Adoption status of the code changes. Until confirmed, the site makes no claim of adoption or implementation."]
+          "tag": "Documented",
+          "body": [
+            "The city now applies the new rules to real applications. City staff and the Perth Amboy Business Improvement Corporation send individual sign and storefront proposals to me for review, and the reviews settle concrete questions: how many items a corner business may show on each street, how much of a window can be covered, and when the answer is simply smaller lettering."
+          ],
+          "pending": [
+            "Whether the August 2026 Appendix B draft has been adopted"
+          ]
         },
         {
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "The work is advisory. Legal review, adoption and enforcement belong to the city. No economic effect is claimed."
+            "Adoption of Ordinance 2284-2026 is a matter of public record. Which provisions trace to my recommendations is still to be confirmed. The work is advisory: legal review, adoption and enforcement belong to the city, and no economic effect is claimed."
           ]
         },
         {
           "title": "Relevance to advisory teams",
           "tag": "Inferred",
           "body": [
-            "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code as a designer and as a merchant would. That is the contribution here."
+            "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code the way a designer and a merchant would, then help staff apply it one application at a time. That is the contribution here."
           ]
         }
       ]
     },
     {
       "slug": "idea-factory",
-      "title_lines": ["Idea", "Factory"],
+      "title_lines": [
+        "Idea",
+        "Factory"
+      ],
       "place": "Idea Factory",
       "discipline": "Rapid multidisciplinary strategic diagnosis",
       "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize, used by four downtown organizations.",
-      "card": "A cross-project look at a rapid diagnostic method used in four communities. Two field days, three reporting days. A pattern to test: weak engagement between downtown organizations and their own businesses.",
+      "card": "A cross-project look at a rapid diagnostic method used by downtown organizations in Michigan, New Jersey and Florida. Two field days, three reporting days. A pattern to test: weak engagement between downtown organizations and their own businesses.",
       "meta": [
-        ["Communities", "Grand Rapids, Bound Brook, Plainfield, Arcadia", "Confirm Arcadia's state"],
-        ["Format", "Two field days, three reporting days", null],
-        ["Follow-on", "Grand Rapids commissioned workshops", null],
-        ["Evidence", "Method and deliverables documented", null]
+        [
+          "Communities",
+          "Grand Rapids MI, Bound Brook NJ, Plainfield NJ, Arcadia FL",
+          "Whether to add Midtown Kansas City"
+        ],
+        [
+          "Format",
+          "Two field days, three reporting days",
+          null
+        ],
+        [
+          "Follow-on",
+          "Grand Rapids commissioned workshops",
+          null
+        ],
+        [
+          "Evidence",
+          "Method and deliverables documented",
+          null
+        ]
       ],
       "frame": "Placeholder: field notebook page or report spread from an Idea Factory engagement, pending authorization.",
       "sections": [
@@ -245,9 +340,11 @@
           "title": "Context",
           "tag": "Documented",
           "body": [
-            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Four downtown organizations have commissioned it: in Grand Rapids, Michigan; Bound Brook, New Jersey; Plainfield, New Jersey; and Arcadia."
+            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Plainfield, New Jersey, for its special improvement district (2025); and Bound Brook, New Jersey."
           ],
-          "pending": ["Arcadia's state and the client organization in each community, with permission to name them"]
+          "pending": [
+            "Permission to name each client organization"
+          ]
         },
         {
           "title": "The problem it addresses",
@@ -255,7 +352,9 @@
           "body": [
             "Downtown organizations often need a direction before they can justify a full study. Across these engagements a pattern appears to recur: the organization and its own businesses are not really talking to each other."
           ],
-          "pending": ["Validate the recurring pattern against all four reports before stating it as a finding"]
+          "pending": [
+            "Validate the recurring pattern against all four reports before stating it as a finding"
+          ]
         },
         {
           "title": "How it works",
@@ -277,7 +376,9 @@
           "body": [
             "A diagnostic report for each of the four communities."
           ],
-          "pending": ["One authorized report spread or diagram to show the reasoning, not only the result"]
+          "pending": [
+            "One authorized report spread or diagram to show the reasoning, not only the result"
+          ]
         },
         {
           "title": "What changed",
@@ -285,7 +386,9 @@
           "body": [
             "Grand Rapids went on to commission workshops with its businesses (see the Grand Rapids case study). The organization in Bound Brook has since disbanded, so follow-up there is not possible."
           ],
-          "pending": ["What Plainfield and Arcadia did with their reports, if documented"]
+          "pending": [
+            "What Plainfield and Arcadia did with their reports, if documented"
+          ]
         },
         {
           "title": "Evidence and limitations",
