@@ -22,8 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      # BUILD_FLAGS: set to "--release" (repo variable) once every placeholder is resolved
-      - run: python3 build.py ${{ vars.BUILD_FLAGS }}
+      # Release mode: the build fails if any placeholder text remains
+      - run: python3 build.py --release
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
