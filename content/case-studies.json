@@ -704,7 +704,16 @@
           "tag": "Documented",
           "body": [
             "I do the fieldwork, the synthesis, the writing and the visual design of the report."
-          ]
+          ],
+          "image": {
+            "base": "midtown-kc-now",
+            "sizes": [
+              600,
+              1024
+            ],
+            "alt": "Jaime at the Midtown KC Now office in Kansas City, beside the organization's red logo wall.",
+            "caption": "At Midtown KC Now, Kansas City, during the June 2025 charrette."
+          }
         },
         {
           "title": "What was delivered",

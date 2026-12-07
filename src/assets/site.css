@@ -1095,3 +1095,23 @@ a.ring-btn { text-decoration: none; }
   .bleed-title { font-size: 28px; }
   .photo-bleed .bleed-img { object-position: var(--pos-m, var(--pos, 50% 50%)); }
 }
+
+/* In the room: speaking and recognition strip */
+.on-stage { padding: 96px 0 24px; }
+.on-stage-inner { padding: 0 var(--margin); }
+.on-stage-heading { margin-top: 28px; max-width: 850px; font-size: 32px; line-height: 1.2; font-weight: 300; letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
+.stage-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.stage-card { margin: 0; }
+.stage-img { aspect-ratio: 4 / 5; overflow: hidden; background: #000; }
+.stage-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 900ms cubic-bezier(.2,.7,.2,1), filter 900ms ease; filter: saturate(0.92); }
+.stage-card:hover .stage-img img { transform: scale(1.04); filter: saturate(1.05); }
+.stage-card figcaption { display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--rule); margin-top: 14px; }
+.stage-title { font-size: 18px; line-height: 23px; font-weight: 400; color: var(--ink); }
+@media (max-width: 1000px) { .stage-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) {
+  .on-stage { padding-top: 64px; }
+  .on-stage-heading { font-size: 24px; }
+  .stage-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-right: calc(-1 * var(--margin)); padding-right: var(--margin); }
+  .stage-card { flex: 0 0 78vw; scroll-snap-align: start; }
+}
+@media (prefers-reduced-motion: reduce) { .stage-img img { transition: none; } .stage-card:hover .stage-img img { transform: none; } }

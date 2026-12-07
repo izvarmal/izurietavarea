@@ -52,7 +52,16 @@
           "Buy the e-book",
           "https://storefrontmastery.gumroad.com/l/mainstreetmavericks"
         ]
-      ]
+      ],
+      "image": {
+        "base": "r-john-anderson-main-street-mavericks",
+        "sizes": [
+          600,
+          1024
+        ],
+        "alt": "Jaime with R. John Anderson at a Congress for the New Urbanism gathering, Anderson holding a copy of Main Street Mavericks.",
+        "caption": "With my mentor R. John Anderson, CNU, and Main Street Mavericks."
+      }
     },
     {
       "title": "The Ten No-B.S. Rules for Successful Storefront Design",
