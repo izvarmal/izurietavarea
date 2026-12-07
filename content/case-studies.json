@@ -313,12 +313,12 @@
       ],
       "place": "Perth Amboy, New Jersey",
       "discipline": "Regulatory and institutional advisory",
-      "summary": "Perth Amboy set out to change the rules that decide what its storefronts and signs look like. I wrote the recommendations and guidelines, then trained the people who apply them.",
-      "card": "Design guidelines and code recommendations for Perth Amboy's storefront and sign rules, a compliance toolkit and workshop for the people who apply them, and ongoing review of individual sign proposals.",
+      "summary": "Perth Amboy's rules for storefronts, signs and sidewalks were scattered across five chapters of its code and worked against each other. I redrafted them as one system, translated them into a guide owners can use, and trained the people who apply them.",
+      "card": "A full redraft of Perth Amboy's storefront, sign and sidewalk rules as one system, a plain-language design guide for owners, and a compliance toolkit for the staff who apply the rules.",
       "meta": [
         [
           "Client",
-          "City of Perth Amboy, Economic and Community Development",
+          "City of Perth Amboy, Office of Economic and Community Development",
           null
         ],
         [
@@ -328,7 +328,7 @@
         ],
         [
           "Scope",
-          "Code recommendations, design guidelines, compliance toolkit",
+          "Code redraft, compliance programs, design guidelines, staff toolkit",
           null
         ],
         [
@@ -337,20 +337,20 @@
           null
         ]
       ],
-      "frame": "Sign standards from the Storefront Design Compliance Guidelines for Perth Amboy, 2026.",
+      "frame": "Wall and projecting sign standards from the Storefront Design Guidelines for Perth Amboy.",
       "sections": [
         {
           "title": "Client and context",
           "tag": "Documented",
           "body": [
-            "The City of Perth Amboy's Department of Economic and Community Development hired me in 2025 to recommend upgrades to the city's storefront and sign rules, and to show, with redesign examples, what those rules should produce on the street."
+            "The City of Perth Amboy's Office of Economic and Community Development had spent a long time compiling research on what was wrong with the rules that shape its commercial streets. In 2025 it hired me to turn those findings into a working regulatory framework for storefronts, signs and sidewalks."
           ]
         },
         {
           "title": "The problem",
-          "tag": "Inferred",
+          "tag": "Documented",
           "body": [
-            "The existing rules allowed storefronts the city did not want, and the people applying them had little to point to when a proposal complied on paper and still failed the street. The city needed better rules and a clear picture of what good compliance looks like."
+            "The city had identified outdated rules, confusing processes and missed opportunities. The rules were spread across five chapters of the code, covering the downtown restaurant district, peddlers, property maintenance, sidewalks and signs, and they did not work together. Peddlers and storefront businesses could claim the same stretch of sidewalk with no rule to decide between them. There were no maintenance standards for storefronts to enforce. Sign design depended on a rigid mid-century table that could not respond to context."
           ]
         },
         {
@@ -361,11 +361,20 @@
           ]
         },
         {
+          "title": "The approach",
+          "tag": "Documented",
+          "body": [
+            "I did not patch the code section by section. The October 2025 report, Reframing Perth Amboy's Retail Design Context, made 49 recommendations with draft language and redrafted two articles in full: sidewalk occupation, and signs, renamed Signage and Architectural Design Standards and expanded to cover facades.",
+            "The premise was to make it easier to do beautiful, safe and profitable things. So the report paired the rules with programs that make compliance the easy path: administrative approval against a pre-approved safety checklist instead of sequential police and fire review; a seasonal sidewalk merchandising permit that a business can only get once its storefront and signs comply; graduated enforcement, with uncorrected violations disqualifying a property from improvement grants; and design assistance, pre-approved design templates, design awards and a business concierge office."
+          ]
+        },
+        {
           "title": "The path",
           "tag": "Documented",
           "body": [
-            "2025: code upgrade recommendations and redesign examples, followed by design guidelines for storefronts and signs.",
-            "February 2026: the City Council adopted Ordinance 2284-2026, replacing the city's sign article and its sidewalk occupation rules.",
+            "October 2025: the report and its draft ordinance language.",
+            "2025: the Storefront Design Guidelines, a plain-language guide for owners in three parts, the sidewalk, signs and the facade, built on checklists and marked examples.",
+            "February 2026: the City Council adopted Ordinance 2284-2026, replacing the city's sign article and its sidewalk rules, the two articles the report had redrafted in full.",
             "July 2026: a compliance workshop with three tools I developed, a storefront compliance checklist, a signage quick reference and a submission and routing guide, plus compliance guidelines tied to the new ordinance.",
             "August 2026: a memorandum flagging sections not yet amended, with updated draft text for the sign appendix."
           ]
@@ -381,27 +390,27 @@
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "The work is advisory. Legal review, adoption and enforcement belong to the city, and no economic effect is claimed."
+            "The work is advisory. Legal review, final ordinance language, adoption and enforcement belong to the city, and no economic effect is claimed."
           ]
         },
         {
           "title": "Relevance to advisory teams",
           "tag": "Inferred",
           "body": [
-            "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code the way a designer and a merchant would, then help staff apply it one application at a time. That is the contribution here."
+            "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code the way a designer and a merchant would, redraft it as a system, and then help staff apply it one application at a time. That is the contribution here."
           ]
         }
       ],
       "district": "Downtown Perth Amboy, New Jersey",
       "featured": true,
       "image": {
-        "base": "perth-amboy-guidelines",
+        "base": "perth-amboy-design-guidelines",
         "sizes": [
           1200,
           2400
         ],
-        "alt": "Two pages of the Perth Amboy Storefront Design Compliance Guidelines: a table of sign types with their key standards and code sections, followed by the rules for windows and window display areas.",
-        "label": "Deliverable, compliance guidelines"
+        "alt": "Two pages of the Perth Amboy Storefront Design Guidelines: checklists for wall signs and projecting signs, each beside a grid of example photographs marked yes or no.",
+        "label": "Deliverable, design guidelines"
       }
     },
     {
@@ -495,12 +504,12 @@
       ],
       "place": "Idea Factory",
       "discipline": "Rapid multidisciplinary strategic diagnosis",
-      "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize. Used by four downtown organizations on its own, and once inside a larger charrette.",
-      "card": "A rapid diagnostic method used by downtown organizations in Michigan, Florida, New Jersey and Missouri, including inside a two-day charrette in Kansas City. Two field days, three reporting days.",
+      "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize. Used by downtown organizations and a city, and once inside a larger charrette.",
+      "card": "A rapid diagnostic method used in Michigan, Florida, New Jersey and Missouri, from district strategy to a city's code reform. Two field days, three reporting days.",
       "meta": [
         [
           "Communities",
-          "Grand Rapids MI, Arcadia FL, Bound Brook NJ, Plainfield NJ, Midtown Kansas City MO",
+          "Grand Rapids MI, Arcadia FL, Bound Brook NJ, Plainfield NJ, Perth Amboy NJ, Midtown Kansas City MO",
           null
         ],
         [
@@ -519,13 +528,13 @@
           null
         ]
       ],
-      "frame": "Placeholder: field notebook page or report spread from an Idea Factory engagement.",
+      "frame": "Cover of the Idea Factory report for the City of Perth Amboy, October 2025.",
       "sections": [
         {
           "title": "Context",
           "tag": "Documented",
           "body": [
-            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Bound Brook, New Jersey (2024); and Plainfield, New Jersey, for its special improvement district (2025).",
+            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Bound Brook, New Jersey (2024); and Plainfield, New Jersey, for its special improvement district (2025). The City of Perth Amboy used it in 2025 as the frame for its code reform.",
             "In June 2025 I took part in a two-day charrette that Midtown KC Now organized with business and property owners on Westport Road in Kansas City, Missouri, aimed at making the stretch from Main Street to Broadway a shopping destination. I applied the same method there and delivered a Midtown KC Idea Factory report afterward."
           ]
         },
@@ -554,21 +563,21 @@
           "title": "What was delivered",
           "tag": "Documented",
           "body": [
-            "A diagnostic report for each community, including Midtown Kansas City, where the report followed the charrette."
+            "A diagnostic report for each engagement, including Midtown Kansas City, where the report followed the charrette, and Perth Amboy, where it carried 49 code recommendations."
           ]
         },
         {
           "title": "What changed",
           "tag": "Documented",
           "body": [
-            "Grand Rapids went on to commission workshops with its businesses (see the Grand Rapids case study). The organization in Bound Brook has since disbanded, so follow-up there is not possible."
+            "Grand Rapids went on to commission workshops with its businesses, and Perth Amboy rewrote its sign and sidewalk rules (see both case studies). The organization in Bound Brook has since disbanded, so follow-up there is not possible."
           ]
         },
         {
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "Five engagements are a small sample. The reports record recommendations; outcomes depend on what each organization did next, which is documented in only one case. In Kansas City I was one participant in a charrette led by the client, so the charrette's results are not mine to claim."
+            "The sample is small. The reports record recommendations; outcomes depend on what each client did next. Two are documented: Grand Rapids hired me back for owner workshops, and Perth Amboy adopted an ordinance replacing the articles its report redrafted. In Kansas City I was one participant in a charrette led by the client, so the charrette's results are not mine to claim."
           ]
         },
         {
@@ -580,7 +589,16 @@
         }
       ],
       "district": "Five downtowns, four states",
-      "featured": false
+      "featured": false,
+      "image": {
+        "base": "perth-amboy-idea-factory-cover",
+        "sizes": [
+          800,
+          1275
+        ],
+        "alt": "Cover of the Idea Factory report Reframing Perth Amboy's Retail Design Context, prepared for the City of Perth Amboy, October 2025, beside a photograph of a historic building.",
+        "label": "Deliverable, Idea Factory report"
+      }
     }
   ]
 }
