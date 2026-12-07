@@ -1062,8 +1062,13 @@ a.ring-btn { text-decoration: none; }
 /* Images inside framework and writing rows */
 .row-figure { margin-top: 22px; }
 .row-figure img { display: block; width: 100%; max-width: 220px; height: auto; border: 1px solid var(--rule); }
+.case-body .row-figure img { max-width: 100%; }
+.row-figure figcaption { margin-top: 8px; }
 .row-figure.wide { grid-column: 1 / -1; margin-top: 40px; }
 .row-figure.wide img { max-width: 960px; margin: 0 auto; }
+.row-figure.wide figcaption { text-align: center; }
 
 .portrait-slot.has-photo { padding: 0; overflow: hidden; }
 .portrait-slot.has-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+
+.frame-figure figcaption a { color: var(--ink); border-bottom: 1px solid var(--rule); }

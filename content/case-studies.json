@@ -107,8 +107,8 @@
       ],
       "place": "Lover's Deli, Merced, California",
       "discipline": "Designing the process, not only the storefront",
-      "summary": "The first storefront in Merced's upgrade program met resistance from its owner. The fix was not a better rendering. It was changing the first question the owner is asked, and that change became two field apps.",
-      "card": "The pilot storefront in Merced's downtown upgrade program. The owner pushed back on the first design, and the friction led to a new first step, owners rating their own storefront, which became two scoring apps.",
+      "summary": "The first storefront in Merced's upgrade program met resistance from its owner. The fix was not a better rendering. It was changing the first question the owner is asked, and that change became two field apps. The storefront is now built.",
+      "card": "The pilot storefront in Merced's downtown upgrade program, now built. The owner pushed back on the first design, and the friction led to a new first step, owners rating their own storefront, which became two scoring apps.",
       "meta": [
         [
           "Client",
@@ -121,17 +121,17 @@
           null
         ],
         [
-          "Period",
-          "2026",
+          "Status",
+          "Built, with a ribbon cutting",
           null
         ],
         [
           "Outcome",
-          "A new intake method and two field apps",
+          "A finished storefront, a new intake method and two field apps",
           null
         ]
       ],
-      "frame": "Lover's Deli: existing facade and two proposed options, May 2026. Proposals, not completed work.",
+      "frame": "Lover's Deli before the program, and after.",
       "sections": [
         {
           "title": "Client and context",
@@ -160,9 +160,19 @@
           "title": "My role",
           "tag": "Documented",
           "body": [
-            "I revised the proposal around what the owner valued. The final design kept the hand-painted wordmark and lit it with gooseneck fixtures, added a striped awning in the deli's green and white, and carried a green and white checkerboard along the base of the storefront, a pattern the owners chose because it matched their interior. I also offered an alternative and said plainly which one I would pick and why, leaving the choice to them.",
+            "I revised the proposal around what the owner valued. The revised design kept the hand-painted wordmark, proposed lighting it with gooseneck fixtures, added a striped awning in the deli's green and white, and carried a green and white checkerboard along the base of the storefront, a pattern the owners chose because it matched their interior. I also offered an alternative and said plainly which one I would pick and why, leaving the choice to them.",
             "Then I changed the method for every business that followed. Before any design work, owners now rate their own storefront against a structured checklist. Design starts from their own diagnosis instead of mine."
-          ]
+          ],
+          "image": {
+            "base": "lovers-deli-options",
+            "sizes": [
+              1200,
+              1500
+            ],
+            "alt": "Comparison sheet: the existing facade, an earlier proposal with a red entrance recess and channel letters, and a revised proposal that keeps the hand-painted wordmark and adds a green and white striped awning.",
+            "caption": "Design options shared with the owner, May 2026. The owner then chose a checkerboard base, which is what was built.",
+            "wide": true
+          }
         },
         {
           "title": "What was delivered",
@@ -176,14 +186,23 @@
           "title": "What changed",
           "tag": "Documented",
           "body": [
-            "The program moved from the pilot to a second group of businesses in October 2026, with owners now rating their storefronts before design begins. Owners in later rounds have still made their own calls, such as keeping an element I proposed changing, but the conversations start from agreement about what needs fixing."
-          ]
+            "The storefront is built. The hand-painted wordmark stayed, now framed by a green and white striped awning, a green and white checkerboard tile base and a round blade sign. The owners, their staff and local officials marked the opening with a ribbon cutting.",
+            "The program moved on to a second group of businesses in October 2026, with owners rating their storefronts before design begins. Owners in later rounds still make their own calls, but the conversations start from agreement about what needs fixing."
+          ],
+          "image": {
+            "base": "lovers-deli-ribbon-cutting",
+            "sizes": [
+              600,
+              768
+            ],
+            "alt": "The Lover's Deli team, holding a certificate, with local officials in front of the finished storefront at the ribbon cutting."
+          }
         },
         {
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "Images on this page are proposals unless labeled otherwise; construction at Lover's Deli is a matter for the owner and contractor. I do not claim the apps have improved outcomes in Merced. What is documented is the friction, the change in method and the tools that came out of it."
+            "The finished storefront is documented in photographs. It differs from my last proposal where the owner chose differently, which is how it should be. I do not claim sales or foot traffic results, and I do not claim the apps have improved outcomes in Merced yet. What is documented is the friction, the change in method, the tools that came out of it and a storefront that got built."
           ]
         },
         {
@@ -197,13 +216,13 @@
       "district": "Downtown Merced, California",
       "featured": true,
       "image": {
-        "base": "lovers-deli-options",
+        "base": "lovers-deli-before-after",
         "sizes": [
           1200,
-          1500
+          1693
         ],
-        "alt": "Three versions of the Lover's Deli facade in downtown Merced: the existing black facade with a hand-painted wordmark; an earlier proposal with a red entrance recess and channel letters; and a revised proposal that keeps the hand-painted wordmark, lights it with gooseneck lamps, adds a green and white striped awning and paints the recess in the brand's green.",
-        "label": "Proposals, May 2026"
+        "alt": "Lover's Deli in downtown Merced before and after. Before: an all-black facade with the hand-painted Lovers Deli wordmark and bare windows. After: the same wordmark kept, a green and white striped awning over the windows, a green and white checkerboard tile base and a round blade sign.",
+        "label": "Before and after, 2026"
       }
     },
     {
@@ -528,7 +547,7 @@
           null
         ]
       ],
-      "frame": "Cover of the Idea Factory report for the City of Perth Amboy, October 2025.",
+      "frame": "Findings and key urban issues from the Idea Factory report for Midtown KC Now, summer 2025.",
       "sections": [
         {
           "title": "Context",
@@ -549,7 +568,8 @@
           "title": "How it works",
           "tag": "Documented",
           "body": [
-            "Two days in the field: walking the district at different times, watching how people use the street, and talking with business owners in their shops. Three days of reporting: connecting what I saw with the organization's priorities and writing a small number of strategies it can act on."
+            "Two days in the field: walking the district at different times, watching how people use the street, and talking with business owners in their shops. Three days of reporting: findings, the district's key issues, and five strategies, each rated for the work, cost and time it takes.",
+            "In Midtown Kansas City the report read the stretch of Westport Road between Broadway and Main Street as a nascent cluster of vintage lifestyle businesses squeezed between a stronger entertainment district and a district without a clear identity, and built five strategies on it: experience, identity, atmosphere, the street wall and incubating the next generation of businesses. In Plainfield it started from the historic building stock and the density of Hispanic food businesses, and its first strategy was a storefront upgrade program with guidelines that interpret the local sign code."
           ]
         },
         {
@@ -564,7 +584,15 @@
           "tag": "Documented",
           "body": [
             "A diagnostic report for each engagement, including Midtown Kansas City, where the report followed the charrette, and Perth Amboy, where it carried 49 code recommendations."
-          ]
+          ],
+          "image": {
+            "base": "idea-factory-covers",
+            "sizes": [
+              900,
+              1700
+            ],
+            "alt": "Covers of two Idea Factory reports: Midtown KC Now, summer 2025, with a photograph of the Kansas City streetcar; and Reframing Perth Amboy's Retail Design Context, October 2025."
+          }
         },
         {
           "title": "What changed",
@@ -591,12 +619,12 @@
       "district": "Five downtowns, four states",
       "featured": false,
       "image": {
-        "base": "perth-amboy-idea-factory-cover",
+        "base": "kc-idea-factory-findings",
         "sizes": [
-          800,
-          1275
+          1200,
+          2400
         ],
-        "alt": "Cover of the Idea Factory report Reframing Perth Amboy's Retail Design Context, prepared for the City of Perth Amboy, October 2025, beside a photograph of a historic building.",
+        "alt": "Two pages of the Midtown KC Now Idea Factory report: findings illustrated with photographs of the new streetcar on Main Street, and five key urban issues for the Westport Road district: identity, imageability, anchoring, street wall gaps and urban comforts.",
         "label": "Deliverable, Idea Factory report"
       }
     }

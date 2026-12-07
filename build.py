@@ -119,6 +119,16 @@ def frame_body(s, prefix="../"):
             f'sizes="100vw" alt="{esc(img["alt"])}" loading="lazy" decoding="async"><figcaption class="frame-label">{esc(s.get("caption") or s["frame"])}</figcaption></figure>')
 
 
+def row_figure(im, prefix):
+    srcset = ", ".join(f'{prefix}assets/img/{im["base"]}-{w}.jpg {w}w' for w in im["sizes"])
+    wide = im.get("wide")
+    cls = "row-figure wide expertise-content" if wide else "row-figure"
+    sizes = "(max-width: 1000px) 100vw, 960px" if wide else "(max-width: 760px) 100vw, 475px"
+    cap = f'<figcaption class="frame-label">{esc(im["caption"])}</figcaption>' if im.get("caption") else ""
+    return (f'<figure class="{cls}"><img src="{prefix}assets/img/{im["base"]}-{im["sizes"][0]}.jpg" srcset="{srcset}" '
+            f'sizes="{sizes}" alt="{esc(im["alt"])}" loading="lazy" decoding="async">{cap}</figure>'), bool(wide)
+
+
 def render_section(site, studies, data):
     rows = []
     for r in data["rows"]:
@@ -177,6 +187,11 @@ def render_case(site, studies, i):
     secs = []
     for sec in s["sections"]:
         paras = "".join(f'<p class="expertise-summary">{esc(p)}</p>' for p in sec["body"])
+        wide_fig = ""
+        if sec.get("image"):
+            fig, is_wide = row_figure(sec["image"], "../")
+            if is_wide: wide_fig = fig
+            else: paras += fig
         secs.append(f'''        <li class="expertise-row">
           <span class="expertise-rule" aria-hidden="true"></span>
           <h2 class="expertise-title expertise-content">{esc(sec["title"])}</h2>
@@ -185,6 +200,7 @@ def render_case(site, studies, i):
             {paras}
             {pending_box(sec.get("pending", []))}
           </div>
+          {wide_fig}
         </li>''')
     body = fill(
         (T / "case-study.html").read_text(),
