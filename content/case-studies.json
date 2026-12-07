@@ -310,13 +310,13 @@
       ],
       "place": "Idea Factory",
       "discipline": "Rapid multidisciplinary strategic diagnosis",
-      "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize, used by four downtown organizations.",
-      "card": "A cross-project look at a rapid diagnostic method used by downtown organizations in Michigan, New Jersey and Florida. Two field days, three reporting days. A pattern to test: weak engagement between downtown organizations and their own businesses.",
+      "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize. Used by four downtown organizations on its own, and once inside a larger charrette.",
+      "card": "A rapid diagnostic method used by downtown organizations in Michigan, Florida, New Jersey and Missouri, including inside a two-day charrette in Kansas City. Two field days, three reporting days.",
       "meta": [
         [
           "Communities",
-          "Grand Rapids MI, Bound Brook NJ, Plainfield NJ, Arcadia FL",
-          "Whether to add Midtown Kansas City"
+          "Grand Rapids MI, Arcadia FL, Plainfield NJ, Bound Brook NJ, Midtown Kansas City MO",
+          null
         ],
         [
           "Format",
@@ -340,7 +340,8 @@
           "title": "Context",
           "tag": "Documented",
           "body": [
-            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Plainfield, New Jersey, for its special improvement district (2025); and Bound Brook, New Jersey."
+            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Plainfield, New Jersey, for its special improvement district (2025); and Bound Brook, New Jersey.",
+            "In June 2025 I took part in a two-day charrette that Midtown KC Now organized with business and property owners on Westport Road in Kansas City, Missouri, aimed at making the stretch from Main Street to Broadway a shopping destination. I applied the same method there and delivered a Midtown KC Idea Factory report afterward."
           ],
           "pending": [
             "Permission to name each client organization"
@@ -374,7 +375,7 @@
           "title": "What was delivered",
           "tag": "Documented",
           "body": [
-            "A diagnostic report for each of the four communities."
+            "A diagnostic report for each community, including Midtown Kansas City, where the report followed the charrette."
           ],
           "pending": [
             "One authorized report spread or diagram to show the reasoning, not only the result"
@@ -394,7 +395,7 @@
           "title": "Evidence and limitations",
           "tag": "Documented",
           "body": [
-            "Four engagements are a small sample. The reports record recommendations; outcomes depend on what each organization did next, which is documented in only one case."
+            "Five engagements are a small sample. The reports record recommendations; outcomes depend on what each organization did next, which is documented in only one case. In Kansas City I was one participant in a charrette led by the client, so the charrette's results are not mine to claim."
           ]
         },
         {
