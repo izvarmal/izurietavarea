@@ -107,7 +107,7 @@
       ],
       "place": "Lover's Deli, Merced, California",
       "discipline": "Designing the process, not only the storefront",
-      "summary": "The first storefront in Merced's upgrade program met resistance from its owner. The fix was not a better rendering. It was changing the first question the owner is asked, and that change became two field apps. The storefront is now built.",
+      "summary": "The first storefront in Merced's upgrade program met resistance from its owner. The fix was to change the first question the owner is asked, and that change became two field apps. The storefront is now built.",
       "card": "The pilot storefront in Merced's downtown upgrade program, now built. The owner pushed back on the first design, and the friction led to a new first step, owners rating their own storefront, which became two scoring apps.",
       "meta": [
         [
@@ -433,6 +433,95 @@
       }
     },
     {
+      "slug": "rochester",
+      "featured": false,
+      "title_lines": [
+        "Rochester"
+      ],
+      "place": "Rochester, Minnesota",
+      "district": "Second Street Corridor, Rochester, Minnesota",
+      "discipline": "Experience strategy for a corridor under construction",
+      "summary": "Rochester was about to tear up Second Street to build a bus rapid transit line. The city needed a way to keep people coming and businesses alive through years of construction. I wrote the experience strategy.",
+      "card": "An experience strategy for Rochester's Second Street corridor during construction of the Link bus rapid transit line: a narrative, designed moments along the work zone, and support for the businesses living through it.",
+      "meta": [
+        [
+          "Client",
+          "City of Rochester, Minnesota",
+          null
+        ],
+        [
+          "Corridor",
+          "Second Street, during Rochester Link BRT construction",
+          null
+        ],
+        [
+          "Delivered",
+          "May 2025",
+          null
+        ],
+        [
+          "Evidence",
+          "Strategy report",
+          null
+        ]
+      ],
+      "frame": "Emotional journey map and narrative thread from the Second Street Corridor Experience Strategy, May 2025.",
+      "image": {
+        "base": "rochester-journey-map",
+        "sizes": [
+          1200,
+          2400
+        ],
+        "alt": "Two pages of the Second Street Corridor Experience Strategy: an emotional journey map that pairs six user personas with four target emotions, joy, wonder, belonging and hope, and the sensory triggers that produce each; and the narrative thread, Rochester's Journey: From Healing to Hope.",
+        "label": "Deliverable, experience strategy"
+      },
+      "sections": [
+        {
+          "title": "Client and context",
+          "tag": "Documented",
+          "body": [
+            "The City of Rochester, Minnesota, was preparing to rebuild Second Street for the Rochester Link bus rapid transit line. The corridor carries a daily mix of residents, Mayo Clinic staff, patients and their families, and visitors, and the businesses along it depend on all of them. The city hired me to write an experience strategy for the construction period."
+          ]
+        },
+        {
+          "title": "The problem",
+          "tag": "Documented",
+          "body": [
+            "Construction on a commercial corridor usually means detours, noise and a slow loss of customers that some businesses do not survive. The city wanted the disruption to work in the corridor's favor: keep people coming, keep businesses visible and solvent, and build public trust in the project while it was still a work zone."
+          ]
+        },
+        {
+          "title": "The approach",
+          "tag": "Documented",
+          "body": [
+            "I treated the construction zone as a place to design for. The strategy starts with world building: six personas drawn from the corridor's real users, an emotional journey map that ties each of them to four target emotions (joy, wonder, belonging and hope) and to the sensory triggers that produce them, and a single narrative, Rochester's Journey: From Healing to Hope, that links the city's history of medical breakthroughs to the rebuilding of its main street.",
+            "From there it designs key experience moments and public space activations along the work zone, and a business support program: story-based marketing, mentorship, service, storefront and operational upgrades, a digital marketplace and a digital detour that keeps businesses findable when the street is not."
+          ]
+        },
+        {
+          "title": "What was delivered",
+          "tag": "Documented",
+          "body": [
+            "The Second Street Corridor Experience Strategy (May 2025), with a pilot intervention for the St. Mary's area and the indicators to evaluate it, and an implementation guide that assigns design, production, operations and funding responsibilities for each recommendation."
+          ]
+        },
+        {
+          "title": "Evidence and limitations",
+          "tag": "Documented",
+          "body": [
+            "This is a strategy. Its design concepts are conceptual, and some of the report's illustrations are AI-generated visual aids, labeled as such in the report. Construction timelines and final indicators were to be set with the city. No outcomes are claimed here."
+          ]
+        },
+        {
+          "title": "Relevance to advisory teams",
+          "tag": "Inferred",
+          "body": [
+            "Infrastructure projects on commercial streets carry a business-survival problem that engineering plans do not address. This is the layer I add: a plan for what people experience and what businesses need during construction, written so the city can assign it, fund it and measure it."
+          ]
+        }
+      ]
+    },
+    {
       "slug": "panama-city",
       "featured": false,
       "title_lines": [
@@ -561,7 +650,7 @@
           "title": "The problem it addresses",
           "tag": "Inferred",
           "body": [
-            "Downtown organizations often need a direction before they can justify a full study, and they need it from someone who has walked their streets rather than read about them. A fresh pair of eyes, given a few days, sees what people who walk the district every day have stopped noticing."
+            "Downtown organizations often need a direction before they can justify a full study, and they need it from someone who has walked their streets. A fresh pair of eyes, given a few days, sees what people who walk the district every day have stopped noticing."
           ]
         },
         {
