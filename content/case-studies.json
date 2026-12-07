@@ -131,7 +131,7 @@
           null
         ]
       ],
-      "frame": "Placeholder: Lover's Deli storefront before, beside the final proposed design (labeled as a proposal).",
+      "frame": "Lover's Deli: existing facade and two proposed options, May 2026. Proposals, not completed work.",
       "sections": [
         {
           "title": "Client and context",
@@ -195,7 +195,16 @@
         }
       ],
       "district": "Downtown Merced, California",
-      "featured": true
+      "featured": true,
+      "image": {
+        "base": "lovers-deli-options",
+        "sizes": [
+          1200,
+          1500
+        ],
+        "alt": "Three versions of the Lover's Deli facade in downtown Merced: the existing black facade with a hand-painted wordmark; an earlier proposal with a red entrance recess and channel letters; and a revised proposal that keeps the hand-painted wordmark, lights it with gooseneck lamps, adds a green and white striped awning and paints the recess in the brand's green.",
+        "label": "Proposals, May 2026"
+      }
     },
     {
       "slug": "kearny",
@@ -328,7 +337,7 @@
           null
         ]
       ],
-      "frame": "Placeholder: excerpt from the design guidelines or an annotated code diagram, Perth Amboy, pending authorization.",
+      "frame": "Sign standards from the Storefront Design Compliance Guidelines for Perth Amboy, 2026.",
       "sections": [
         {
           "title": "Client and context",
@@ -384,7 +393,16 @@
         }
       ],
       "district": "Downtown Perth Amboy, New Jersey",
-      "featured": true
+      "featured": true,
+      "image": {
+        "base": "perth-amboy-guidelines",
+        "sizes": [
+          1200,
+          2400
+        ],
+        "alt": "Two pages of the Perth Amboy Storefront Design Compliance Guidelines: a table of sign types with their key standards and code sections, followed by the rules for windows and window display areas.",
+        "label": "Deliverable, compliance guidelines"
+      }
     },
     {
       "slug": "panama-city",

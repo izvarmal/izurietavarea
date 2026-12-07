@@ -1064,3 +1064,6 @@ a.ring-btn { text-decoration: none; }
 .row-figure img { display: block; width: 100%; max-width: 220px; height: auto; border: 1px solid var(--rule); }
 .row-figure.wide { grid-column: 1 / -1; margin-top: 40px; }
 .row-figure.wide img { max-width: 960px; margin: 0 auto; }
+
+.portrait-slot.has-photo { padding: 0; overflow: hidden; }
+.portrait-slot.has-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
