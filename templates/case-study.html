@@ -20,19 +20,16 @@
       </div>
     </section>
 
-    <div class="full-bleed-frame storefront-frame" role="img" aria-label="{{frame}}">
+    <div class="full-bleed-frame storefront-frame">
       <div class="full-bleed-inner" id="storefront-scroll-target">
         <div class="frame-meta-row">
           <span class="frame-label">Project evidence</span>
           <span class="frame-label">{{place}}</span>
         </div>
-        <div class="frame-center-note">
-          <p>{{frame}}</p>
-          <span>Frame reserved for authorized project material. Proposed designs will be labeled as proposals.</span>
-        </div>
+        {{frame_body}}
         <div class="frame-meta-row">
           <span class="frame-label">{{discipline}}</span>
-          <span class="frame-label">Pending authorization</span>
+          <span class="frame-label">{{frame_status}}</span>
         </div>
       </div>
     </div>

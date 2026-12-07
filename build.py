@@ -53,7 +53,7 @@ def contact_items(site):
 
 def work_items(studies, prefix):
     return "\n".join(
-        f'          <li><a href="{prefix}{s["slug"]}.html">{esc(s["district"])}</a></li>' for s in studies
+        f'          <li><a href="{prefix}{s["slug"]}.html">{esc(s["district"])}</a></li>' for s in studies if s.get("featured", True)
     )
 
 
@@ -74,7 +74,7 @@ def pending_box(items, label="Pending verification"):
 def render_home(site, studies):
     by_slug = {s["slug"]: s for s in studies}
     cells = []
-    for s in studies:
+    for s in [x for x in studies if x.get("featured", True)]:
         cells.append(f'''        <a href="work/{s["slug"]}.html" class="work-cell">
           <div class="work-cell-top">
             <span class="micro-label">Where</span>
@@ -109,6 +109,16 @@ def render_home(site, studies):
     )
 
 
+def frame_body(s):
+    img = s.get("image")
+    if not img:
+        return (f'<div class="frame-center-note"><p>{esc(s["frame"])}</p>'
+                '<span>Frame reserved for authorized project material. Proposed designs will be labeled as proposals.</span></div>')
+    srcset = ", ".join(f'../assets/img/{img["base"]}-{w}.jpg {w}w' for w in img["sizes"])
+    return (f'<figure class="frame-figure"><img src="../assets/img/{img["base"]}-{img["sizes"][0]}.jpg" srcset="{srcset}" '
+            f'sizes="100vw" alt="{esc(img["alt"])}" loading="lazy" decoding="async"><figcaption class="frame-label">{esc(s["frame"])}</figcaption></figure>')
+
+
 def render_case(site, studies, i):
     s = studies[i]
     n = len(studies)
@@ -138,6 +148,7 @@ def render_case(site, studies, i):
         title_lines=title_lines(s["title_lines"]),
         discipline=esc(s["discipline"]), summary=esc(s["summary"]),
         meta_items="\n".join(meta), frame=esc(s["frame"]), place=esc(s["place"]),
+        frame_body=frame_body(s), frame_status=esc(s["image"]["label"]) if s.get("image") else "Pending authorization",
         sections="\n".join(secs),
         prev_href=f'{prev_s["slug"]}.html', prev_place=esc(prev_s["district"]),
         next_href=f'{next_s["slug"]}.html', next_place=esc(next_s["district"]),
