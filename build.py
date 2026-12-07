@@ -174,7 +174,7 @@ def frame_body(s, prefix="../"):
         return (f'<div class="video-group">{side_html}<figure class="frame-figure frame-video"><video controls playsinline preload="metadata" '
                 f'poster="{prefix}assets/video/{v["poster"]}" width="{v["width"]}" height="{v["height"]}" aria-label="{esc(v["alt"])}">'
                 f'<source src="{prefix}assets/video/{v["src"]}" type="video/mp4"></video>'
-                f'<figcaption class="frame-label">{esc(v["caption"])}</figcaption></figure></div>')
+                + (f'<figcaption class="frame-label">{esc(v["caption"])}</figcaption>' if v.get("caption") else "") + '</figure></div>')
     img = s.get("image")
     if not img:
         return (f'<div class="frame-center-note"><p>{esc(s["frame"])}</p>'
