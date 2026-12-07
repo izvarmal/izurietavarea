@@ -156,10 +156,17 @@ def frame_body(s, prefix="../"):
         return (T / "partials" / s["frame_partial"]).read_text()
     if s.get("video"):
         v = s["video"]
-        return (f'<figure class="frame-figure frame-video"><video controls playsinline preload="metadata" '
+        side = v.get("side")
+        side_html = ""
+        if side:
+            steps = "".join(f"<li>{esc(x)}</li>" for x in side.get("steps", []))
+            side_html = (f'<div class="video-side"><span class="micro-label">{esc(side["kicker"])}</span>'
+                         f'<p class="video-title">{esc(side["title"])}</p><p class="video-text">{esc(side["body"])}</p>'
+                         + (f'<ol class="video-steps">{steps}</ol>' if steps else "") + '</div>')
+        return (f'<div class="video-group">{side_html}<figure class="frame-figure frame-video"><video controls playsinline preload="metadata" '
                 f'poster="{prefix}assets/video/{v["poster"]}" width="{v["width"]}" height="{v["height"]}" aria-label="{esc(v["alt"])}">'
                 f'<source src="{prefix}assets/video/{v["src"]}" type="video/mp4"></video>'
-                f'<figcaption class="frame-label">{esc(v["caption"])}</figcaption></figure>')
+                f'<figcaption class="frame-label">{esc(v["caption"])}</figcaption></figure></div>')
     img = s.get("image")
     if not img:
         return (f'<div class="frame-center-note"><p>{esc(s["frame"])}</p>'

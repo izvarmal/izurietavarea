@@ -399,7 +399,18 @@
         "width": 720,
         "height": 900,
         "alt": "Corridor Vital Signs walkthrough: count the corridor, rate every storefront from a phone, and the scorecard fills itself into a report.",
-        "caption": "Corridor Vital Signs, in 41 seconds: count the corridor, rate every storefront on a phone, and the report builds itself."
+        "caption": "Walkthrough, 41 seconds.",
+        "side": {
+          "kicker": "Corridor Vital Signs",
+          "title": "A corridor, scored from a phone.",
+          "body": "The second field app reads a whole commercial corridor as you walk it, and turns what you record into a report.",
+          "steps": [
+            "Count the corridor: entry points, parking, transit, trees and the winning asset.",
+            "Rate every storefront: six checks, one tap each.",
+            "The scorecard fills itself.",
+            "Then it becomes the report: findings, winning assets and recommendations for every vital sign."
+          ]
+        }
       },
       "frame_status": "Walkthrough video, 41 seconds"
     },
