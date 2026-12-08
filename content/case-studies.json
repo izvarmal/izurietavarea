@@ -992,22 +992,13 @@
                     "body": [
                         "Science cities are usually planned as campuses and technology parks: closed, single-use and empty after hours. We asked a different question: what would it take for Yachay to be a real town, where knowledge is shared on the street as well as made in the lab?",
                         "Our first answer was to attach the new city to Urcuquí, the existing town next to the site. A connecting neighborhood joins the two, so Yachay starts as part of Urcuquí's story and grows from there, instead of starting as an island."
-                    ],
-                    "image": {
-                        "base": "yachay-sketch",
-                        "sizes": [
-                            1200
-                        ],
-                        "alt": "A hand-drawn plan in ink and gray wash showing irregular blocks, a winding main street and small plazas.",
-                        "caption": "Hand-drawn study of the urban fabric from the concept phase."
-                    }
+                    ]
                 },
                 {
                     "title": "The concept",
                     "tag": "Documented",
                     "body": [
-                        "The city is built from walkable neighborhoods, each with what daily life needs within a five-minute walk, so it works from the first neighborhood built and keeps working if construction slows. The university and the science park sit inside the street grid as neighborhoods of their own, without fences or a campus edge.",
-                        "The plan keeps what was already on the land: ancestral irrigation channels such as the Acequia del Gran Cacique, old paths, tree lines and archaeological sites. Three networks run through every neighborhood: green corridors that link the parks, blue corridors that follow the irrigation channels and collect rainwater, and a civic corridor that places the city's landmark buildings along its walks."
+                        "The city is built from walkable neighborhoods that each work on their own, so Yachay functions from the first one built. The university and the science park sit inside the street grid instead of behind a campus edge, and the plan keeps what was already on the land: ancestral irrigation channels, old paths and archaeological sites."
                     ],
                     "image": {
                         "base": "yachay-street-rendering",
@@ -1022,8 +1013,7 @@
                     "title": "Transect and code",
                     "tag": "Documented",
                     "body": [
-                        "We zoned the city with a transect, from protected land and farmland (T1 and T2) through neighborhood, town center and business core zones (T3 to T6), with special zones for the university and the science park. Each block takes a zone, and neighborhoods can move up the transect as they mature, so the city grows in place instead of spreading.",
-                        "A form-based code turns the transect into rules for building: heights, frontages, shopfronts, sidewalks, open space types and building types for each zone, with a transfer of development rights program for the tallest blocks."
+                        "A transect zones the city from protected land and farmland to the town center and business core, so neighborhoods grow in place as they mature. A form-based code turns those zones into rules for building."
                     ],
                     "image": {
                         "base": "yachay-transect",
@@ -1038,22 +1028,7 @@
                     "title": "What was delivered",
                     "tag": "Documented",
                     "body": [
-                        "A concept report on applying smart growth and transect planning to Yachay (June 2012); an application report with the urban plan and the design of the city's elements and systems (July 2012); a form-based code; and an activation and urban development plan. The government validated the concept and used it as its brief to the IFEZ planners."
-                    ],
-                    "image": {
-                        "base": "yachay-code-t5",
-                        "sizes": [
-                            1061
-                        ],
-                        "alt": "A page of the Yachay form-based code for the T5 town center zone, with permitted uses, heights, lot coverage and frontage rules beside a height diagram and a lot coverage diagram.",
-                        "caption": "The T5 town center page of the form-based code."
-                    }
-                },
-                {
-                    "title": "Team",
-                    "tag": "Documented",
-                    "body": [
-                        "I led a concept team of architects: Andrés Cevallos, Santiago Sánchez, Karina Jijón, Alina López and Sofía Galeas, working with Diego Hurtado and Pamela Mendieta on regional mobility."
+                        "A concept report, an application report with the urban plan, a form-based code, and an activation and urban development plan, all in 2012. The government validated the concept and used it as its brief to the master planners."
                     ]
                 },
                 {
