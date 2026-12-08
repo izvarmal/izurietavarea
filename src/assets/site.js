@@ -168,7 +168,9 @@
   var send = form.querySelector('.contact-send');
   var summary = form.querySelector('.contact-error-summary');
   var thanks = section.querySelector('.contact-thanks');
-  var ENDPOINT = 'https://formsubmit.co/ajax/jaime@storefrontmastery.com';
+  var ENDPOINT = 'https://api.web3forms.com/submit';
+  // Web3Forms public access key: it only lets visitors send notes to Jaime's inbox
+  var ACCESS_KEY = '67f7a0c8-1e5a-4d6f-9d92-e2e913b09ae7';
   var fields = {
     name: function (v) { return v.trim().length > 0; },
     email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); },
@@ -211,13 +213,13 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
+        access_key: ACCESS_KEY,
         name: form.elements.name.value.trim(),
         email: form.elements.email.value.trim(),
         message: form.elements.message.value.trim(),
-        _subject: 'izurietavarea.com: collaboration note from ' + form.elements.name.value.trim(),
-        _replyto: form.elements.email.value.trim(),
-        _template: 'table',
-        _captcha: 'false'
+        subject: 'izurietavarea.com: collaboration note from ' + form.elements.name.value.trim(),
+        from_name: 'izurietavarea.com',
+        botcheck: false
       })
     }).then(function (r) {
       if (!r.ok) throw new Error('send failed');
