@@ -238,3 +238,70 @@
     });
   });
 })();
+
+// Latest essay from The Vertical Sidewalk, read live from the Substack feed through the izv-relay Worker
+(function () {
+  var box = document.querySelector('[data-latest-feed]');
+  if (!box || !window.fetch || !window.DOMParser) return;
+  var RELAY = 'https://izv-relay.still-brook-5e5b.workers.dev/?';
+  var FEED = 'https://storefrontmastery.substack.com/feed';
+  var via = function (u) { return RELAY + encodeURIComponent(u); };
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  }
+  fetch(via(FEED)).then(function (r) {
+    if (!r.ok) throw new Error('feed ' + r.status);
+    return r.text();
+  }).then(function (xml) {
+    var doc = new DOMParser().parseFromString(xml, 'application/xml');
+    var item = doc.querySelector('channel > item');
+    if (!item) return;
+    var get = function (t) { var n = item.getElementsByTagName(t)[0]; return n ? n.textContent.trim() : ''; };
+    var title = get('title'), link = get('link'), sub = get('description');
+    if (!title || link.indexOf('https://') !== 0) return;
+    var date = '';
+    var d = new Date(get('pubDate'));
+    if (!isNaN(d)) date = d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    var excerpt = '';
+    var encoded = item.getElementsByTagNameNS('http://purl.org/rss/1.0/modules/content/', 'encoded')[0];
+    if (encoded) {
+      var body = new DOMParser().parseFromString(encoded.textContent, 'text/html');
+      var paras = Array.prototype.map.call(body.querySelectorAll('p'), function (p) { return p.textContent.trim(); })
+        .filter(function (t) { return t.length > 60; });
+      if (paras.length) {
+        excerpt = paras[0];
+        if (excerpt.length > 320) excerpt = excerpt.slice(0, 320).replace(/\s+\S*$/, '').replace(/[,;:]$/, '') + '…';
+      }
+    }
+    var a = el('a', 'latest-post');
+    a.href = link;
+    a.rel = 'noopener';
+    var bodyEl = el('div', 'latest-body');
+    bodyEl.appendChild(el('span', 'micro-label', 'Latest essay'));
+    if (date) bodyEl.appendChild(el('span', 'latest-date', date));
+    bodyEl.appendChild(el('p', 'latest-title', title));
+    if (sub) bodyEl.appendChild(el('p', 'latest-sub', sub));
+    if (excerpt) bodyEl.appendChild(el('p', 'latest-excerpt', excerpt));
+    var cta = el('span', 'latest-cta', 'Read on The Vertical Sidewalk ');
+    var arrow = el('span', '', '→'); arrow.setAttribute('aria-hidden', 'true'); cta.appendChild(arrow);
+    bodyEl.appendChild(cta);
+    a.appendChild(bodyEl);
+    box.appendChild(a);
+    box.hidden = false;
+    // Cover image, also through the relay, so visitors' browsers only talk to this site and its relay
+    var enc = item.getElementsByTagName('enclosure')[0];
+    var src = enc && /^image\//.test(enc.getAttribute('type') || '') ? enc.getAttribute('url') : '';
+    if (src) {
+      fetch(via(src)).then(function (r) { if (!r.ok) throw new Error('img'); return r.blob(); }).then(function (b) {
+        var img = el('img', 'latest-img');
+        img.alt = '';
+        img.decoding = 'async';
+        img.src = URL.createObjectURL(b);
+        a.insertBefore(img, bodyEl);
+      }).catch(function () {});
+    }
+  }).catch(function () { /* feed unavailable: the section simply shows no card */ });
+})();

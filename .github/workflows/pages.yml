@@ -4,9 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Rebuild every six hours so the latest Vertical Sidewalk essay appears on the Writing page
-  schedule:
-    - cron: "17 */6 * * *"
 
 permissions:
   contents: read

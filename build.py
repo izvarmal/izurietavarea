@@ -300,7 +300,8 @@ def render_section(site, studies, data):
                          f'sizes="{"(max-width: 1000px) 100vw, 960px" if im.get("wide") else "220px"}" alt="{esc(im["alt"])}" loading="lazy" decoding="async"></figure>')
         wide_parts.append(viewers_block(r.get("viewers", []), ""))
         if r.get("latest_substack"):
-            wide_parts.append(f'<div class="latest-wrap expertise-content">{latest_post_html(LATEST)}</div>' if LATEST else "")
+            # Filled in the visitor's browser from the Substack feed, through the izv-relay Worker (see relay/)
+            wide_parts.append('<div class="latest-wrap expertise-content" data-latest-feed hidden></div>')
         if r.get("pyramid"):
             n = len(r["pyramid"])
             items = "".join(
@@ -441,7 +442,6 @@ def main():
         if (SRC / extra).exists():
             shutil.copy(SRC / extra, out / extra)
     (out / ".nojekyll").write_text("")
-    LATEST = latest_substack(out)
 
     (out / "index.html").write_text(seo(render_home(site, studies), ""))
     for i, s in enumerate(studies):
