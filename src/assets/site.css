@@ -1337,3 +1337,14 @@ body { padding-bottom: 40px; }
   .about-row:nth-child(even) .about-figs { order: 1; }
   .about-figs { max-width: 420px; }
 }
+
+/* About gallery under the bio */
+.about-gallery { grid-template-columns: repeat(3, 1fr); margin-top: 56px; }
+.about-gallery .stage-img { aspect-ratio: 4 / 3; }
+@media (max-width: 1000px) { .about-gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .about-gallery { display: flex; } }
+.about-gallery { grid-template-columns: repeat(6, 1fr); gap: 16px; row-gap: 32px; }
+.about-gallery .stage-img { aspect-ratio: 4 / 5; }
+.about-gallery .stage-title { font-size: 16px; line-height: 20px; }
+@media (max-width: 1000px) { .about-gallery { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) { .about-gallery { display: flex; } }
