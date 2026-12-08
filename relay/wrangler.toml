@@ -1,3 +1,5 @@
 name = "izv-relay"
 main = "index.js"
 compatibility_date = "2023-04-17"
+# Serve the relay at izv-relay.still-brook-5e5b.workers.dev
+workers_dev = true
