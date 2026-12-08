@@ -31,7 +31,7 @@ def fill(tpl, **kw):
 
 
 SITE_URL = "https://izurietavarea.com/"
-SHARE_IMAGE = "assets/img/jaime-presenting-grand-rapids-1200.jpg"
+SHARE_IMAGE = "assets/img/share-showtime-on-main-1200.jpg"
 
 
 def seo(html, path):
