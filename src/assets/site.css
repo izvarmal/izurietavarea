@@ -1275,3 +1275,23 @@ body { padding-bottom: 40px; }
 /* Storefront Mastery link in the About heading */
 .about-heading a { color: inherit; border-bottom: 1px solid var(--accent); transition: color 180ms ease; }
 .about-heading a:hover, .about-heading a:focus-visible { color: var(--accent); }
+
+/* Where I fit */
+.fit { padding: 120px var(--margin) 0; }
+.fit-heading { margin-top: 28px; max-width: 850px; font-size: 32px; line-height: 38px; font-weight: 300; letter-spacing: -0.5px; color: var(--ink); }
+.fit-list { list-style: none; margin-top: 56px; }
+.fit-row { display: grid; grid-template-columns: 42% 58%; border-top: 1px solid var(--rule); padding: 24px 0 48px; }
+.fit-title { font-size: 24px; line-height: 29px; font-weight: 300; letter-spacing: -0.3px; color: var(--ink); padding-right: var(--gutter); }
+.fit-body { max-width: 560px; font-size: 18px; line-height: 26px; font-weight: 300; color: var(--muted-alt); }
+.fit-body p + p { margin-top: 14px; }
+.fit-body strong { font-weight: 400; color: var(--ink); }
+.fit-points { list-style: none; }
+.fit-points li { padding: 6px 0 6px 18px; position: relative; }
+.fit-points li::before { content: ""; position: absolute; left: 0; top: 17px; width: 8px; height: 1px; background: var(--accent); }
+@media (max-width: 760px) {
+  .fit { padding-top: 80px; }
+  .fit-heading { font-size: 24px; line-height: 30px; }
+  .fit-row { grid-template-columns: 1fr; gap: 14px; }
+  .fit-title { font-size: 20px; line-height: 25px; }
+  .fit-body { font-size: 16px; line-height: 23px; }
+}
