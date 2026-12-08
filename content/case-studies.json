@@ -1,939 +1,1063 @@
 {
-  "_note": "Publishable case-study copy only. Fees, deal history and private notes live in internal/. 'pending' entries render as labeled placeholders in preview builds and block --release builds. Evidence tags follow the house scale: Documented, Reported, Observed, Proposed, Pending.",
-  "studies": [
-    {
-      "slug": "grand-rapids",
-      "title_lines": [
-        "Grand",
-        "Rapids"
-      ],
-      "place": "Grand Rapids, Michigan",
-      "discipline": "Business engagement and program adoption",
-      "summary": "Downtown Grand Rapids wanted its business owners to treat the storefront as part of how they sell. A field diagnosis came first; the organization brought me back for a workshop, and three years later reported a change in what owners do.",
-      "card": "Downtown Grand Rapids Inc. brought me in to get business owners thinking about their storefronts, then back for a workshop. Three years on, the organization reports better holiday window activations and growing interest in its window grant, while noting that nothing was measured.",
-      "meta": [
-        [
-          "Client",
-          "Downtown Grand Rapids Inc.",
-          null
-        ],
-        [
-          "Engagement",
-          "Idea Factory diagnosis (2022), Experience Design Lab workshop (2023)",
-          null
-        ],
-        [
-          "Status",
-          "Repeat engagement",
-          null
-        ],
-        [
-          "Evidence",
-          "Client-reported, not measured",
-          null
-        ]
-      ],
-      "frame": "Experience Design Lab, Downtown Grand Rapids, October 2023. Photo: Downtown Grand Rapids Inc.",
-      "sections": [
+    "_note": "Publishable case-study copy only. Fees, deal history and private notes live in internal/. 'pending' entries render as labeled placeholders in preview builds and block --release builds. Evidence tags follow the house scale: Documented, Reported, Observed, Proposed, Pending.",
+    "studies": [
         {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "Downtown Grand Rapids Inc. manages the downtown district in Grand Rapids, Michigan. In 2022 I did an Idea Factory field diagnosis of the district and delivered a report. In October 2023 the organization brought me back to run an Experience Design Lab for downtown business owners."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Reported",
-          "body": [
-            "In the organization's words, one of the goals of bringing me to Grand Rapids was to get owners to think about improving their storefronts, both for their own retail experience and for the experience of the street as a whole.",
-            "The organization already ran programs that depend on owners taking part, including a holiday window activation grant."
-          ]
-        },
-        {
-          "title": "What I observed",
-          "tag": "Documented",
-          "body": [
-            "Downtown's crowds gathered in a few places, and Monroe Center sat just outside the edge most visitors drew in their heads. The 2022 report set its boundary around that gap: shifting the perceived edge of downtown to take in Monroe Center, and pulling foot traffic from the parts of downtown that already draw large numbers of people."
-          ],
-          "pending": []
-        },
-        {
-          "title": "My role",
-          "tag": "Documented",
-          "body": [
-            "I did the field diagnosis and wrote the report, then designed and taught the Experience Design Lab: a working session where owners applied the ideas to their own businesses, using the first edition of the Storyfront Deck, a card game I developed for owners. About 20 owners registered, including several who had come to the earlier sessions."
-          ],
-          "image": {
-            "base": "grand-rapids-lab-table",
-            "sizes": [
-              1200,
-              2400
+            "slug": "grand-rapids",
+            "title_lines": [
+                "Grand",
+                "Rapids"
             ],
-            "alt": "Jaime talking with two participants at a worktable covered with Storyfront Deck cards and handouts.",
-            "caption": "Working through the Storyfront Deck with participants. Photo: Downtown Grand Rapids Inc."
-          }
-        },
-        {
-          "title": "What was delivered",
-          "tag": "Documented",
-          "body": [
-            "A District Accelerator and Idea Factory report (June 2022).",
-            "The Experience Design Lab workshop and its printed materials (October 2023)."
-          ]
-        },
-        {
-          "title": "What changed",
-          "tag": "Reported",
-          "body": [
-            "Asked in October 2026 whether the work had a measurable outcome, the organization said it could not answer definitively because it had not measured impacts. It reported a broad increase in the quality of, and attention to, storefront design and activation, especially around customer engagement.",
-            "It sees this most clearly in its holiday window activation grant: installations have generally improved in quality, and interest in the grant has kept growing."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "These are the client's observations, given in writing three years after the work, with no baseline and no measurement. They do not show more grant applications, sales or foot traffic, and I do not claim the workshop caused them. The strongest documented signal is commercial: the organization hired me again."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "Many district strategies stall at the point where individual business owners have to do something. This is the part of an engagement I can carry: talking with owners in their own terms, giving them changes they can make this season, and keeping them engaged long enough for a program to take hold."
-          ]
-        }
-      ],
-      "district": "Downtown Grand Rapids, Michigan",
-      "featured": true,
-      "image": {
-        "base": "grand-rapids-lab-room",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "About twenty business owners and district staff seated at tables in a Grand Rapids shop with brick walls, watching Jaime present a slide titled The System, with Storyfront Deck cards on the screen.",
-        "label": "Experience Design Lab, 2023"
-      }
-    },
-    {
-      "slug": "merced",
-      "title_lines": [
-        "Downtown",
-        "Merced"
-      ],
-      "place": "Downtown Merced, California",
-      "discipline": "Storefront upgrade program design",
-      "summary": "United Way of Merced County wanted to fund storefront upgrades downtown. I designed the program: who runs it, who qualifies, what the money buys, how the work gets built and how the investment is protected for three years. The pilot storefront is built.",
-      "card": "The design of a downtown storefront upgrade program: roles, eligibility, funding terms, a three-year maintenance commitment and a mentorship accelerator. Its pilot, Lover's Deli, is built.",
-      "meta": [
-        [
-          "Client",
-          "United Way of Merced County",
-          null
-        ],
-        [
-          "Delivered",
-          "Program design, as the BLOOM Business Accelerator and Storefront Upgrade Program",
-          null
-        ],
-        [
-          "Pilot",
-          "Lover's Deli, built, with a ribbon cutting",
-          null
-        ]
-      ],
-      "frame": "How the Merced storefront upgrade program works: five roles and four phases.",
-      "sections": [
-        {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "United Way of Merced County funds a storefront program for businesses in downtown Merced, California. Before the first storefront was designed, I wrote the program itself: who runs it, who qualifies, what the money pays for, how the work gets built and how the investment is protected afterward.",
-            "I delivered it as the BLOOM Business Accelerator and Storefront Upgrade Program. The program runs under United Way's own name. Within it, Storefront Mastery is the design consultant, contracted for up to nine storefront reports."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Documented",
-          "body": [
-            "Downtown Merced's storefronts were a weak link in the street experience. A grant that fixes one facade at a time, with nobody checking on it afterward, buys a photograph, not a better street.",
-            "So the program had to pick businesses likely to last, cluster the work so whole blocks change, and keep storefronts cared for after the contractor leaves."
-          ]
-        },
-        {
-          "title": "How the program works",
-          "tag": "Documented",
-          "body": [
-            "Five roles, each with one job. A program manager in a Merced office runs intake and oversight. United Way, as grantor, signs the contracts and pays. The Hispanic Chamber of Commerce, as accountability partner, keeps the list of pre-approved contractors and checks on maintenance for three years. Storefront Mastery works with each owner on a compliant design. A general contractor draws, permits and builds.",
-            "Four phases: selection, design and procurement, construction and closeout, and three years of maintenance. Every step has a named output and a named party responsible for it."
-          ]
-        },
-        {
-          "title": "Who qualifies, and what it pays for",
-          "tag": "Documented",
-          "body": [
-            "Locally owned, independent businesses in the downtown commercial districts, with at least three years in operation, three months of cash reserves, a three-year business plan and three years left on the lease. The Hispanic Chamber helps with the business plan where one is missing.",
-            "Priority goes to density: corners, historic and gateway buildings, long-standing local businesses, and two or more businesses on the same block applying together. Two or three upgrades on one block change the experience of the whole block.",
-            "The money covers what the street sees: signs, awnings, paint, exterior lighting, windows and doors, graphics, restored historic details, accessibility, displays up to 2 feet deep and outdoor furniture. It does not cover interiors, roofs, security systems or equipment."
-          ]
-        },
-        {
-          "title": "Protecting the investment",
-          "tag": "Documented",
-          "body": [
-            "Awards of up to $10,000 are made in kind: the program builds the approved design, and no cash goes to the business. Owners contribute $250, or $150 if they belong to the Hispanic Chamber, and commit at least $500 a year to maintenance for three years. A business that closes within three years, except after a disaster or personal calamity, reimburses the program. The business owner and the property owner each sign their consent.",
-            "For owners who cannot cover their share up front, I proposed a revolving fund modeled on the Historic Savannah Foundation's: philanthropic seed money advances the owner's contribution interest-free over 12 to 24 months, and repayments fund the next round.",
-            "The accelerator, Immersive Local Lift, pairs each awarded business with successful local businesses on a rotating basis: a day inside a mentor's operation, workshops, and a peer-led lab for problems the whole district shares."
-          ]
-        },
-        {
-          "title": "The pilot: Lover's Deli",
-          "tag": "Documented",
-          "body": [
-            "Lover's Deli was the first business through the program. The owner rejected my first design, which replaced his hand-painted wordmark. The revised design kept it, and the storefront is now built: the original wordmark, a green and white striped awning, a checkerboard tile base and a round blade sign.",
-            "The friction in that first conversation changed how the program starts: owners now rate their own storefront before any design work. That step later grew into two field apps."
-          ],
-          "image": {
-            "base": "lovers-deli-before-after",
-            "sizes": [
-              1200,
-              1693
+            "place": "Grand Rapids, Michigan",
+            "discipline": "Business engagement and program adoption",
+            "summary": "Downtown Grand Rapids wanted its business owners to treat the storefront as part of how they sell. A field diagnosis came first; the organization brought me back for a workshop, and three years later reported a change in what owners do.",
+            "card": "Downtown Grand Rapids Inc. brought me in to get business owners thinking about their storefronts, then back for a workshop. Three years on, the organization reports better holiday window activations and growing interest in its window grant, while noting that nothing was measured.",
+            "meta": [
+                [
+                    "Client",
+                    "Downtown Grand Rapids Inc.",
+                    null
+                ],
+                [
+                    "Engagement",
+                    "Idea Factory diagnosis (2022), Experience Design Lab workshop (2023)",
+                    null
+                ],
+                [
+                    "Status",
+                    "Repeat engagement",
+                    null
+                ],
+                [
+                    "Evidence",
+                    "Client-reported, not measured",
+                    null
+                ]
             ],
-            "wide": true,
-            "alt": "Lover's Deli side by side: the storefront before the program, and the finished storefront with its hand-painted wordmark, green and white striped awning and checkerboard tile base.",
-            "caption": "Lover's Deli before the program, and after."
-          },
-          "links": [
-            [
-              "How the friction became two field apps",
-              "field-apps.html"
-            ]
-          ]
-        },
-        {
-          "title": "What changed",
-          "tag": "Documented",
-          "body": [
-            "The pilot storefront is built. The owners, their staff and local officials marked the opening with a ribbon cutting.",
-            "The program moved on to a second group of businesses in October 2026, with owners rating their storefronts before design begins."
-          ],
-          "image": {
-            "base": "lovers-deli-ribbon-cutting",
-            "sizes": [
-              600,
-              768
+            "frame": "Experience Design Lab, Downtown Grand Rapids, October 2023. Photo: Downtown Grand Rapids Inc.",
+            "sections": [
+                {
+                    "title": "Client and context",
+                    "tag": "Documented",
+                    "body": [
+                        "Downtown Grand Rapids Inc. manages the downtown district in Grand Rapids, Michigan. In 2022 I did an Idea Factory field diagnosis of the district and delivered a report. In October 2023 the organization brought me back to run an Experience Design Lab for downtown business owners."
+                    ]
+                },
+                {
+                    "title": "The problem",
+                    "tag": "Reported",
+                    "body": [
+                        "In the organization's words, one of the goals of bringing me to Grand Rapids was to get owners to think about improving their storefronts, both for their own retail experience and for the experience of the street as a whole.",
+                        "The organization already ran programs that depend on owners taking part, including a holiday window activation grant."
+                    ]
+                },
+                {
+                    "title": "What I observed",
+                    "tag": "Documented",
+                    "body": [
+                        "Downtown's crowds gathered in a few places, and Monroe Center sat just outside the edge most visitors drew in their heads. The 2022 report set its boundary around that gap: shifting the perceived edge of downtown to take in Monroe Center, and pulling foot traffic from the parts of downtown that already draw large numbers of people."
+                    ],
+                    "pending": []
+                },
+                {
+                    "title": "My role",
+                    "tag": "Documented",
+                    "body": [
+                        "I did the field diagnosis and wrote the report, then designed and taught the Experience Design Lab: a working session where owners applied the ideas to their own businesses, using the first edition of the Storyfront Deck, a card game I developed for owners. About 20 owners registered, including several who had come to the earlier sessions."
+                    ],
+                    "image": {
+                        "base": "grand-rapids-lab-table",
+                        "sizes": [
+                            1200,
+                            2400
+                        ],
+                        "alt": "Jaime talking with two participants at a worktable covered with Storyfront Deck cards and handouts.",
+                        "caption": "Working through the Storyfront Deck with participants. Photo: Downtown Grand Rapids Inc."
+                    }
+                },
+                {
+                    "title": "What was delivered",
+                    "tag": "Documented",
+                    "body": [
+                        "A District Accelerator and Idea Factory report (June 2022).",
+                        "The Experience Design Lab workshop and its printed materials (October 2023)."
+                    ]
+                },
+                {
+                    "title": "What changed",
+                    "tag": "Reported",
+                    "body": [
+                        "Asked in October 2026 whether the work had a measurable outcome, the organization said it could not answer definitively because it had not measured impacts. It reported a broad increase in the quality of, and attention to, storefront design and activation, especially around customer engagement.",
+                        "It sees this most clearly in its holiday window activation grant: installations have generally improved in quality, and interest in the grant has kept growing."
+                    ]
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "These are the client's observations, given in writing three years after the work, with no baseline and no measurement. They do not show more grant applications, sales or foot traffic, and I do not claim the workshop caused them. The strongest documented signal is commercial: the organization hired me again."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "Many district strategies stall at the point where individual business owners have to do something. This is the part of an engagement I can carry: talking with owners in their own terms, giving them changes they can make this season, and keeping them engaged long enough for a program to take hold."
+                    ]
+                }
             ],
-            "alt": "The Lover's Deli team, holding a certificate, with local officials in front of the finished storefront at the ribbon cutting."
-          }
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "The program described here is the design I delivered to United Way of Merced County, which administers the program. I do not claim that every element runs as I designed it. The pilot storefront is documented in photographs. I do not claim sales or foot traffic results."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "District plans often end with a recommendation to start a storefront program. This is the next step: a program designed so the money lands on the right businesses, changes whole blocks and stays maintained."
-          ]
-        }
-      ],
-      "district": "Downtown Merced, California",
-      "featured": false,
-      "frame_partial": "merced-program-map.html",
-      "frame_status": "Program design, delivered"
-    },
-    {
-      "slug": "field-apps",
-      "featured": true,
-      "title_lines": [
-        "Two field",
-        "apps"
-      ],
-      "place": "Storefront Performance Scorecard and Corridor Vital Signs",
-      "district": "Two field apps: Scorecard and Corridor Vital Signs",
-      "discipline": "Applied technology",
-      "summary": "In Merced, business owners met my storefront proposals with one question: who are you, and why are you telling me my awning needs changing? A paper scorecard that owners fill in themselves changed it to: my awning needs changing, how do we fix it? The Storefront Performance Scorecard app is the technical evolution of that paper scorecard, and Corridor Vital Signs carries the same approach to a whole corridor.",
-      "card": "A paper scorecard that owners fill in themselves, and the two field apps it became: one scores a storefront, the other reads a whole corridor.",
-      "meta": [
-        [
-          "Origin",
-          "The Downtown Merced storefront program, 2026",
-          null
-        ],
-        [
-          "Built",
-          "Storefront Performance Scorecard and Corridor Vital Signs",
-          null
-        ],
-        [
-          "For",
-          "Downtown organizations, program managers and business owners",
-          null
-        ],
-        [
-          "Evidence",
-          "A walkthrough video, the paper scorecard and a sample report",
-          null
-        ]
-      ],
-      "frame": "Corridor Vital Signs walkthrough video.",
-      "sections": [
-        {
-          "title": "Context",
-          "tag": "Documented",
-          "body": [
-            "In 2026 I designed a storefront upgrade program for United Way of Merced County and served as its design consultant. Lover's Deli, the first business through it, rejected my first design."
-          ],
-          "links": [
-            [
-              "The program: Downtown Merced",
-              "merced.html"
-            ]
-          ]
-        },
-        {
-          "title": "The owner's question",
-          "tag": "Observed",
-          "body": [
-            "When an owner's first contact with the program is a finished proposal, the owner's question is: who are you, and why are you telling me my awning needs changing?",
-            "Every recommendation then has to win an argument against that question, however good the design is."
-          ]
-        },
-        {
-          "title": "The tool that shifts the question",
-          "tag": "Documented",
-          "body": [
-            "Before any design work, owners now fill in a one-page scorecard themselves. It rates the storefront from 1 to 5 on five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
-            "Once owners have scored their own storefront, the question becomes theirs: my awning needs changing, how do we fix it? The design conversation starts from a problem the owner has already named."
-          ],
-          "image": {
-            "base": "scorecard-pdf-to-app",
-            "sizes": [
-              1200,
-              2400
-            ],
-            "alt": "Left: the one-page Storefront Performance Scorecard owners filled in with Jaime. Right: the first page of a report from the Scorecard app, with an overall score of 50 of 100 and five vital signs rated healthy, watch or critical.",
-            "caption": "Left: the paper scorecard owners fill in themselves. Right: the first page of a report from the app, shown with sample data.",
-            "wide": true
-          }
-        },
-        {
-          "title": "Storefront Performance Scorecard",
-          "tag": "Documented",
-          "body": [
-            "The app is the technical evolution of the paper scorecard. It replaces five 1-to-5 scores with line-by-line scoring across five vital signs (upper facade, sign, windows, entrance funnel and lighting), ranks the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work."
-          ],
-          "viewers": [
-            {
-              "title": "The paper scorecard",
-              "pages": [
-                "scorecard-pdf-p1",
-                "scorecard-pdf-p2",
-                "scorecard-pdf-p3"
-              ],
-              "sizes": [
-                640,
-                1275
-              ],
-              "caption": "Filled in with each owner. Three pages: the five dimensions, element disposition and the scoring rubric."
-            },
-            {
-              "title": "The app's report",
-              "pages": [
-                "scorecard-report-p1",
-                "scorecard-report-p2",
-                "scorecard-report-p3",
-                "scorecard-report-p4",
-                "scorecard-report-p5",
-                "scorecard-report-p6",
-                "scorecard-report-p7"
-              ],
-              "sizes": [
-                640,
-                1275
-              ],
-              "caption": "Seven pages, shown with sample data: score, priorities, prescription, budget, verification checklist and full scorecard."
+            "district": "Downtown Grand Rapids, Michigan",
+            "featured": true,
+            "image": {
+                "base": "grand-rapids-lab-room",
+                "sizes": [
+                    1200,
+                    2400
+                ],
+                "alt": "About twenty business owners and district staff seated at tables in a Grand Rapids shop with brick walls, watching Jaime present a slide titled The System, with Storyfront Deck cards on the screen.",
+                "label": "Experience Design Lab, 2023"
             }
-          ]
         },
         {
-          "title": "Corridor Vital Signs",
-          "tag": "Documented",
-          "body": [
-            "The second app carries the same approach to a whole commercial corridor. It reads the corridor on five dimensions and twenty indicators, and labels every score by the evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.",
-            "Storefront and corridor scores stay separate, because they answer different questions at different scales."
-          ]
-        },
-        {
-          "title": "What it gives a downtown manager",
-          "tag": "Documented",
-          "body": [
-            "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so a program can fund fixes that help many storefronts at once instead of one at a time.",
-            "The corridor reading puts those storefronts in context: what the street as a whole is doing well, and where it loses people."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "The paper scorecard and the app's report format are shown here, the report with sample data. I do not claim measured business outcomes from either app."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "Most implementation programs stall in the conversation between the expert and the person who has to say yes. When that happens, I look for the question behind the resistance, design a tool that changes it, and then build the tool so it scales."
-          ]
-        }
-      ],
-      "video": {
-        "src": "corridor-vital-signs.mp4",
-        "poster": "corridor-vital-signs-poster.jpg",
-        "width": 720,
-        "height": 900,
-        "alt": "Corridor Vital Signs walkthrough: count the corridor, rate every storefront from a phone, and the scorecard fills itself into a report.",
-        "caption": "",
-        "side": {
-          "kicker": "Corridor Vital Signs",
-          "title": "A corridor, scored from a phone.",
-          "body": "The second field app reads a whole commercial corridor as you walk it, and turns what you record into a report.",
-          "steps": [
-            "Count the corridor: entry points, parking, transit, trees and the winning asset.",
-            "Rate every storefront: six checks, one tap each.",
-            "The scorecard fills itself.",
-            "Then it becomes the report: findings, winning assets and recommendations for every vital sign."
-          ]
-        }
-      },
-      "frame_status": "Walkthrough video"
-    },
-    {
-      "slug": "kearny",
-      "featured": true,
-      "title_lines": [
-        "Kearny"
-      ],
-      "place": "Kearny, New Jersey",
-      "district": "Kearny Urban Enterprise Zone, New Jersey",
-      "discipline": "Storefront upgrade program design",
-      "summary": "Kearny's Urban Enterprise Zone had money for storefront improvements and needed a program that business owners would actually use. I designed the program at the planning stage and now design the storefronts that go through it.",
-      "card": "Design of the Kearny UEZ storefront program in the zone's five-year plan, owner-facing materials, and storefront designs for participating businesses, now in permitting.",
-      "meta": [
-        [
-          "Client",
-          "Kearny Urban Enterprise Zone (KUEZ)",
-          null
-        ],
-        [
-          "Program",
-          "KUEZ Storefront Program (Facade Improvement Program)",
-          null
-        ],
-        [
-          "Period",
-          "2025 to present",
-          null
-        ],
-        [
-          "Status",
-          "Participating storefronts in permitting, December 2026",
-          null
-        ]
-      ],
-      "frame": "Nana Noodle House, Kearny: existing storefront and design rendering, 2026. Not yet built.",
-      "image": {
-        "base": "kearny-nana-noodle-before-after",
-        "sizes": [
-          1200,
-          1518
-        ],
-        "alt": "Nana Noodle House in Kearny, side by side: the existing red-brick storefront with a maroon awning, and the design rendering with the brick painted dark, a gold hexagon pattern across the facade, the Nana Noodle House logo high on the wall and the residential door framed in light.",
-        "label": "Design rendering, not yet built"
-      },
-      "sections": [
-        {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "The Kearny Urban Enterprise Zone funds improvements for businesses in its district. As a subconsultant to Mercer Planning, I designed the storefront upgrade component of the KUEZ five-year plan: a program to get business owners to upgrade their storefronts. In 2025 the KUEZ brought me on as the program's facade design consultant."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Inferred",
-          "body": [
-            "Facade grants often go unused or produce weak results. Owners do not know whether they qualify, what the money can pay for or who does what, and the design is left to whoever builds it. A program has to answer those questions before the first owner walks in."
-          ]
-        },
-        {
-          "title": "What I designed",
-          "tag": "Documented",
-          "body": [
-            "The program terms: grants of up to $15,000 per storefront, a $150 entry fee, construction starting within 3 months and finishing within 12, and a 3-year maintenance covenant. The town pays approved contractors directly, so owners do not have to advance the grant-funded cost.",
-            "The rules: who is eligible, what the money covers (signs, awnings, paint and restoration, windows and doors, exterior lighting, accessibility ramps, outdoor furniture, display design up to 2 feet deep) and what it does not (interior work, roofs and structure, security systems).",
-            "The path: three steps, apply, design and build, with clear roles for the owner, the designer, the contractor and the KUEZ."
-          ],
-          "image": {
-            "base": "kearny-roles",
-            "sizes": [
-              1200,
-              2200
+            "slug": "merced",
+            "title_lines": [
+                "Downtown",
+                "Merced"
             ],
-            "alt": "Slide from the Kearny Storefront Program owner presentation showing four columns of responsibilities: the business owner, the designer, the contractor and the KUEZ.",
-            "caption": "From the owner presentation: who does what in the program.",
-            "wide": true
-          }
-        },
-        {
-          "title": "What was delivered",
-          "tag": "Documented",
-          "body": [
-            "The storefront program design within the KUEZ five-year plan, prepared as a subconsultant to Mercer Planning.",
-            "Owner-facing materials: a one-page program summary and a presentation that explains the program in plain language.",
-            "Storefront designs for participating businesses, with guidance for the contractors who build them."
-          ],
-          "image": {
-            "base": "kearny-stellas-before-after",
-            "sizes": [
-              1200,
-              1518
+            "place": "Downtown Merced, California",
+            "discipline": "Storefront upgrade program design",
+            "summary": "United Way of Merced County wanted to fund storefront upgrades downtown. I designed the program: who runs it, who qualifies, what the money buys, how the work gets built and how the investment is protected for three years. The pilot storefront is built.",
+            "card": "The design of a downtown storefront upgrade program: roles, eligibility, funding terms, a three-year maintenance commitment and a mentorship accelerator. Its pilot, Lover's Deli, is built.",
+            "meta": [
+                [
+                    "Client",
+                    "United Way of Merced County",
+                    null
+                ],
+                [
+                    "Delivered",
+                    "Program design, as the BLOOM Business Accelerator and Storefront Upgrade Program",
+                    null
+                ],
+                [
+                    "Pilot",
+                    "Lover's Deli, built, with a ribbon cutting",
+                    null
+                ]
             ],
-            "alt": "Stella's Empanadas in Kearny, side by side: the existing brick storefront with a flat sign and flags, and the design rendering with a navy awning carrying the name and phone number, gooseneck lamps, window boxes, an Argentine ribbon graphic on the glass and a café table on the sidewalk.",
-            "caption": "Stella's Empanadas: existing storefront and design rendering, 2026. Not yet built.",
-            "wide": true
-          }
-        },
-        {
-          "title": "What changed",
-          "tag": "Documented",
-          "body": [
-            "The program is running. By December 2026, permits for participating storefronts were being processed by Kearny's construction code office, and sign designs had been approved by the fabricator for permitting."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "I designed the program at the planning stage. The final program guidelines were prepared by CGP&H, the program administrator, and the KUEZ runs the program. Approved contractors build the work. Construction is under way, so no finished storefronts or business results are claimed yet."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "District plans often end with a recommendation to start a facade program. This is the next step: designing the program so owners apply, the money buys the right things, and every party knows its job."
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "perth-amboy",
-      "title_lines": [
-        "Perth",
-        "Amboy"
-      ],
-      "place": "Perth Amboy, New Jersey",
-      "discipline": "Regulatory and institutional advisory",
-      "summary": "Perth Amboy's rules for storefronts, signs and sidewalks were scattered across five chapters of its code and worked against each other. I redrafted them as one system, translated them into a guide owners can use, and trained the people who apply them.",
-      "card": "A full redraft of Perth Amboy's storefront, sign and sidewalk rules as one system, a plain-language design guide for owners, and a compliance toolkit for the staff who apply the rules.",
-      "meta": [
-        [
-          "Client",
-          "City of Perth Amboy, Office of Economic and Community Development",
-          null
-        ],
-        [
-          "Period",
-          "2025 to 2026",
-          null
-        ],
-        [
-          "Scope",
-          "Code redraft, compliance programs, design guidelines, staff toolkit",
-          null
-        ],
-        [
-          "Evidence",
-          "Deliverables and city records",
-          null
-        ]
-      ],
-      "frame": "Wall and projecting sign standards from the Storefront Design Guidelines for Perth Amboy.",
-      "sections": [
-        {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "The City of Perth Amboy's Office of Economic and Community Development had spent a long time compiling research on what was wrong with the rules that shape its commercial streets. In 2025 it hired me to turn those findings into a working regulatory framework for storefronts, signs and sidewalks."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Documented",
-          "body": [
-            "The city had identified outdated rules, confusing processes and missed opportunities. The rules were spread across five chapters of the code, covering the downtown restaurant district, peddlers, property maintenance, sidewalks and signs, and they did not work together. Peddlers and storefront businesses could claim the same stretch of sidewalk with no rule to decide between them. There were no maintenance standards for storefronts to enforce. Sign design depended on a rigid mid-century table that could not respond to context."
-          ]
-        },
-        {
-          "title": "What I observed",
-          "tag": "Observed",
-          "body": [
-            "Signs tend to fail in the same few ways: too many items competing on one facade, windows covered until the shop disappears behind them, and lettering cut in half by window mullions so it cannot be read from the sidewalk. A storefront is not a place to list every product or service. The rules have to make that clear without leaving room for case-by-case arguments."
-          ]
-        },
-        {
-          "title": "The approach",
-          "tag": "Documented",
-          "body": [
-            "I did not patch the code section by section. The October 2025 report, Reframing Perth Amboy's Retail Design Context, made 49 recommendations with draft language and redrafted two articles in full: sidewalk occupation, and signs, renamed Signage and Architectural Design Standards and expanded to cover facades.",
-            "The premise was to make it easier to do beautiful, safe and profitable things. So the report paired the rules with programs that make compliance the easy path: administrative approval against a pre-approved safety checklist instead of sequential police and fire review; a seasonal sidewalk merchandising permit that a business can only get once its storefront and signs comply; graduated enforcement, with uncorrected violations disqualifying a property from improvement grants; and design assistance, pre-approved design templates, design awards and a business concierge office."
-          ]
-        },
-        {
-          "title": "The path",
-          "tag": "Documented",
-          "body": [
-            "October 2025: the report and its draft ordinance language.",
-            "2025: the Storefront Design Guidelines, a plain-language guide for owners in three parts, the sidewalk, signs and the facade, built on checklists and marked examples.",
-            "February 2026: the City Council adopted Ordinance 2284-2026, replacing the city's sign article and its sidewalk rules, the two articles the report had redrafted in full.",
-            "July 2026: a compliance workshop with three tools I developed, a storefront compliance checklist, a signage quick reference and a submission and routing guide, plus compliance guidelines tied to the new ordinance.",
-            "August 2026: a memorandum flagging sections not yet amended, with updated draft text for the sign appendix."
-          ]
-        },
-        {
-          "title": "How the rules are used",
-          "tag": "Documented",
-          "body": [
-            "City staff and the Perth Amboy Business Improvement Corporation send individual sign and storefront proposals to me for review against the new rules. The reviews settle concrete questions: how many items a corner business may show on each street, how much of a window can be covered, and when the answer is simply smaller lettering."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "The work is advisory. Legal review, final ordinance language, adoption and enforcement belong to the city, and no economic effect is claimed."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code the way a designer and a merchant would, redraft it as a system, and then help staff apply it one application at a time. That is the contribution here."
-          ]
-        }
-      ],
-      "district": "Downtown Perth Amboy, New Jersey",
-      "featured": true,
-      "image": {
-        "base": "perth-amboy-design-guidelines",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "Two pages of the Perth Amboy Storefront Design Guidelines: What This Document Is, with an aerial view of the city, and the Introduction for business owners, which explains the three parts and the yes and no examples.",
-        "label": "Deliverable, design guidelines"
-      }
-    },
-    {
-      "slug": "rochester",
-      "featured": false,
-      "title_lines": [
-        "Rochester"
-      ],
-      "place": "Rochester, Minnesota",
-      "district": "Second Street Corridor, Rochester, Minnesota",
-      "discipline": "Experience strategy for a corridor under construction",
-      "summary": "Rochester was about to tear up Second Street to build a bus rapid transit line. The city needed a way to keep people coming and businesses alive through years of construction. I wrote the experience strategy.",
-      "card": "An experience strategy for Rochester's Second Street corridor during construction of the Link bus rapid transit line: a narrative, designed moments along the work zone, and support for the businesses living through it.",
-      "meta": [
-        [
-          "Client",
-          "City of Rochester, Minnesota",
-          null
-        ],
-        [
-          "Corridor",
-          "Second Street, during Rochester Link BRT construction",
-          null
-        ],
-        [
-          "Delivered",
-          "May 2025",
-          null
-        ],
-        [
-          "Evidence",
-          "Strategy report",
-          null
-        ]
-      ],
-      "frame": "Emotional journey map and narrative thread from the Second Street Corridor Experience Strategy, May 2025.",
-      "image": {
-        "base": "rochester-journey-map",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "Two pages of the Second Street Corridor Experience Strategy: an emotional journey map that pairs six user personas with four target emotions, joy, wonder, belonging and hope, and the sensory triggers that produce each; and the narrative thread, Rochester's Journey: From Healing to Hope.",
-        "label": "Deliverable, experience strategy"
-      },
-      "sections": [
-        {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "The City of Rochester, Minnesota, was preparing to rebuild Second Street for the Rochester Link bus rapid transit line. The corridor carries a daily mix of residents, Mayo Clinic staff, patients and their families, and visitors, and the businesses along it depend on all of them. The city hired me to write an experience strategy for the construction period."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Documented",
-          "body": [
-            "Construction on a commercial corridor usually means detours, noise and a slow loss of customers that some businesses do not survive. The city wanted the disruption to work in the corridor's favor: keep people coming, keep businesses visible and solvent, and build public trust in the project while it was still a work zone."
-          ]
-        },
-        {
-          "title": "The approach",
-          "tag": "Documented",
-          "body": [
-            "I treated the construction zone as a place to design for. The strategy starts with world building: six personas drawn from the corridor's real users, an emotional journey map that ties each of them to four target emotions (joy, wonder, belonging and hope) and to the sensory triggers that produce them, and a single narrative, Rochester's Journey: From Healing to Hope, that links the city's history of medical breakthroughs to the rebuilding of its main street.",
-            "From there it designs key experience moments and public space activations along the work zone, and a business support program: story-based marketing, mentorship, service, storefront and operational upgrades, a digital marketplace and a digital detour that keeps businesses findable when the street is not."
-          ]
-        },
-        {
-          "title": "What was delivered",
-          "tag": "Documented",
-          "body": [
-            "The Second Street Corridor Experience Strategy (May 2025), with a pilot intervention for the St. Mary's area and the indicators to evaluate it, and an implementation guide that assigns design, production, operations and funding responsibilities for each recommendation."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "This is a strategy. Its design concepts are conceptual, and some of the report's illustrations are AI-generated visual aids, labeled as such in the report. Construction timelines and final indicators were to be set with the city. No outcomes are claimed here."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "Infrastructure projects on commercial streets carry a business-survival problem that engineering plans do not address. This is the layer I add: a plan for what people experience and what businesses need during construction, written so the city can assign it, fund it and measure it."
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "panama-city",
-      "featured": false,
-      "title_lines": [
-        "Panama",
-        "City"
-      ],
-      "place": "Panama City, Florida",
-      "district": "Downtown Panama City, Florida",
-      "discipline": "Design guidelines",
-      "summary": "Downtown Panama City's storefront rules were spread across a land development code and an ordinance written for lawyers and planners. I turned them into a guide a business owner can read.",
-      "card": "Building and storefront design guidelines that translate Panama City's land development code into plain language and examples for business owners.",
-      "meta": [
-        [
-          "Client",
-          "City of Panama City, Florida",
-          null
-        ],
-        [
-          "Document",
-          "Building and Storefront Design Guidelines for Downtown Panama City",
-          null
-        ],
-        [
-          "Date",
-          "March 2023",
-          null
-        ],
-        [
-          "Area",
-          "Downtown districts and Harrison Avenue",
-          null
-        ]
-      ],
-      "frame": "Signage spread from the Building and Storefront Design Guidelines for Downtown Panama City.",
-      "image": {
-        "base": "panama-city-signage",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "Two pages of the Panama City guidelines: the signage code summarized with recommendations on a red panel, and the allowed sign types each illustrated with a photograph.",
-        "label": "Deliverable, design guidelines"
-      },
-      "sections": [
-        {
-          "title": "Client and context",
-          "tag": "Documented",
-          "body": [
-            "The City of Panama City, Florida, was rebuilding its historic downtown under a new strategic vision. Its storefront rules lived in the Unified Land Development Code, in the chapters on zoning, design standards and signs, and in Ordinance 2766, which amended them for downtown."
-          ]
-        },
-        {
-          "title": "The problem",
-          "tag": "Inferred",
-          "body": [
-            "Business owners, landlords and contractors had to decipher code language to learn what a storefront could be. Most would not, and the result is storefronts that comply by accident or not at all."
-          ]
-        },
-        {
-          "title": "What I delivered",
-          "tag": "Documented",
-          "body": [
-            "A 30-page guide for property owners, business owners, architects and contractors. Each topic, from the entrance and signs to awnings, lighting, display windows, materials, color, sidewalk use, security and historic preservation, follows the same pattern: the rule in plain language, recommendations, and photographs of practices to follow and to avoid.",
-            "It also includes a diagram of the parts of a storefront, a planning checklist, and a downtown color palette drawn from the existing facades along Harrison Avenue."
-          ]
-        },
-        {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "The guide interprets the code; it does not replace it, and it says so on its first page. It applies to the downtown zoning districts and to Harrison Avenue properties up to 15th Street. No outcomes are claimed."
-          ]
-        },
-        {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "A code update only works if the people who build storefronts understand it. This is the translation layer between the ordinance and the sidewalk, the same work I did later in Perth Amboy."
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "idea-factory",
-      "title_lines": [
-        "Idea",
-        "Factory"
-      ],
-      "place": "Idea Factory",
-      "discipline": "Rapid multidisciplinary strategic diagnosis",
-      "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize. Used by downtown organizations and a city, and once inside a larger charrette.",
-      "card": "A rapid diagnostic method used in Michigan, Florida, New Jersey and Missouri, from district strategy to a city's code reform. Two field days, three reporting days.",
-      "meta": [
-        [
-          "Communities",
-          "Grand Rapids MI, Arcadia FL, Bound Brook NJ, Plainfield NJ, Perth Amboy NJ, Midtown Kansas City MO",
-          null
-        ],
-        [
-          "Format",
-          "Two field days, three reporting days",
-          null
-        ],
-        [
-          "Follow-on",
-          "Grand Rapids commissioned workshops",
-          null
-        ],
-        [
-          "Evidence",
-          "Method and deliverables documented",
-          null
-        ]
-      ],
-      "frame": "Findings and key urban issues from the Idea Factory report for Midtown KC Now, summer 2025.",
-      "sections": [
-        {
-          "title": "Context",
-          "tag": "Documented",
-          "body": [
-            "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Bound Brook, New Jersey (2024); and Plainfield, New Jersey, for its special improvement district (2025). The City of Perth Amboy used it in 2025 as the frame for its code reform.",
-            "In June 2025 I took part in a two-day charrette that Midtown KC Now organized with business and property owners on Westport Road in Kansas City, Missouri, aimed at making the stretch from Main Street to Broadway a shopping destination. I applied the same method there and delivered a Midtown KC Idea Factory report afterward."
-          ]
-        },
-        {
-          "title": "The problem it addresses",
-          "tag": "Inferred",
-          "body": [
-            "Downtown organizations often need a direction before they can justify a full study, and they need it from someone who has walked their streets. A fresh pair of eyes, given a few days, sees what people who walk the district every day have stopped noticing."
-          ]
-        },
-        {
-          "title": "How it works",
-          "tag": "Documented",
-          "body": [
-            "Two days in the field: walking the district at different times, watching how people use the street, and talking with business owners in their shops. Three days of reporting: findings, the district's key issues, and five strategies, each rated for the work, cost and time it takes.",
-            "In Midtown Kansas City the report read the stretch of Westport Road between Broadway and Main Street as a nascent cluster of vintage lifestyle businesses squeezed between a stronger entertainment district and a district without a clear identity, and built five strategies on it: experience, identity, atmosphere, the street wall and incubating the next generation of businesses. In Plainfield it started from the historic building stock and the density of Hispanic food businesses, and its first strategy was a storefront upgrade program with guidelines that interpret the local sign code."
-          ]
-        },
-        {
-          "title": "My role",
-          "tag": "Documented",
-          "body": [
-            "I do the fieldwork, the synthesis, the writing and the visual design of the report."
-          ],
-          "image": {
-            "base": "midtown-kc-now",
-            "sizes": [
-              600,
-              1024
+            "frame": "How the Merced storefront upgrade program works: five roles and four phases.",
+            "sections": [
+                {
+                    "title": "Client and context",
+                    "tag": "Documented",
+                    "body": [
+                        "United Way of Merced County funds a storefront program for businesses in downtown Merced, California. Before the first storefront was designed, I wrote the program itself: who runs it, who qualifies, what the money pays for, how the work gets built and how the investment is protected afterward.",
+                        "I delivered it as the BLOOM Business Accelerator and Storefront Upgrade Program. The program runs under United Way's own name. Within it, Storefront Mastery is the design consultant, contracted for up to nine storefront reports."
+                    ]
+                },
+                {
+                    "title": "The problem",
+                    "tag": "Documented",
+                    "body": [
+                        "Downtown Merced's storefronts were a weak link in the street experience. A grant that fixes one facade at a time, with nobody checking on it afterward, buys a photograph, not a better street.",
+                        "So the program had to pick businesses likely to last, cluster the work so whole blocks change, and keep storefronts cared for after the contractor leaves."
+                    ]
+                },
+                {
+                    "title": "How the program works",
+                    "tag": "Documented",
+                    "body": [
+                        "Five roles, each with one job. A program manager in a Merced office runs intake and oversight. United Way, as grantor, signs the contracts and pays. The Hispanic Chamber of Commerce, as accountability partner, keeps the list of pre-approved contractors and checks on maintenance for three years. Storefront Mastery works with each owner on a compliant design. A general contractor draws, permits and builds.",
+                        "Four phases: selection, design and procurement, construction and closeout, and three years of maintenance. Every step has a named output and a named party responsible for it."
+                    ]
+                },
+                {
+                    "title": "Who qualifies, and what it pays for",
+                    "tag": "Documented",
+                    "body": [
+                        "Locally owned, independent businesses in the downtown commercial districts, with at least three years in operation, three months of cash reserves, a three-year business plan and three years left on the lease. The Hispanic Chamber helps with the business plan where one is missing.",
+                        "Priority goes to density: corners, historic and gateway buildings, long-standing local businesses, and two or more businesses on the same block applying together. Two or three upgrades on one block change the experience of the whole block.",
+                        "The money covers what the street sees: signs, awnings, paint, exterior lighting, windows and doors, graphics, restored historic details, accessibility, displays up to 2 feet deep and outdoor furniture. It does not cover interiors, roofs, security systems or equipment."
+                    ]
+                },
+                {
+                    "title": "Protecting the investment",
+                    "tag": "Documented",
+                    "body": [
+                        "Awards of up to $10,000 are made in kind: the program builds the approved design, and no cash goes to the business. Owners contribute $250, or $150 if they belong to the Hispanic Chamber, and commit at least $500 a year to maintenance for three years. A business that closes within three years, except after a disaster or personal calamity, reimburses the program. The business owner and the property owner each sign their consent.",
+                        "For owners who cannot cover their share up front, I proposed a revolving fund modeled on the Historic Savannah Foundation's: philanthropic seed money advances the owner's contribution interest-free over 12 to 24 months, and repayments fund the next round.",
+                        "The accelerator, Immersive Local Lift, pairs each awarded business with successful local businesses on a rotating basis: a day inside a mentor's operation, workshops, and a peer-led lab for problems the whole district shares."
+                    ]
+                },
+                {
+                    "title": "The pilot: Lover's Deli",
+                    "tag": "Documented",
+                    "body": [
+                        "Lover's Deli was the first business through the program. The owner rejected my first design, which replaced his hand-painted wordmark. The revised design kept it, and the storefront is now built: the original wordmark, a green and white striped awning, a checkerboard tile base and a round blade sign.",
+                        "The friction in that first conversation changed how the program starts: owners now rate their own storefront before any design work. That step later grew into two field apps."
+                    ],
+                    "image": {
+                        "base": "lovers-deli-before-after",
+                        "sizes": [
+                            1200,
+                            1693
+                        ],
+                        "wide": true,
+                        "alt": "Lover's Deli side by side: the storefront before the program, and the finished storefront with its hand-painted wordmark, green and white striped awning and checkerboard tile base.",
+                        "caption": "Lover's Deli before the program, and after."
+                    },
+                    "links": [
+                        [
+                            "How the friction became two field apps",
+                            "field-apps.html"
+                        ]
+                    ]
+                },
+                {
+                    "title": "What changed",
+                    "tag": "Documented",
+                    "body": [
+                        "The pilot storefront is built. The owners, their staff and local officials marked the opening with a ribbon cutting.",
+                        "The program moved on to a second group of businesses in October 2026, with owners rating their storefronts before design begins."
+                    ],
+                    "image": {
+                        "base": "lovers-deli-ribbon-cutting",
+                        "sizes": [
+                            600,
+                            768
+                        ],
+                        "alt": "The Lover's Deli team, holding a certificate, with local officials in front of the finished storefront at the ribbon cutting."
+                    }
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "The program described here is the design I delivered to United Way of Merced County, which administers the program. I do not claim that every element runs as I designed it. The pilot storefront is documented in photographs. I do not claim sales or foot traffic results."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "District plans often end with a recommendation to start a storefront program. This is the next step: a program designed so the money lands on the right businesses, changes whole blocks and stays maintained."
+                    ]
+                }
             ],
-            "alt": "Jaime at the Midtown KC Now office in Kansas City, beside the organization's red logo wall.",
-            "caption": "At Midtown KC Now, Kansas City, during the June 2025 charrette."
-          }
+            "district": "Downtown Merced, California",
+            "featured": false,
+            "frame_partial": "merced-program-map.html",
+            "frame_status": "Program design, delivered"
         },
         {
-          "title": "What was delivered",
-          "tag": "Documented",
-          "body": [
-            "A diagnostic report for each engagement, including Midtown Kansas City, where the report followed the charrette, and Perth Amboy, where it carried 49 code recommendations."
-          ],
-          "image": {
-            "base": "idea-factory-covers",
-            "sizes": [
-              900,
-              1700
+            "slug": "field-apps",
+            "featured": true,
+            "title_lines": [
+                "Two field",
+                "apps"
             ],
-            "alt": "Covers of two Idea Factory reports: Midtown KC Now, summer 2025, with a photograph of the Kansas City streetcar; and Reframing Perth Amboy's Retail Design Context, October 2025."
-          }
+            "place": "Storefront Performance Scorecard and Corridor Vital Signs",
+            "district": "Two field apps: Scorecard and Corridor Vital Signs",
+            "discipline": "Applied technology",
+            "summary": "In Merced, business owners met my storefront proposals with one question: who are you, and why are you telling me my awning needs changing? A paper scorecard that owners fill in themselves changed it to: my awning needs changing, how do we fix it? The Storefront Performance Scorecard app is the technical evolution of that paper scorecard, and Corridor Vital Signs carries the same approach to a whole corridor.",
+            "card": "A paper scorecard that owners fill in themselves, and the two field apps it became: one scores a storefront, the other reads a whole corridor.",
+            "meta": [
+                [
+                    "Origin",
+                    "The Downtown Merced storefront program, 2026",
+                    null
+                ],
+                [
+                    "Built",
+                    "Storefront Performance Scorecard and Corridor Vital Signs",
+                    null
+                ],
+                [
+                    "For",
+                    "Downtown organizations, program managers and business owners",
+                    null
+                ],
+                [
+                    "Evidence",
+                    "A walkthrough video, the paper scorecard and a sample report",
+                    null
+                ]
+            ],
+            "frame": "Corridor Vital Signs walkthrough video.",
+            "sections": [
+                {
+                    "title": "Context",
+                    "tag": "Documented",
+                    "body": [
+                        "In 2026 I designed a storefront upgrade program for United Way of Merced County and served as its design consultant. Lover's Deli, the first business through it, rejected my first design."
+                    ],
+                    "links": [
+                        [
+                            "The program: Downtown Merced",
+                            "merced.html"
+                        ]
+                    ]
+                },
+                {
+                    "title": "The owner's question",
+                    "tag": "Observed",
+                    "body": [
+                        "When an owner's first contact with the program is a finished proposal, the owner's question is: who are you, and why are you telling me my awning needs changing?",
+                        "Every recommendation then has to win an argument against that question, however good the design is."
+                    ]
+                },
+                {
+                    "title": "The tool that shifts the question",
+                    "tag": "Documented",
+                    "body": [
+                        "Before any design work, owners now fill in a one-page scorecard themselves. It rates the storefront from 1 to 5 on five dimensions, Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, for a total out of 25. On the back, the owner marks every element, from the sign to the planters, as keep, open to change or replace. Anything marked keep stays out of the recommendations.",
+                        "Once owners have scored their own storefront, the question becomes theirs: my awning needs changing, how do we fix it? The design conversation starts from a problem the owner has already named."
+                    ],
+                    "image": {
+                        "base": "scorecard-pdf-to-app",
+                        "sizes": [
+                            1200,
+                            2400
+                        ],
+                        "alt": "Left: the one-page Storefront Performance Scorecard owners filled in with Jaime. Right: the first page of a report from the Scorecard app, with an overall score of 50 of 100 and five vital signs rated healthy, watch or critical.",
+                        "caption": "Left: the paper scorecard owners fill in themselves. Right: the first page of a report from the app, shown with sample data.",
+                        "wide": true
+                    }
+                },
+                {
+                    "title": "Storefront Performance Scorecard",
+                    "tag": "Documented",
+                    "body": [
+                        "The app is the technical evolution of the paper scorecard. It replaces five 1-to-5 scores with line-by-line scoring across five vital signs (upper facade, sign, windows, entrance funnel and lighting), ranks the findings in the order they should be fixed, and produces a report with a palette, a concept budget and a checklist the program uses to verify the finished work."
+                    ],
+                    "viewers": [
+                        {
+                            "title": "The paper scorecard",
+                            "pages": [
+                                "scorecard-pdf-p1",
+                                "scorecard-pdf-p2",
+                                "scorecard-pdf-p3"
+                            ],
+                            "sizes": [
+                                640,
+                                1275
+                            ],
+                            "caption": "Filled in with each owner. Three pages: the five dimensions, element disposition and the scoring rubric."
+                        },
+                        {
+                            "title": "The app's report",
+                            "pages": [
+                                "scorecard-report-p1",
+                                "scorecard-report-p2",
+                                "scorecard-report-p3",
+                                "scorecard-report-p4",
+                                "scorecard-report-p5",
+                                "scorecard-report-p6",
+                                "scorecard-report-p7"
+                            ],
+                            "sizes": [
+                                640,
+                                1275
+                            ],
+                            "caption": "Seven pages, shown with sample data: score, priorities, prescription, budget, verification checklist and full scorecard."
+                        }
+                    ]
+                },
+                {
+                    "title": "Corridor Vital Signs",
+                    "tag": "Documented",
+                    "body": [
+                        "The second app carries the same approach to a whole commercial corridor. It reads the corridor on five dimensions and twenty indicators, and labels every score by the evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.",
+                        "Storefront and corridor scores stay separate, because they answer different questions at different scales."
+                    ]
+                },
+                {
+                    "title": "What it gives a downtown manager",
+                    "tag": "Documented",
+                    "body": [
+                        "Because every storefront is scored on the same lines, a downtown manager can assess storefronts in batches and compare them. The comparison shows which problems are shared across the district, so a program can fund fixes that help many storefronts at once instead of one at a time.",
+                        "The corridor reading puts those storefronts in context: what the street as a whole is doing well, and where it loses people."
+                    ]
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "The paper scorecard and the app's report format are shown here, the report with sample data. I do not claim measured business outcomes from either app."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "Most implementation programs stall in the conversation between the expert and the person who has to say yes. When that happens, I look for the question behind the resistance, design a tool that changes it, and then build the tool so it scales."
+                    ]
+                }
+            ],
+            "video": {
+                "src": "corridor-vital-signs.mp4",
+                "poster": "corridor-vital-signs-poster.jpg",
+                "width": 720,
+                "height": 900,
+                "alt": "Corridor Vital Signs walkthrough: count the corridor, rate every storefront from a phone, and the scorecard fills itself into a report.",
+                "caption": "",
+                "side": {
+                    "kicker": "Corridor Vital Signs",
+                    "title": "A corridor, scored from a phone.",
+                    "body": "The second field app reads a whole commercial corridor as you walk it, and turns what you record into a report.",
+                    "steps": [
+                        "Count the corridor: entry points, parking, transit, trees and the winning asset.",
+                        "Rate every storefront: six checks, one tap each.",
+                        "The scorecard fills itself.",
+                        "Then it becomes the report: findings, winning assets and recommendations for every vital sign."
+                    ]
+                }
+            },
+            "frame_status": "Walkthrough video"
         },
         {
-          "title": "What changed",
-          "tag": "Documented",
-          "body": [
-            "Grand Rapids went on to commission workshops with its businesses, and Perth Amboy rewrote its sign and sidewalk rules (see both case studies). The organization in Bound Brook has since disbanded, so follow-up there is not possible."
-          ]
+            "slug": "kearny",
+            "featured": true,
+            "title_lines": [
+                "Kearny"
+            ],
+            "place": "Kearny, New Jersey",
+            "district": "Kearny Urban Enterprise Zone, New Jersey",
+            "discipline": "Storefront upgrade program design",
+            "summary": "Kearny's Urban Enterprise Zone had money for storefront improvements and needed a program that business owners would actually use. I designed the program at the planning stage and now design the storefronts that go through it.",
+            "card": "Design of the Kearny UEZ storefront program in the zone's five-year plan, owner-facing materials, and storefront designs for participating businesses, now in permitting.",
+            "meta": [
+                [
+                    "Client",
+                    "Kearny Urban Enterprise Zone (KUEZ)",
+                    null
+                ],
+                [
+                    "Program",
+                    "KUEZ Storefront Program (Facade Improvement Program)",
+                    null
+                ],
+                [
+                    "Period",
+                    "2025 to present",
+                    null
+                ],
+                [
+                    "Status",
+                    "Participating storefronts in permitting, December 2026",
+                    null
+                ]
+            ],
+            "frame": "Nana Noodle House, Kearny: existing storefront and design rendering, 2026. Not yet built.",
+            "image": {
+                "base": "kearny-nana-noodle-before-after",
+                "sizes": [
+                    1200,
+                    1518
+                ],
+                "alt": "Nana Noodle House in Kearny, side by side: the existing red-brick storefront with a maroon awning, and the design rendering with the brick painted dark, a gold hexagon pattern across the facade, the Nana Noodle House logo high on the wall and the residential door framed in light.",
+                "label": "Design rendering, not yet built"
+            },
+            "sections": [
+                {
+                    "title": "Client and context",
+                    "tag": "Documented",
+                    "body": [
+                        "The Kearny Urban Enterprise Zone funds improvements for businesses in its district. As a subconsultant to Mercer Planning, I designed the storefront upgrade component of the KUEZ five-year plan: a program to get business owners to upgrade their storefronts. In 2025 the KUEZ brought me on as the program's facade design consultant."
+                    ]
+                },
+                {
+                    "title": "The problem",
+                    "tag": "Inferred",
+                    "body": [
+                        "Facade grants often go unused or produce weak results. Owners do not know whether they qualify, what the money can pay for or who does what, and the design is left to whoever builds it. A program has to answer those questions before the first owner walks in."
+                    ]
+                },
+                {
+                    "title": "What I designed",
+                    "tag": "Documented",
+                    "body": [
+                        "The program terms: grants of up to $15,000 per storefront, a $150 entry fee, construction starting within 3 months and finishing within 12, and a 3-year maintenance covenant. The town pays approved contractors directly, so owners do not have to advance the grant-funded cost.",
+                        "The rules: who is eligible, what the money covers (signs, awnings, paint and restoration, windows and doors, exterior lighting, accessibility ramps, outdoor furniture, display design up to 2 feet deep) and what it does not (interior work, roofs and structure, security systems).",
+                        "The path: three steps, apply, design and build, with clear roles for the owner, the designer, the contractor and the KUEZ."
+                    ],
+                    "image": {
+                        "base": "kearny-roles",
+                        "sizes": [
+                            1200,
+                            2200
+                        ],
+                        "alt": "Slide from the Kearny Storefront Program owner presentation showing four columns of responsibilities: the business owner, the designer, the contractor and the KUEZ.",
+                        "caption": "From the owner presentation: who does what in the program.",
+                        "wide": true
+                    }
+                },
+                {
+                    "title": "What was delivered",
+                    "tag": "Documented",
+                    "body": [
+                        "The storefront program design within the KUEZ five-year plan, prepared as a subconsultant to Mercer Planning.",
+                        "Owner-facing materials: a one-page program summary and a presentation that explains the program in plain language.",
+                        "Storefront designs for participating businesses, with guidance for the contractors who build them."
+                    ],
+                    "image": {
+                        "base": "kearny-stellas-before-after",
+                        "sizes": [
+                            1200,
+                            1518
+                        ],
+                        "alt": "Stella's Empanadas in Kearny, side by side: the existing brick storefront with a flat sign and flags, and the design rendering with a navy awning carrying the name and phone number, gooseneck lamps, window boxes, an Argentine ribbon graphic on the glass and a café table on the sidewalk.",
+                        "caption": "Stella's Empanadas: existing storefront and design rendering, 2026. Not yet built.",
+                        "wide": true
+                    }
+                },
+                {
+                    "title": "What changed",
+                    "tag": "Documented",
+                    "body": [
+                        "The program is running. By December 2026, permits for participating storefronts were being processed by Kearny's construction code office, and sign designs had been approved by the fabricator for permitting."
+                    ]
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "I designed the program at the planning stage. The final program guidelines were prepared by CGP&H, the program administrator, and the KUEZ runs the program. Approved contractors build the work. Construction is under way, so no finished storefronts or business results are claimed yet."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "District plans often end with a recommendation to start a facade program. This is the next step: designing the program so owners apply, the money buys the right things, and every party knows its job."
+                    ]
+                }
+            ]
         },
         {
-          "title": "Evidence and limitations",
-          "tag": "Documented",
-          "body": [
-            "The sample is small. The reports record recommendations; outcomes depend on what each client did next. Two are documented: Grand Rapids hired me back for owner workshops, and Perth Amboy adopted an ordinance replacing the articles its report redrafted. In Kansas City I was one participant in a charrette led by the client, so the charrette's results are not mine to claim."
-          ]
+            "slug": "perth-amboy",
+            "title_lines": [
+                "Perth",
+                "Amboy"
+            ],
+            "place": "Perth Amboy, New Jersey",
+            "discipline": "Regulatory and institutional advisory",
+            "summary": "Perth Amboy's rules for storefronts, signs and sidewalks were scattered across five chapters of its code and worked against each other. I redrafted them as one system, translated them into a guide owners can use, and trained the people who apply them.",
+            "card": "A full redraft of Perth Amboy's storefront, sign and sidewalk rules as one system, a plain-language design guide for owners, and a compliance toolkit for the staff who apply the rules.",
+            "meta": [
+                [
+                    "Client",
+                    "City of Perth Amboy, Office of Economic and Community Development",
+                    null
+                ],
+                [
+                    "Period",
+                    "2025 to 2026",
+                    null
+                ],
+                [
+                    "Scope",
+                    "Code redraft, compliance programs, design guidelines, staff toolkit",
+                    null
+                ],
+                [
+                    "Evidence",
+                    "Deliverables and city records",
+                    null
+                ]
+            ],
+            "frame": "Wall and projecting sign standards from the Storefront Design Guidelines for Perth Amboy.",
+            "sections": [
+                {
+                    "title": "Client and context",
+                    "tag": "Documented",
+                    "body": [
+                        "The City of Perth Amboy's Office of Economic and Community Development had spent a long time compiling research on what was wrong with the rules that shape its commercial streets. In 2025 it hired me to turn those findings into a working regulatory framework for storefronts, signs and sidewalks."
+                    ]
+                },
+                {
+                    "title": "The problem",
+                    "tag": "Documented",
+                    "body": [
+                        "The city had identified outdated rules, confusing processes and missed opportunities. The rules were spread across five chapters of the code, covering the downtown restaurant district, peddlers, property maintenance, sidewalks and signs, and they did not work together. Peddlers and storefront businesses could claim the same stretch of sidewalk with no rule to decide between them. There were no maintenance standards for storefronts to enforce. Sign design depended on a rigid mid-century table that could not respond to context."
+                    ]
+                },
+                {
+                    "title": "What I observed",
+                    "tag": "Observed",
+                    "body": [
+                        "Signs tend to fail in the same few ways: too many items competing on one facade, windows covered until the shop disappears behind them, and lettering cut in half by window mullions so it cannot be read from the sidewalk. A storefront is not a place to list every product or service. The rules have to make that clear without leaving room for case-by-case arguments."
+                    ]
+                },
+                {
+                    "title": "The approach",
+                    "tag": "Documented",
+                    "body": [
+                        "I did not patch the code section by section. The October 2025 report, Reframing Perth Amboy's Retail Design Context, made 49 recommendations with draft language and redrafted two articles in full: sidewalk occupation, and signs, renamed Signage and Architectural Design Standards and expanded to cover facades.",
+                        "The premise was to make it easier to do beautiful, safe and profitable things. So the report paired the rules with programs that make compliance the easy path: administrative approval against a pre-approved safety checklist instead of sequential police and fire review; a seasonal sidewalk merchandising permit that a business can only get once its storefront and signs comply; graduated enforcement, with uncorrected violations disqualifying a property from improvement grants; and design assistance, pre-approved design templates, design awards and a business concierge office."
+                    ]
+                },
+                {
+                    "title": "The path",
+                    "tag": "Documented",
+                    "body": [
+                        "October 2025: the report and its draft ordinance language.",
+                        "2025: the Storefront Design Guidelines, a plain-language guide for owners in three parts, the sidewalk, signs and the facade, built on checklists and marked examples.",
+                        "February 2026: the City Council adopted Ordinance 2284-2026, replacing the city's sign article and its sidewalk rules, the two articles the report had redrafted in full.",
+                        "July 2026: a compliance workshop with three tools I developed, a storefront compliance checklist, a signage quick reference and a submission and routing guide, plus compliance guidelines tied to the new ordinance.",
+                        "August 2026: a memorandum flagging sections not yet amended, with updated draft text for the sign appendix."
+                    ]
+                },
+                {
+                    "title": "How the rules are used",
+                    "tag": "Documented",
+                    "body": [
+                        "City staff and the Perth Amboy Business Improvement Corporation send individual sign and storefront proposals to me for review against the new rules. The reviews settle concrete questions: how many items a corner business may show on each street, how much of a window can be covered, and when the answer is simply smaller lettering."
+                    ]
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "The work is advisory. Legal review, final ordinance language, adoption and enforcement belong to the city, and no economic effect is claimed."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "When a corridor strategy runs into a sign code or a design-review process that produces the opposite of what the plan wants, someone has to read the code the way a designer and a merchant would, redraft it as a system, and then help staff apply it one application at a time. That is the contribution here."
+                    ]
+                }
+            ],
+            "district": "Downtown Perth Amboy, New Jersey",
+            "featured": true,
+            "image": {
+                "base": "perth-amboy-design-guidelines",
+                "sizes": [
+                    1200,
+                    2400
+                ],
+                "alt": "Two pages of the Perth Amboy Storefront Design Guidelines: What This Document Is, with an aerial view of the city, and the Introduction for business owners, which explains the three parts and the yes and no examples.",
+                "label": "Deliverable, design guidelines"
+            }
         },
         {
-          "title": "Relevance to advisory teams",
-          "tag": "Inferred",
-          "body": [
-            "The method fits at the front of a larger engagement: a short field immersion that gives the team a grounded read of the district, the businesses and the organization before the expensive work starts."
-          ]
+            "slug": "rochester",
+            "featured": false,
+            "title_lines": [
+                "Rochester"
+            ],
+            "place": "Rochester, Minnesota",
+            "district": "Second Street Corridor, Rochester, Minnesota",
+            "discipline": "Experience strategy for a corridor under construction",
+            "summary": "Rochester was about to tear up Second Street to build a bus rapid transit line. The city needed a way to keep people coming and businesses alive through years of construction. I wrote the experience strategy.",
+            "card": "An experience strategy for Rochester's Second Street corridor during construction of the Link bus rapid transit line: a narrative, designed moments along the work zone, and support for the businesses living through it.",
+            "meta": [
+                [
+                    "Client",
+                    "City of Rochester, Minnesota",
+                    null
+                ],
+                [
+                    "Corridor",
+                    "Second Street, during Rochester Link BRT construction",
+                    null
+                ],
+                [
+                    "Delivered",
+                    "May 2025",
+                    null
+                ],
+                [
+                    "Evidence",
+                    "Strategy report",
+                    null
+                ]
+            ],
+            "frame": "Emotional journey map and narrative thread from the Second Street Corridor Experience Strategy, May 2025.",
+            "image": {
+                "base": "rochester-journey-map",
+                "sizes": [
+                    1200,
+                    2400
+                ],
+                "alt": "Two pages of the Second Street Corridor Experience Strategy: an emotional journey map that pairs six user personas with four target emotions, joy, wonder, belonging and hope, and the sensory triggers that produce each; and the narrative thread, Rochester's Journey: From Healing to Hope.",
+                "label": "Deliverable, experience strategy"
+            },
+            "sections": [
+                {
+                    "title": "Client and context",
+                    "tag": "Documented",
+                    "body": [
+                        "The City of Rochester, Minnesota, was preparing to rebuild Second Street for the Rochester Link bus rapid transit line. The corridor carries a daily mix of residents, Mayo Clinic staff, patients and their families, and visitors, and the businesses along it depend on all of them. The city hired me to write an experience strategy for the construction period."
+                    ]
+                },
+                {
+                    "title": "The problem",
+                    "tag": "Documented",
+                    "body": [
+                        "Construction on a commercial corridor usually means detours, noise and a slow loss of customers that some businesses do not survive. The city wanted the disruption to work in the corridor's favor: keep people coming, keep businesses visible and solvent, and build public trust in the project while it was still a work zone."
+                    ]
+                },
+                {
+                    "title": "The approach",
+                    "tag": "Documented",
+                    "body": [
+                        "I treated the construction zone as a place to design for. The strategy starts with world building: six personas drawn from the corridor's real users, an emotional journey map that ties each of them to four target emotions (joy, wonder, belonging and hope) and to the sensory triggers that produce them, and a single narrative, Rochester's Journey: From Healing to Hope, that links the city's history of medical breakthroughs to the rebuilding of its main street.",
+                        "From there it designs key experience moments and public space activations along the work zone, and a business support program: story-based marketing, mentorship, service, storefront and operational upgrades, a digital marketplace and a digital detour that keeps businesses findable when the street is not."
+                    ]
+                },
+                {
+                    "title": "What was delivered",
+                    "tag": "Documented",
+                    "body": [
+                        "The Second Street Corridor Experience Strategy (May 2025), with a pilot intervention for the St. Mary's area and the indicators to evaluate it, and an implementation guide that assigns design, production, operations and funding responsibilities for each recommendation."
+                    ]
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "This is a strategy. Its design concepts are conceptual, and some of the report's illustrations are AI-generated visual aids, labeled as such in the report. Construction timelines and final indicators were to be set with the city. No outcomes are claimed here."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "Infrastructure projects on commercial streets carry a business-survival problem that engineering plans do not address. This is the layer I add: a plan for what people experience and what businesses need during construction, written so the city can assign it, fund it and measure it."
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "panama-city",
+            "featured": false,
+            "title_lines": [
+                "Panama",
+                "City"
+            ],
+            "place": "Panama City, Florida",
+            "district": "Downtown Panama City, Florida",
+            "discipline": "Design guidelines",
+            "summary": "Downtown Panama City's storefront rules were spread across a land development code and an ordinance written for lawyers and planners. I turned them into a guide a business owner can read.",
+            "card": "Building and storefront design guidelines that translate Panama City's land development code into plain language and examples for business owners.",
+            "meta": [
+                [
+                    "Client",
+                    "City of Panama City, Florida",
+                    null
+                ],
+                [
+                    "Document",
+                    "Building and Storefront Design Guidelines for Downtown Panama City",
+                    null
+                ],
+                [
+                    "Date",
+                    "March 2023",
+                    null
+                ],
+                [
+                    "Area",
+                    "Downtown districts and Harrison Avenue",
+                    null
+                ]
+            ],
+            "frame": "Signage spread from the Building and Storefront Design Guidelines for Downtown Panama City.",
+            "image": {
+                "base": "panama-city-signage",
+                "sizes": [
+                    1200,
+                    2400
+                ],
+                "alt": "Two pages of the Panama City guidelines: the signage code summarized with recommendations on a red panel, and the allowed sign types each illustrated with a photograph.",
+                "label": "Deliverable, design guidelines"
+            },
+            "sections": [
+                {
+                    "title": "Client and context",
+                    "tag": "Documented",
+                    "body": [
+                        "The City of Panama City, Florida, was rebuilding its historic downtown under a new strategic vision. Its storefront rules lived in the Unified Land Development Code, in the chapters on zoning, design standards and signs, and in Ordinance 2766, which amended them for downtown."
+                    ]
+                },
+                {
+                    "title": "The problem",
+                    "tag": "Inferred",
+                    "body": [
+                        "Business owners, landlords and contractors had to decipher code language to learn what a storefront could be. Most would not, and the result is storefronts that comply by accident or not at all."
+                    ]
+                },
+                {
+                    "title": "What I delivered",
+                    "tag": "Documented",
+                    "body": [
+                        "A 30-page guide for property owners, business owners, architects and contractors. Each topic, from the entrance and signs to awnings, lighting, display windows, materials, color, sidewalk use, security and historic preservation, follows the same pattern: the rule in plain language, recommendations, and photographs of practices to follow and to avoid.",
+                        "It also includes a diagram of the parts of a storefront, a planning checklist, and a downtown color palette drawn from the existing facades along Harrison Avenue."
+                    ]
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "The guide interprets the code; it does not replace it, and it says so on its first page. It applies to the downtown zoning districts and to Harrison Avenue properties up to 15th Street. No outcomes are claimed."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "A code update only works if the people who build storefronts understand it. This is the translation layer between the ordinance and the sidewalk, the same work I did later in Perth Amboy."
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "idea-factory",
+            "title_lines": [
+                "Idea",
+                "Factory"
+            ],
+            "place": "Idea Factory",
+            "discipline": "Rapid multidisciplinary strategic diagnosis",
+            "summary": "A method for reading an unfamiliar commercial district fast: two days in the field, three days to synthesize. Used by downtown organizations and a city, and once inside a larger charrette.",
+            "card": "A rapid diagnostic method used in Michigan, Florida, New Jersey and Missouri, from district strategy to a city's code reform. Two field days, three reporting days.",
+            "meta": [
+                [
+                    "Communities",
+                    "Grand Rapids MI, Arcadia FL, Bound Brook NJ, Plainfield NJ, Perth Amboy NJ, Midtown Kansas City MO",
+                    null
+                ],
+                [
+                    "Format",
+                    "Two field days, three reporting days",
+                    null
+                ],
+                [
+                    "Follow-on",
+                    "Grand Rapids commissioned workshops",
+                    null
+                ],
+                [
+                    "Evidence",
+                    "Method and deliverables documented",
+                    null
+                ]
+            ],
+            "frame": "Findings and key urban issues from the Idea Factory report for Midtown KC Now, summer 2025.",
+            "sections": [
+                {
+                    "title": "Context",
+                    "tag": "Documented",
+                    "body": [
+                        "Idea Factory is a method I developed for diagnosing a commercial district quickly. Downtown organizations have commissioned it in Grand Rapids, Michigan (2022); Arcadia, Florida, through Arcadia Main Street and the Florida Main Street program (2024); Bound Brook, New Jersey (2024); and Plainfield, New Jersey, for its special improvement district (2025). The City of Perth Amboy used it in 2025 as the frame for its code reform.",
+                        "In June 2025 I took part in a two-day charrette that Midtown KC Now organized with business and property owners on Westport Road in Kansas City, Missouri, aimed at making the stretch from Main Street to Broadway a shopping destination. I applied the same method there and delivered a Midtown KC Idea Factory report afterward."
+                    ]
+                },
+                {
+                    "title": "The problem it addresses",
+                    "tag": "Inferred",
+                    "body": [
+                        "Downtown organizations often need a direction before they can justify a full study, and they need it from someone who has walked their streets. A fresh pair of eyes, given a few days, sees what people who walk the district every day have stopped noticing."
+                    ]
+                },
+                {
+                    "title": "How it works",
+                    "tag": "Documented",
+                    "body": [
+                        "Two days in the field: walking the district at different times, watching how people use the street, and talking with business owners in their shops. Three days of reporting: findings, the district's key issues, and five strategies, each rated for the work, cost and time it takes.",
+                        "In Midtown Kansas City the report read the stretch of Westport Road between Broadway and Main Street as a nascent cluster of vintage lifestyle businesses squeezed between a stronger entertainment district and a district without a clear identity, and built five strategies on it: experience, identity, atmosphere, the street wall and incubating the next generation of businesses. In Plainfield it started from the historic building stock and the density of Hispanic food businesses, and its first strategy was a storefront upgrade program with guidelines that interpret the local sign code."
+                    ]
+                },
+                {
+                    "title": "My role",
+                    "tag": "Documented",
+                    "body": [
+                        "I do the fieldwork, the synthesis, the writing and the visual design of the report."
+                    ],
+                    "image": {
+                        "base": "midtown-kc-now",
+                        "sizes": [
+                            600,
+                            1024
+                        ],
+                        "alt": "Jaime at the Midtown KC Now office in Kansas City, beside the organization's red logo wall.",
+                        "caption": "At Midtown KC Now, Kansas City, during the June 2025 charrette."
+                    }
+                },
+                {
+                    "title": "What was delivered",
+                    "tag": "Documented",
+                    "body": [
+                        "A diagnostic report for each engagement, including Midtown Kansas City, where the report followed the charrette, and Perth Amboy, where it carried 49 code recommendations."
+                    ],
+                    "image": {
+                        "base": "idea-factory-covers",
+                        "sizes": [
+                            900,
+                            1700
+                        ],
+                        "alt": "Covers of two Idea Factory reports: Midtown KC Now, summer 2025, with a photograph of the Kansas City streetcar; and Reframing Perth Amboy's Retail Design Context, October 2025."
+                    }
+                },
+                {
+                    "title": "What changed",
+                    "tag": "Documented",
+                    "body": [
+                        "Grand Rapids went on to commission workshops with its businesses, and Perth Amboy rewrote its sign and sidewalk rules (see both case studies). The organization in Bound Brook has since disbanded, so follow-up there is not possible."
+                    ]
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "The sample is small. The reports record recommendations; outcomes depend on what each client did next. Two are documented: Grand Rapids hired me back for owner workshops, and Perth Amboy adopted an ordinance replacing the articles its report redrafted. In Kansas City I was one participant in a charrette led by the client, so the charrette's results are not mine to claim."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "The method fits at the front of a larger engagement: a short field immersion that gives the team a grounded read of the district, the businesses and the organization before the expensive work starts."
+                    ]
+                }
+            ],
+            "district": "Five downtowns, four states",
+            "featured": false,
+            "image": {
+                "base": "kc-idea-factory-findings",
+                "sizes": [
+                    1200,
+                    2400
+                ],
+                "alt": "Two pages of the Midtown KC Now Idea Factory report: findings illustrated with photographs of the new streetcar on Main Street, and five key urban issues for the Westport Road district: identity, imageability, anchoring, street wall gaps and urban comforts.",
+                "label": "Deliverable, Idea Factory report"
+            }
+        },
+        {
+            "slug": "museo-nomada",
+            "featured": false,
+            "title_lines": [
+                "Museo",
+                "Nómada"
+            ],
+            "place": "Quito, Ecuador",
+            "district": "Museo Nómada, Quito, Ecuador",
+            "discipline": "Designing and launching a cultural institution",
+            "summary": "As head of the placemaking unit at Quito's Office of Urban Mechanics, I developed a museum project for the city with two of Quito's leading curators. When the city's plans for the museum took a different direction, we launched it ourselves as a museum without a building, with private sponsors and no public funds, during the United Nations Habitat III conference in 2016.",
+            "card": "A museum project developed inside City of Quito government, then launched independently as a nomadic institution with its own collection, private sponsors and no building, during Habitat III.",
+            "meta": [
+                [
+                    "Role",
+                    "Cofounder; led the project from its start in city government",
+                    null
+                ],
+                [
+                    "Origin",
+                    "Placemaking unit, Office of Urban Mechanics, City of Quito",
+                    null
+                ],
+                [
+                    "Launched",
+                    "October 18, 2016, during Habitat III",
+                    null
+                ],
+                [
+                    "Venue",
+                    "+Arte Galería Taller, Quito",
+                    null
+                ],
+                [
+                    "Funding",
+                    "Private sponsors, no public funds",
+                    null
+                ]
+            ],
+            "frame": "Opening night of Museo Nómada at +Arte Galería Taller, Quito, October 2016.",
+            "image": {
+                "base": "museo-nomada-opening",
+                "sizes": [
+                    960
+                ],
+                "alt": "A crowded gallery on opening night, with people talking in front of a blue wall of housing photographs and a magenta wall with a city map.",
+                "label": "Opening, Habitat III week"
+            },
+            "sections": [
+                {
+                    "title": "Origin",
+                    "tag": "Documented",
+                    "body": [
+                        "The City of Quito asked its Office of Urban Mechanics to develop a museum project, and the work came to the placemaking unit I headed. I recruited two of Quito's leading curators, and together we developed the museum's concept, program and collection until it was close to launch."
+                    ]
+                },
+                {
+                    "title": "A change of direction",
+                    "tag": "Documented",
+                    "body": [
+                        "The city then chose to build the museum around a new building by a global architecture firm, and the program we had developed no longer had a place in it. By then the work was nearly ready to open, so we decided to carry it forward as our own project, without public funds."
+                    ]
+                },
+                {
+                    "title": "A museum without a building",
+                    "tag": "Documented",
+                    "body": [
+                        "We set it up as a nomadic institution: a museum with a collection, a program and a team, and no building of its own. It opens wherever a partner offers the room, so it could open without waiting for a building."
+                    ],
+                    "image": {
+                        "base": "museo-nomada-installation",
+                        "sizes": [
+                            720
+                        ],
+                        "alt": "A gallery with photographs pinned across a white wall and a suspended metal mesh panel showing three photographs, lit by track lights.",
+                        "caption": "Installation view of the opening exhibition."
+                    }
+                },
+                {
+                    "title": "Sponsors and the collection",
+                    "tag": "Documented",
+                    "body": [
+                        "We found private sponsors, brought the artists together and bought their work, so the museum opened with a collection it owns. The sponsors included Diners Club International, the College of Communication and Contemporary Arts at Universidad San Francisco de Quito, and Rayuela bookstore."
+                    ],
+                    "image": {
+                        "base": "museo-nomada-invitation",
+                        "sizes": [
+                            1280
+                        ],
+                        "alt": "Invitation for Derivas, the opening exhibition of Museo Nómada, on October 18 at 7 p.m. at +Arte Galería Taller, with photographs of the works and the sponsors' logos.",
+                        "caption": "Invitation to the opening exhibition, Derivas, with the sponsors."
+                    }
+                },
+                {
+                    "title": "The launch",
+                    "tag": "Documented",
+                    "body": [
+                        "Museo Nómada opened on October 18, 2016, with the exhibition Derivas, at +Arte Galería Taller, a colleague's gallery in Quito. It opened the same week Quito hosted Habitat III, the United Nations conference on housing and cities, and added an education program with guided city walks and a public conversation that Saturday."
+                    ],
+                    "image": {
+                        "base": "museo-nomada-gallery-front",
+                        "sizes": [
+                            960
+                        ],
+                        "alt": "The gallery's glass front at dusk, with the Museo Nómada name on the window and the team installing the exhibition inside.",
+                        "caption": "Installing the exhibition the evening before the opening."
+                    }
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "The evidence here is the opening photographs, the invitation and the education program flyer. Attendance figures and the later history of the collection are not documented on this page."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "A project that loses its place in a public agenda still holds the work already done. Here that work became a working institution with its own funding, partners and collection, opened the week the world's urbanists were in Quito. Downtown organizations face the same question with stalled cultural and placemaking projects, and this is the kind of answer I look for."
+                    ]
+                }
+            ]
         }
-      ],
-      "district": "Five downtowns, four states",
-      "featured": false,
-      "image": {
-        "base": "kc-idea-factory-findings",
-        "sizes": [
-          1200,
-          2400
-        ],
-        "alt": "Two pages of the Midtown KC Now Idea Factory report: findings illustrated with photographs of the new streetcar on Main Street, and five key urban issues for the Westport Road district: identity, imageability, anchoring, street wall gaps and urban comforts.",
-        "label": "Deliverable, Idea Factory report"
-      }
-    }
-  ]
+    ]
 }

@@ -1270,7 +1270,7 @@ body { padding-bottom: 40px; }
 @media (max-width: 760px) { .latest-post { grid-template-columns: 1fr; padding: 18px; } }
 
 /* Book covers and photos inside Writing and Frameworks rows stay thumbnail-sized */
-.expertise-summary-wrap .row-figure img { max-width: 240px; height: auto; }
+.section-main .expertise-summary-wrap .row-figure img { max-width: 240px; height: auto; }
 
 /* Storefront Mastery link in the About heading */
 .about-heading a { color: inherit; border-bottom: 1px solid var(--accent); transition: color 180ms ease; }
@@ -1299,3 +1299,5 @@ body { padding-bottom: 40px; }
 /* Proof links inside the hero bio */
 .hero-bio a { color: var(--ink); border-bottom: 1px solid var(--accent); transition: color 180ms ease; }
 .hero-bio a:hover, .hero-bio a:focus-visible { color: var(--accent); }
+.about-body a { color: var(--ink); border-bottom: 1px solid var(--accent); transition: color 180ms ease; }
+.about-body a:hover, .about-body a:focus-visible { color: var(--accent); }
