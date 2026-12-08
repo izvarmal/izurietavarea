@@ -260,7 +260,8 @@
     var item = doc.querySelector('channel > item');
     if (!item) return;
     var get = function (t) { var n = item.getElementsByTagName(t)[0]; return n ? n.textContent.trim() : ''; };
-    var title = get('title'), link = get('link'), sub = get('description');
+    var plain = function (s) { return new DOMParser().parseFromString(s, 'text/html').documentElement.textContent.trim(); };
+    var title = plain(get('title')), link = get('link'), sub = plain(get('description'));
     if (!title || link.indexOf('https://') !== 0) return;
     var date = '';
     var d = new Date(get('pubDate'));
