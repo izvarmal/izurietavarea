@@ -321,12 +321,16 @@ def render_section(site, studies, data):
           </div>
           {"".join(wide_parts)}
         </li>''')
-    f = data["frame"]
-    fb = frame_body({"image": f["image"], "caption": f["caption"], "frame": f["caption"]}, prefix="")
+    f = data.get("frame")
+    frame_block = ""
+    if f:
+        fb = frame_body({"image": f["image"], "caption": f["caption"], "frame": f["caption"]}, prefix="")
+        frame_block = fill((T / "partials" / "section-frame.html").read_text(),
+            top_left=esc(f["top_left"]), top_right=esc(f["top_right"]), bottom_left=esc(f["bottom_left"]),
+            bottom_right=esc(f["bottom_right"]), frame_body=fb)
     body = fill((T / "section-page.html").read_text(),
         title_lines=title_lines(data["title_lines"]), role_title=esc(data["role_title"]), role_desc=esc(data["role_desc"]),
-        top_left=esc(f["top_left"]), top_right=esc(f["top_right"]), bottom_left=esc(f["bottom_left"]), bottom_right=esc(f["bottom_right"]),
-        frame_body=fb, nav_label=esc(data["nav"].title()), rows="\n".join(rows))
+        frame_block=frame_block, nav_label=esc(data["nav"].title()), rows="\n".join(rows))
     return page(
         dict(title=esc(data["title"]), description=esc(data["description"]), og_type="website", root="", home="index.html"),
         body,

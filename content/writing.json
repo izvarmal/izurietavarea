@@ -8,21 +8,6 @@
   ],
   "role_title": "Books, essays and opinion",
   "role_desc": "I write to work out what the field work is telling me, and to give owners and district managers tools they can use without hiring anyone.",
-  "frame": {
-    "image": {
-      "base": "perfect-sign-cover",
-      "sizes": [
-        800,
-        1400
-      ],
-      "alt": "Cover of How To Choose The Perfect Sign: the title painted on the sign band of a dark green historic storefront with a large multi-pane window."
-    },
-    "caption": "How To Choose The Perfect Sign, a Storefront Mastery picture book. Cover photograph by the author.",
-    "top_left": "Books",
-    "top_right": "2020",
-    "bottom_left": "Writing",
-    "bottom_right": "Text and photographs, Jaime J. Izurieta"
-  },
   "rows": [
     {
       "title": "The Vertical Sidewalk",
@@ -82,6 +67,20 @@
       "label": "Picture book, 2020",
       "body": [
         "A short illustrated guide to brand types, typefaces, color, sign types, lighting, materials and sizing, for owners choosing a sign. All photographs are mine."
+      ],
+      "image": {
+        "base": "perfect-sign-cover",
+        "sizes": [
+          800,
+          1400
+        ],
+        "alt": "Cover of How To Choose The Perfect Sign: the title painted on the sign band of a dark green historic storefront with a large multi-pane window."
+      },
+      "links": [
+        [
+          "Get the guidebook on Gumroad",
+          "https://storefrontmastery.gumroad.com/l/perfectsign"
+        ]
       ]
     },
     {
@@ -102,6 +101,12 @@
       "label": "Editor and contributor",
       "body": [
         "I edit and write for Southern Urbanism Magazine, including its America 250 essay series."
+      ],
+      "links": [
+        [
+          "Read Southern Urbanism",
+          "https://www.southernurbanism.org"
+        ]
       ]
     }
   ]
