@@ -1322,3 +1322,18 @@ body { padding-bottom: 40px; }
 @media (prefers-reduced-motion: reduce) { .about-img img { transition: none; } .about-fig:hover .about-img img { transform: none; } }
 .about-fig.portrait { max-width: 460px; }
 .about-fig.portrait .about-img { aspect-ratio: 4 / 5; }
+
+/* Tighter About rows: smaller photos sitting close to their text */
+.about-rows { gap: 56px; margin-top: 48px; }
+.about-row { grid-template-columns: minmax(0, 520px) minmax(0, 400px); gap: 48px; justify-content: start; }
+.about-row:nth-child(even) { grid-template-columns: minmax(0, 400px) minmax(0, 520px); }
+.about-row:nth-child(even) .about-figs { order: 1; }
+.about-row:nth-child(even) .about-body { order: 2; }
+.about-fig.portrait { max-width: 300px; }
+.about-figs.pair { gap: 12px; }
+@media (max-width: 760px) {
+  .about-row, .about-row:nth-child(even) { grid-template-columns: 1fr; gap: 16px; }
+  .about-row:nth-child(even) .about-body { order: 0; }
+  .about-row:nth-child(even) .about-figs { order: 1; }
+  .about-figs { max-width: 420px; }
+}
