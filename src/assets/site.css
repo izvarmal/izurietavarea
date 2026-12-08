@@ -1271,3 +1271,7 @@ body { padding-bottom: 40px; }
 
 /* Book covers and photos inside Writing and Frameworks rows stay thumbnail-sized */
 .expertise-summary-wrap .row-figure img { max-width: 240px; height: auto; }
+
+/* Storefront Mastery link in the About heading */
+.about-heading a { color: inherit; border-bottom: 1px solid var(--accent); transition: color 180ms ease; }
+.about-heading a:hover, .about-heading a:focus-visible { color: var(--accent); }
