@@ -16,18 +16,54 @@
     nextBtn.addEventListener('click', function () { go(i + 1); });
   }
 
-  var workSection = document.getElementById('work');
-  if (workSection) {
-    var cells = Array.prototype.slice.call(workSection.querySelectorAll('.work-cell'));
-    var count = workSection.querySelector('.section-count');
-    bindStepper(workSection.querySelector('.ring-btn.prev'), workSection.querySelector('.ring-btn.next'), cells, function (i) {
-      if (count) count.textContent = (i + 1) + ' / ' + cells.length;
+  // Selected work carousel: center card large, neighbors smaller; loops forever
+  var stage = document.querySelector('.cv-stage');
+  if (stage) {
+    var section = document.getElementById('work');
+    var cards = Array.prototype.slice.call(stage.querySelectorAll('.cv-card'));
+    var dots = Array.prototype.slice.call(section.querySelectorAll('.cv-dot'));
+    var count = section.querySelector('.section-count');
+    var n = cards.length, cur = 0;
+    stage.classList.add('cv-on');
+    var rel = function (k) { var d = k - cur; if (d > n / 2) d -= n; if (d < -n / 2) d += n; return d; };
+    var render = function () {
+      var narrow = window.innerWidth < 760;
+      cards.forEach(function (c, k) {
+        var d = rel(k), a = Math.abs(d), sx = narrow ? 70 : 62;
+        var scale = a === 0 ? 1 : a === 1 ? 0.72 : 0.52;
+        var x = d === 0 ? 0 : (d > 0 ? 1 : -1) * (a === 1 ? sx : sx * 1.75);
+        c.style.transform = 'translateX(' + x + '%) scale(' + scale + ')';
+        c.style.transformOrigin = d < 0 ? 'right top' : d > 0 ? 'left top' : 'center top';
+        c.style.opacity = a === 0 ? 1 : a === 1 ? 0.55 : a === 2 ? 0.22 : 0;
+        c.style.zIndex = 10 - a;
+        c.style.pointerEvents = a > 2 ? 'none' : 'auto';
+        c.classList.toggle('is-center', d === 0);
+        c.tabIndex = d === 0 ? 0 : -1;
+        c.setAttribute('aria-hidden', d === 0 ? 'false' : 'true');
+      });
+      dots.forEach(function (t, k) { t.classList.toggle('on', k === cur); });
+      if (count) count.textContent = (cur + 1) + ' / ' + n;
+      stage.style.height = (cards[cur].offsetHeight + 16) + 'px';
+    };
+    var go = function (k) { cur = (k + n) % n; render(); };
+    section.querySelector('.ring-btn.prev').addEventListener('click', function () { go(cur - 1); });
+    section.querySelector('.ring-btn.next').addEventListener('click', function () { go(cur + 1); });
+    dots.forEach(function (t) { t.addEventListener('click', function () { go(+t.dataset.i); }); });
+    cards.forEach(function (c, k) { c.addEventListener('click', function (e) { if (k !== cur) { e.preventDefault(); go(k); } }); });
+    stage.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
     });
-  }
-  var expSection = document.getElementById('expertise');
-  if (expSection) {
-    bindStepper(expSection.querySelector('.ring-btn.prev'), expSection.querySelector('.ring-btn.next'),
-      Array.prototype.slice.call(expSection.querySelectorAll('.expertise-row')));
+    var x0 = null;
+    stage.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
+      x0 = null;
+    });
+    window.addEventListener('resize', render);
+    render();
   }
 
   // ---- Motion ----

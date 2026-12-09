@@ -95,18 +95,23 @@ def pending_box(items, label="Pending verification"):
 
 def render_home(site, studies):
     by_slug = {s["slug"]: s for s in studies}
+    CAROUSEL = ["field-apps", "grand-rapids", "kearny", "perth-amboy", "yachay", "museo-nomada",
+                "merced", "rochester", "idea-factory", "panama-city"]
+    CARD_IMG = {"field-apps": "scorecard-pdf-to-app-1200", "merced": "lovers-deli-before-after-1200"}
     cells = []
-    for s in [x for x in studies if x.get("featured", True)]:
-        cells.append(f'''        <a href="work/{s["slug"]}.html" class="work-cell">
-          <div class="work-cell-top">
-            <span class="micro-label">Where</span>
-            <span class="work-place">{esc(s["district"])}</span>
-          </div>
-          <div class="work-cell-bottom">
+    for i, slug in enumerate(CAROUSEL):
+        s = by_slug[slug]
+        base = CARD_IMG.get(slug) or f'{s["image"]["base"]}-{s["image"]["sizes"][0]}'
+        cells.append(f'''        <a href="work/{slug}.html" class="cv-card" data-i="{i}">
+          <div class="cv-img"><img src="assets/img/{base}.jpg" alt="" loading="{'eager' if i < 3 else 'lazy'}" decoding="async"></div>
+          <div class="cv-meta">
             <span class="micro-label">{esc(s["discipline"])}</span>
-            <p class="work-desc">{esc(s["card"])}</p>
+            <span class="cv-place">{esc(s["district"])}</span>
+            <p class="cv-desc">{esc(s["card"])}</p>
+            <span class="cv-read">Read the case &#8594;</span>
           </div>
         </a>''')
+    dots = "".join(f'<button type="button" class="cv-dot" data-i="{i}" aria-label="Show project {i + 1}"></button>' for i in range(len(cells)))
     rows = []
     for e in site["expertise"]:
         links = " ".join(
@@ -124,7 +129,7 @@ def render_home(site, studies):
             <div class="expertise-evidence"><span class="micro-label">See the work</span>{links}</div>
           </div>
         </li>''')
-    body = fill((T / "home.html").read_text(), work_cells="\n".join(cells), expertise_rows="\n".join(rows), work_count=len(cells))
+    body = fill((T / "home.html").read_text(), work_cells="\n".join(cells), work_dots=dots, expertise_rows="\n".join(rows), work_count=len(cells))
     return page(
         dict(title=esc(site["home_title"]), description=esc(site["home_description"]), og_type="website", root="", home=""),
         body,

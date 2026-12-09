@@ -80,28 +80,16 @@
         <span class="section-count" aria-live="polite">1 / {{work_count}}</span>
       </div>
 
-      <div class="work-grid">
+      <div class="cv-stage" tabindex="0" aria-roledescription="carousel" aria-label="Selected work">
 {{work_cells}}
       </div>
+      <div class="cv-dots">{{work_dots}}</div>
     </section>
 
     <section class="expertise" id="expertise" aria-labelledby="expertise-heading">
       <div class="expertise-header">
         <h2 class="expertise-label" id="expertise-heading">Expertise</h2>
-        <div class="ring-arrows" role="group" aria-label="Expertise navigation">
-          <button type="button" class="ring-btn prev" aria-label="Previous expertise area">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              <polyline points="12 19 5 12 12 5"></polyline>
-            </svg>
-          </button>
-          <button type="button" class="ring-btn next" aria-label="Next expertise area">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </button>
-        </div>
+
       </div>
 
       <ul class="expertise-list">
