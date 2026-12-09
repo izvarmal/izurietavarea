@@ -845,7 +845,7 @@
                     null
                 ]
             ],
-            "frame": "Findings and key urban issues from the Idea Factory report for Midtown KC Now, summer 2025.",
+            "frame": "Idea Factory reports for Midtown KC Now, Kansas City (summer 2025), and the City of Perth Amboy (October 2025).",
             "sections": [
                 {
                     "title": "Context",
@@ -923,16 +923,16 @@
                     ]
                 }
             ],
-            "district": "Five downtowns, four states",
+            "district": "Idea Factory",
             "featured": false,
             "image": {
-                "base": "kc-idea-factory-findings",
+                "base": "idea-factory-covers",
                 "sizes": [
-                    1200,
-                    2400
+                    900,
+                    1700
                 ],
-                "alt": "Two pages of the Midtown KC Now Idea Factory report: findings illustrated with photographs of the new streetcar on Main Street, and five key urban issues for the Westport Road district: identity, imageability, anchoring, street wall gaps and urban comforts.",
-                "label": "Deliverable, Idea Factory report"
+                "alt": "Covers of two Idea Factory reports: Midtown KC Now in Kansas City, Missouri, with a painted streetcar, and Reframing Perth Amboy's Retail Design Context, with a historic city hall postcard.",
+                "label": "Deliverables, Idea Factory reports"
             }
         },
         {
