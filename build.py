@@ -95,7 +95,7 @@ def pending_box(items, label="Pending verification"):
 
 def render_home(site, studies):
     by_slug = {s["slug"]: s for s in studies}
-    CAROUSEL = ["field-apps", "grand-rapids", "kearny", "perth-amboy", "yachay", "museo-nomada",
+    CAROUSEL = ["field-apps", "grand-rapids", "kearny", "perth-amboy", "museo-nomada",
                 "merced", "rochester", "idea-factory", "panama-city"]
     CARD_IMG = {"field-apps": "field-apps-card-1600", "merced": "lovers-deli-before-after-1200", "idea-factory": "idea-factory-card-1600", "perth-amboy": "perth-amboy-card-1600", "panama-city": "panama-city-card-1600", "rochester": "rochester-card-1600"}
     cells = []
