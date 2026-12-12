@@ -262,15 +262,21 @@
       return r.json();
     }).then(function (res) {
       if (res && (res.success === false || res.success === 'false')) throw new Error('send failed');
-      form.reset();
-      form.hidden = true;
-      thanks.hidden = false;
-      thanks.focus();
+      send.classList.add('is-sent');
+      send.textContent = 'Sent \u2713';
+      setTimeout(function () {
+        form.reset();
+        form.hidden = true;
+        thanks.hidden = false;
+        thanks.focus();
+      }, 900);
+      return 'sent';
     }).catch(function () {
       summary.innerHTML = 'The note could not be sent. Please try again, or email <a href="mailto:jaime@storefrontmastery.com">jaime@storefrontmastery.com</a>. What you wrote is still here.';
       summary.hidden = false;
       summary.focus();
-    }).then(function () {
+    }).then(function (state) {
+      if (state === 'sent') return;
       send.disabled = false;
       send.textContent = 'Send';
     });

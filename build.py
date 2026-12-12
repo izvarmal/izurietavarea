@@ -55,7 +55,7 @@ def page(head_kw, body, footer_kw):
     foot = (T / "_footer.html").read_text()
     # fill head and footer separately so body slots are not touched twice
     head_kw = dict(head_kw, css_v=asset_version("site.css"))
-    footer_kw = dict(footer_kw, js_v=asset_version("site.js"))
+    footer_kw = dict(footer_kw, js_v=asset_version("site.js") + asset_version("motion.js")[:4])
     return fill(head, **head_kw) + "\n" + body + "\n" + fill(foot, **footer_kw)
 
 
