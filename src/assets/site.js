@@ -350,3 +350,18 @@
     }
   }).catch(function () { /* feed unavailable: the section simply shows no card */ });
 })();
+
+// Home page: the browser tab names the section you are in, like the menu does
+(function () {
+  if (!document.getElementById('work') || !('IntersectionObserver' in window)) return;
+  var base = document.title;
+  var names = { work: 'Selected work', expertise: 'Expertise', fit: 'Where I fit', about: 'About', contact: 'Contact' };
+  var seen = {};
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { seen[e.target.id] = e.isIntersecting ? e.intersectionRatio : 0; });
+    var best = null, top = 0;
+    Object.keys(seen).forEach(function (id) { if (seen[id] > top) { top = seen[id]; best = id; } });
+    document.title = best && window.scrollY > 200 ? names[best] + ' | Jaime Izurieta' : base;
+  }, { threshold: [0, 0.15, 0.35, 0.6] });
+  Object.keys(names).forEach(function (id) { var el = document.getElementById(id); if (el) obs.observe(el); });
+})();

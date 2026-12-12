@@ -394,7 +394,7 @@ def render_case(site, studies, i):
         next_href=f'{next_s["slug"]}.html', next_place=esc(next_s["district"]),
     )
     return page(
-        dict(title=esc(f'{s["place"]}: {s["discipline"]} | Jaime Izurieta'),
+        dict(title=esc(f'{s["district"]} | Jaime Izurieta'),
              description=esc(s["summary"]), og_type="article", root="../", home="../index.html"),
         body,
         dict(contact_items=contact_items(site), email=esc(site["email"]), work_map=(T / "partials" / "work-map.svg").read_text(), work_items=work_items(studies, ""), year=site["year"], root="../"),
