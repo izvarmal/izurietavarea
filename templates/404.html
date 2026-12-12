@@ -1,0 +1,41 @@
+  <main id="main" class="nf-main">
+    <section class="nf" aria-labelledby="nf-heading">
+      <span class="micro-label">Error 404</span>
+      <h1 class="nf-code" id="nf-heading" aria-label="Page not found">4<span class="nf-zero" aria-hidden="true">0</span>4</h1>
+      <p class="nf-line" aria-live="polite"></p>
+      <p class="nf-answer" hidden></p>
+      <div class="nf-actions">
+        <a class="nf-home" href="/index.html">Back to the home page</a>
+        <a class="nf-work" href="/index.html#work">See selected work</a>
+        <button type="button" class="nf-next">Another one</button>
+      </div>
+    </section>
+  </main>
+  <script>
+  (function () {
+    var lines = [
+      ['This page is like a storefront with papered windows. Nobody home, but the street is still worth walking.'],
+      ['Riddle: I have windows you can’t see through, a sign you can’t read from the curb, and a door nobody uses. What am I?', 'A storefront that has never been scored.'],
+      ['You took a wrong turn at the wayfinding kiosk. Happens to the best pedestrians.'],
+      ['This lot is vacant. The code says it could hold five stories. Today it holds a 404.'],
+      ['Riddle: What does a corridor have that a mall never will?', 'Side streets. You just walked down one of the dead ends.'],
+      ['The awning is out, the sign is dark and the owner is at lunch. Try the home page.'],
+      ['Riddle: What gets busier the more people stop?', 'A good sidewalk. This page is not one.'],
+      ['A blank wall on Main Street has more to say than this page. The good blocks are this way.'],
+      ['Riddle: Which way is downtown?', 'Wherever the storefronts are lit. Start at the home page.'],
+      ['We looked for this page on foot, by day and after dark. It scored a zero.']
+    ];
+    var line = document.querySelector('.nf-line'), ans = document.querySelector('.nf-answer'), btn = document.querySelector('.nf-next');
+    var i = Math.floor(Math.random() * lines.length), timer;
+    function show() {
+      var l = lines[i];
+      clearTimeout(timer);
+      line.classList.remove('in'); void line.offsetWidth; line.classList.add('in');
+      line.textContent = l[0];
+      ans.hidden = true;
+      if (l[1]) { ans.textContent = l[1]; timer = setTimeout(function () { ans.hidden = false; }, 2200); }
+    }
+    btn.addEventListener('click', function () { i = (i + 1) % lines.length; show(); });
+    show();
+  })();
+  </script>

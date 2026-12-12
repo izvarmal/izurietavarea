@@ -425,7 +425,11 @@ def check_links(out):
                 continue
             path, _, frag = r.partition("#")
             path = path.partition("?")[0]
-            target = (f.parent / path).resolve() if path else f
+            if path.startswith("/"):
+                target = (out / path.lstrip("/")).resolve()
+                target = target / "index.html" if target.is_dir() else target
+            else:
+                target = (f.parent / path).resolve() if path else f
             if not target.exists():
                 errors.append(f"{f.relative_to(out.resolve())}: missing {r}")
             elif frag and target.suffix == ".html" and frag not in pages[target].ids:
@@ -458,6 +462,12 @@ def main():
     for name in ("frameworks", "writing"):
         data = json.loads((C / f"{name}.json").read_text())
         (out / f"{name}.html").write_text(seo(render_section(site, studies, data), f"{name}.html"))
+
+    (out / "404.html").write_text(page(
+        dict(title="Page not found | Jaime Izurieta", description="This page does not exist.", og_type="website", root="/", home="/index.html"),
+        (T / "404.html").read_text(),
+        dict(contact_items=contact_items(site), email=esc(site["email"]), work_map=(T / "partials" / "work-map.svg").read_text(),
+             work_items=work_items(studies, "/work/"), year=site["year"], root="/")))
 
     errors = check_links(out)
     for e in errors:
