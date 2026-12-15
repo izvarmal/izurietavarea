@@ -936,6 +936,126 @@
             }
         },
         {
+            "slug": "urban-mechanics",
+            "featured": false,
+            "title_lines": [
+                "Urban",
+                "Mechanics"
+            ],
+            "place": "Quito, Ecuador",
+            "district": "Office of Urban Mechanics, Quito",
+            "discipline": "Reframing a smart city mandate as an innovation district",
+            "summary": "The mayor of Quito brought me in to lead the city's smart city department. I turned the mandate into an innovation and entrepreneurship effort, built on the idea that a city gets smart when its citizens innovate and start businesses, and tested it in La Floresta, a neighborhood that was already the most creative in town.",
+            "card": "A smart city mandate turned into an innovation district in La Floresta, Quito: merchants and neighbors, open campuses, a kitchen incubator, a parklet ordinance and #MiCalle.",
+            "meta": [
+                [
+                    "Client",
+                    "City of Quito, Office of the Mayor",
+                    null
+                ],
+                [
+                    "Role",
+                    "Founder and director, Office of Urban Mechanics",
+                    null
+                ],
+                [
+                    "Flagship",
+                    "La Floresta innovation district",
+                    null
+                ],
+                [
+                    "Evidence",
+                    "Field photographs",
+                    null
+                ]
+            ],
+            "frame": "Neighbors knitting on #MiCalle in La Floresta, beside painted planters and yarn-wrapped trees.",
+            "image": {
+                "base": "urban-mechanics-knitting",
+                "sizes": [
+                    1200,
+                    2400
+                ],
+                "alt": "A circle of neighbors knitting on chairs set out in a street space painted light blue, with a dog, a child on a balance bike and planters painted with bright dots.",
+                "label": "La Floresta, Quito"
+            },
+            "sections": [
+                {
+                    "title": "The mandate",
+                    "tag": "Documented",
+                    "body": [
+                        "The mayor of Quito asked me to lead the city's smart city department. The usual version of that job is buying systems that raise the municipality's administrative capacity."
+                    ]
+                },
+                {
+                    "title": "The question we changed",
+                    "tag": "Documented",
+                    "body": [
+                        "I turned the mandate into an innovation and entrepreneurship effort and founded the Office of Urban Mechanics to carry it. Our working idea was that a city becomes smart through citizens who innovate and start businesses, and that the city's job is to make room for them."
+                    ]
+                },
+                {
+                    "title": "La Floresta innovation district",
+                    "tag": "Documented",
+                    "body": [
+                        "Our flagship was an innovation district in La Floresta. We built relationships between residents and merchants, worked to open the closed campuses of the many universities in the area, created a project to turn a half-used public market into a kitchen incubator, and helped create an innovative parklet ordinance."
+                    ],
+                    "image": {
+                        "base": "urban-mechanics-nueva-comuna",
+                        "sizes": [
+                            1200
+                        ],
+                        "alt": "A small shop with a turquoise awning and red doorframe, with new street trees, a chalkboard sign reading La Nueva Comuna and painted planters on a curb extension painted light blue.",
+                        "caption": "A shopfront in La Floresta with its curb extension, planters and street trees."
+                    }
+                },
+                {
+                    "title": "#MiCalle",
+                    "tag": "Documented",
+                    "body": [
+                        "#MiCalle was a traffic-calming and placemaking project. We brought residents to a charrette as the expert planners of their own street, and together we decided the upgrades: curb extensions painted on the asphalt, planters and trees, and room to sit. Neighbors painted parts of it themselves."
+                    ],
+                    "image": {
+                        "base": "urban-mechanics-micalle-painting",
+                        "sizes": [
+                            1200
+                        ],
+                        "alt": "A woman kneels to paint a yellow curb stop on a light blue curb extension while an older neighbor watches, next to a concrete planter with new shrubs.",
+                        "caption": "Neighbors painting a #MiCalle curb extension."
+                    }
+                },
+                {
+                    "title": "What remains",
+                    "tag": "Documented",
+                    "body": [
+                        "Years later, the public spaces are still there, and La Floresta is still the most creative neighborhood in Quito. It already was. Our work was to see that, and to give it room to grow."
+                    ],
+                    "image": {
+                        "base": "urban-mechanics-yarn-tree",
+                        "sizes": [
+                            1200
+                        ],
+                        "alt": "Three women laugh as they hug a tree wrapped in colorful yarn and crocheted squares, at night, beside benches covered in crochet.",
+                        "caption": "Neighbors with a yarn-wrapped tree on one of the new public spaces."
+                    }
+                },
+                {
+                    "title": "Evidence and limitations",
+                    "tag": "Documented",
+                    "body": [
+                        "The evidence on this page is field photographs of the work in La Floresta. It does not include figures on business openings, traffic speeds or the kitchen incubator's later history."
+                    ]
+                },
+                {
+                    "title": "Relevance to advisory teams",
+                    "tag": "Inferred",
+                    "body": [
+                        "Many downtown and innovation district briefs start from technology or capital projects. This one started from the people already making the neighborhood work, and turned a technology mandate into a placemaking and small business program a city could carry."
+                    ]
+                }
+            ]
+        },
+        {
             "slug": "yachay",
             "featured": false,
             "title_lines": [
