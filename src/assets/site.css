@@ -1450,3 +1450,7 @@ html.lb-open { overflow: hidden; }
 .nf-next:hover, .nf-next:focus-visible { border-color: var(--accent); color: var(--accent); }
 .nf-home:active, .nf-next:active { scale: 0.96; }
 @media (prefers-reduced-motion: reduce) { .nf-zero, .nf-line.in, .nf-answer { animation: none; } }
+
+/* The outcome line under the title */
+.hero-promise { display: block; margin: 6px 0 10px; font-size: 30px; line-height: 36px; font-weight: 300; letter-spacing: -0.4px; color: var(--ink); max-width: 520px; text-wrap: balance; }
+@media (max-width: 760px) { .hero-promise { font-size: 24px; line-height: 30px; } }
