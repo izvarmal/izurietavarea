@@ -66,6 +66,159 @@
     render();
   }
 
+  // ---- First screen: size the portrait so name, portrait, role and tagline fit the window ----
+  var fold = document.querySelector('.hero-fold');
+  function fitFold() {
+    if (!fold) return;
+    var bar = document.querySelector('.footer-bar');
+    var barH = bar ? bar.getBoundingClientRect().height : 0;
+    var top = fold.getBoundingClientRect().top + window.scrollY;
+    var target = window.innerHeight - top - barH - 8;
+    fold.style.height = 'auto';
+    fold.style.setProperty('--ph', '300px');
+    var natural = fold.getBoundingClientRect().height;
+    var ph = Math.max(110, Math.min(620, 300 - (natural - target)));
+    fold.style.setProperty('--ph', ph + 'px');
+    fold.style.height = Math.max(target, fold.scrollHeight) + 'px';
+  }
+  if (fold) {
+    fitFold();
+    window.addEventListener('resize', fitFold);
+    window.addEventListener('load', fitFold);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitFold);
+  }
+
+  // ---- Hero quote: appears once it scrolls into view ----
+  var quote = document.querySelector('.hero-quote');
+  if (quote) {
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries, o) {
+        entries.forEach(function (e) { if (e.isIntersecting) { quote.classList.add('is-in'); o.disconnect(); } });
+      }, { threshold: 0.35 }).observe(quote);
+    } else {
+      quote.classList.add('is-in');
+    }
+  }
+
+  // ---- Work map: a note per place, and an enlarged New Jersey ----
+  var mapFig = document.getElementById('work-map-figure');
+  if (mapFig) (function () {
+    var SRL = '<a href="https://storefrontleague.com" target="_blank" rel="noopener">Storefront Renaissance League</a>';
+    var NOTES = {
+      'Merced': 'Designed the Downtown Storefront Upgrade Program',
+      'Santa Ana': 'Ran an Experience Strategy Lab',
+      'Kansas City': 'Charrette and Idea Factory',
+      'Corsicana': 'Storefront strategy with the ' + SRL,
+      'Rochester': 'Experience strategy and storefront upgrades',
+      'Grand Rapids': 'Experience Design Lab',
+      'Jamestown': 'Experience strategy and Idea Factory',
+      'Panama City': 'Design guidelines',
+      'Arcadia': 'Idea Factory',
+      'New Brunswick': 'Idea Factory and storefront upgrades',
+      'Montclair': 'Marketing plan. My home base.',
+      'East Orange': 'Storefront upgrades',
+      'Trenton': 'Storefront upgrades',
+      'Perth Amboy': 'Sign and storefront code refresh; capacity-building workshops',
+      'Belvidere': 'Idea Factory',
+      'Bound Brook': 'Idea Factory and marketing workshops',
+      'Plainfield': 'Idea Factory and storefront upgrades',
+      'Fair Lawn': 'Storefront upgrade program',
+      'Kearny': 'Retail component of the five-year plan; designed the UEZ Storefront Upgrade Program',
+      'Flemington': 'Storefront upgrade consultations',
+      'South Orange': 'Idea Factory for Seton Village',
+      'Metuchen': 'Experience Strategy Workshop and storefront upgrades',
+      'Atlantic City': 'Experience Strategy Workshops and storefront upgrades',
+      'Highland Park': 'Storefront upgrades',
+      'Runnemede': 'Experience Design Workshop'
+    };
+    var NS = 'http://www.w3.org/2000/svg';
+    var us = mapFig.querySelector('.work-map');
+    var njBox = mapFig.querySelector('.work-map-nj');
+    var tip = mapFig.querySelector('.map-tip');
+    var closeBtn = mapFig.querySelector('.nj-close');
+    var hint = mapFig.querySelector('.map-hint-text');
+    if (!us || !njBox || !tip) return;
+    var el = function (name, attrs) { var n = document.createElementNS(NS, name); for (var k in attrs) n.setAttribute(k, attrs[k]); return n; };
+
+    var nj = el('svg', { viewBox: '821 199 30 51', 'class': 'nj-svg', role: 'img', 'aria-label': 'Enlarged map of New Jersey with the 16 places I have worked' });
+    us.querySelectorAll('.map-nation, .map-states').forEach(function (p) { nj.appendChild(p.cloneNode(true)); });
+    njBox.appendChild(nj);
+
+    var pinned = null;
+    function hide() { tip.classList.remove('show', 'pinned'); mapFig.querySelectorAll('.is-on').forEach(function (e) { e.classList.remove('is-on'); }); pinned = null; }
+    function show(g, label, text) {
+      mapFig.querySelectorAll('.is-on').forEach(function (e) { e.classList.remove('is-on'); });
+      g.classList.add('is-on');
+      tip.innerHTML = '<span class="map-tip-city">' + label + '</span>' + text;
+      var r = g.querySelector('circle').getBoundingClientRect(), f = mapFig.getBoundingClientRect();
+      var x = Math.max(125, Math.min(f.width - 125, r.left + r.width / 2 - f.left));
+      tip.style.left = x + 'px';
+      tip.style.top = (r.top - f.top) + 'px';
+      tip.classList.add('show');
+    }
+    function bind(g, label, text) {
+      g.setAttribute('tabindex', '0');
+      g.setAttribute('role', 'button');
+      g.setAttribute('aria-label', label + ': ' + text.replace(/<[^>]+>/g, ''));
+      g.addEventListener('mouseenter', function () { if (!pinned) show(g, label, text); });
+      g.addEventListener('mouseleave', function () { if (!pinned) hide(); });
+      g.addEventListener('focus', function () { show(g, label, text); });
+      g.addEventListener('blur', function () { if (!pinned) hide(); });
+      g.addEventListener('click', function (e) { e.stopPropagation(); if (pinned === g) { hide(); return; } show(g, label, text); pinned = g; tip.classList.add('pinned'); });
+      g.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); g.dispatchEvent(new MouseEvent('click')); }
+        if (e.key === 'Escape') hide();
+      });
+    }
+
+    // National dots get notes; New Jersey's go to the inset, spread just enough to tell apart
+    var pts = [];
+    us.querySelectorAll('.map-dot').forEach(function (g) {
+      var c = g.querySelector('circle');
+      var t = c.querySelector('title').textContent;
+      var name = t.split(',')[0], label = t.replace(' (home base)', '');
+      if (t.indexOf('New Jersey') > -1) {
+        g.classList.add('nj-mini');
+        pts.push({ x: +c.getAttribute('cx'), y: +c.getAttribute('cy'), name: name, label: label, home: g.classList.contains('home') });
+        return;
+      }
+      g.appendChild(el('circle', { cx: c.getAttribute('cx'), cy: c.getAttribute('cy'), r: 13, 'class': 'map-hit' }));
+      bind(g, label, NOTES[name] || '');
+    });
+    for (var k = 0; k < 300; k++) for (var i = 0; i < pts.length; i++) for (var j = i + 1; j < pts.length; j++) {
+      var a = pts[i], b = pts[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 0.01;
+      if (d < 2.1) { var m = (2.1 - d) / 2; dx /= d; dy /= d; a.x -= dx * m; a.y -= dy * m; b.x += dx * m; b.y += dy * m; }
+    }
+    pts.sort(function (a, b) { return a.home - b.home; }).forEach(function (p) {
+      var g = el('g', { 'class': 'nj-dot' + (p.home ? ' home' : '') });
+      g.appendChild(el('circle', { cx: p.x, cy: p.y, r: p.home ? 0.75 : 0.62, 'class': 'v' }));
+      g.appendChild(el('circle', { cx: p.x, cy: p.y, r: 1.1, 'class': 'map-hit' }));
+      nj.appendChild(g);
+      bind(g, p.label, NOTES[p.name] || '');
+    });
+
+    // Phones: the New Jersey cluster opens the inset as a popup
+    var hot = el('g', { 'class': 'nj-hot', tabindex: '0', role: 'button', 'aria-label': 'New Jersey: 16 places. Open the enlarged map.' });
+    hot.appendChild(el('circle', { cx: 841, cy: 224, r: 30 }));
+    us.appendChild(hot);
+    function openNJ() { mapFig.classList.add('nj-open'); if (closeBtn) closeBtn.focus(); }
+    function closeNJ() { mapFig.classList.remove('nj-open'); hide(); }
+    hot.addEventListener('click', function (e) { e.stopPropagation(); mapFig.classList.contains('nj-open') ? closeNJ() : openNJ(); });
+    hot.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openNJ(); } });
+    if (closeBtn) closeBtn.addEventListener('click', function (e) { e.stopPropagation(); closeNJ(); hot.focus(); });
+    njBox.addEventListener('click', function (e) { e.stopPropagation(); });
+
+    document.addEventListener('click', function (e) {
+      if (pinned && !tip.contains(e.target)) hide();
+      if (mapFig.classList.contains('nj-open') && !njBox.contains(e.target) && !tip.contains(e.target)) closeNJ();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && mapFig.classList.contains('nj-open')) { closeNJ(); hot.focus(); } });
+    window.addEventListener('scroll', function () { if (tip.classList.contains('show') && !pinned) hide(); }, { passive: true });
+    function setHint() { if (hint) hint.textContent = window.innerWidth < 760 ? 'Tap a dot. Tap New Jersey to enlarge it.' : 'Hover or tap a dot'; }
+    setHint();
+    window.addEventListener('resize', setHint);
+  })();
+
   // ---- Motion ----
   var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reducedMotion) return;

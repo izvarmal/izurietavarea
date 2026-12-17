@@ -1,20 +1,25 @@
   <main id="main">
     <section class="hero" aria-label="Introduction">
-      <h1 class="hero-name">
-        <span class="mask-line"><span class="mask-line-inner" data-hero-line="1">Jaime</span></span>
-        <span class="mask-line"><span class="mask-line-inner" data-hero-line="2">Izurieta</span></span>
-      </h1>
+      <div class="hero-fold">
+        <h1 class="hero-name">
+          <span class="mask-line"><span class="mask-line-inner" data-hero-line="1">Jaime</span></span>
+          <span class="mask-line"><span class="mask-line-inner" data-hero-line="2">Izurieta</span></span>
+        </h1>
+
+        <figure class="hero-portrait">
+          <div class="portrait-slot has-photo">
+            <img src="assets/img/jaime-portrait-640.jpg" srcset="assets/img/jaime-portrait-320.jpg 320w, assets/img/jaime-portrait-640.jpg 640w" sizes="(max-width: 759px) 60vw, 400px" alt="Jaime Izurieta on a downtown sidewalk, in a tweed cap and glasses.">
+          </div>
+          <figcaption class="hero-role-title">Place &amp; Commercial Strategist</figcaption>
+        </figure>
+
+        <p class="hero-promise">Busy streets where people stop, <span class="muted">stay and spend.</span></p>
+      </div>
 
       <div class="hero-intro">
         <div class="hero-left">
-          <div class="portrait-slot has-photo">
-            <img src="assets/img/jaime-portrait-320.jpg" srcset="assets/img/jaime-portrait-320.jpg 320w, assets/img/jaime-portrait-640.jpg 640w" sizes="156px" alt="Jaime Izurieta on a downtown sidewalk, in a tweed cap and glasses.">
-          </div>
-
           <div class="hero-copy-group">
             <p class="hero-role">
-              <span class="hero-role-title">Place &amp; Commercial Strategist</span>
-              <span class="hero-promise">Busy streets where people stop, stay and spend.</span>
               <span class="hero-role-desc">I help consulting teams, developers and downtowns get them, starting with the ground floor: the field read of the corridor, the insight from business owners and the recommendations a client can carry to the street.</span>
             </p>
 
@@ -32,7 +37,6 @@
 
         <div class="hero-right hero-copy-group">
           <blockquote class="hero-quote">
-            <span class="hero-quote-mark" aria-hidden="true">“</span>
             <p>The work starts on the sidewalk. I walk into an unfamiliar commercial district, find the problems that matter and the opportunities others have walked past, and turn what I see into strategies a team can act on.</p>
           </blockquote>
         </div>
@@ -101,7 +105,7 @@
     <section class="fit" id="fit" aria-labelledby="fit-heading">
       <div class="fit-inner">
         <span class="micro-label">Where I fit</span>
-        <h2 class="fit-heading" id="fit-heading">Most district engagements have a gap between the market numbers and the plan. I work in that gap, on the street, with the people who run the businesses.</h2>
+        <h2 class="fit-heading" id="fit-heading">Most district engagements have a gap between the market numbers and the plan. <span class="muted">I work in that gap, on the street, with the people who run the businesses.</span></h2>
         <ul class="fit-list">
           <li class="fit-row">
             <h3 class="fit-title">Where I come in</h3>
@@ -137,6 +141,7 @@
             <h3 class="fit-title">How we can work together</h3>
             <div class="fit-body">
               <p>As a member of your team, as a fractional strategist on one workstream, or as a subconsultant for the field and strategy scope. I write in English and Spanish and work with Spanish-speaking business owners directly.</p>
+              <a href="#contact" class="text-cta fit-cta">Discuss a collaboration</a>
             </div>
           </li>
         </ul>
@@ -147,11 +152,25 @@
       <div class="about-inner">
         <span class="micro-label">About</span>
         <h2 class="about-heading" id="about-heading">I am an architectural designer and urbanist. I founded <a href="https://storefrontmastery.com" rel="noopener">Storefront Mastery</a> in 2019 and have worked with downtown organizations and municipalities across the United States.</h2>
+        <figure class="work-map-figure" id="work-map-figure">
+          <span class="micro-label">Where I have worked</span>
+          <div class="work-map-grid">
+            <div class="work-map-us">
+              {{work_map}}
+            </div>
+            <div class="work-map-nj">
+              <button type="button" class="nj-close" aria-label="Close the New Jersey map">&times;</button>
+              <span class="micro-label">New Jersey, enlarged</span>
+            </div>
+          </div>
+          <div class="map-tip" aria-live="polite"></div>
+          <figcaption class="frame-label map-hint"><span class="map-hint-text">Hover or tap a dot</span><span class="visually-hidden">Places I have worked: Merced and Santa Ana, California; Kansas City, Missouri; Corsicana, Texas; Rochester, Minnesota; Grand Rapids, Michigan; Jamestown, New York; Panama City and Arcadia, Florida. In New Jersey: New Brunswick, Montclair (my base), East Orange, Trenton, Perth Amboy, Belvidere, Bound Brook, Plainfield, Fair Lawn, Kearny, Flemington, South Orange, Metuchen, Atlantic City, Highland Park and Runnemede.</span></figcaption>
+        </figure>
         <div class="about-body">
           <p>Before that, I spent 15 years running an urban design practice in Quito, Ecuador, where I founded and directed the City of Quito's <a href="work/urban-mechanics.html">Office of Urban Mechanics</a>.</p>
           <p>For the Ecuadorian government, I led the urban concept for <a href="work/yachay.html">Yachay</a>, a new city of knowledge. Instead of a closed campus, we tied it to the neighboring town of Urcuquí so it would grow as part of a place that already had a story.</p>
           <p>When the city's plans for a museum we had developed went another way, we launched it on our own as <a href="work/museo-nomada.html">Museo Nómada</a>: a museum without a building, with private sponsors and its own collection, opened in Quito during Habitat III, the United Nations conference on cities, in 2016.</p>
-          <p>I trained in graphic design at Universidad San Francisco de Quito, in historic preservation (MFA) and architecture (M.Arch) at SCAD, and in urban management and development (M.Sc.) at IHS, Erasmus University Rotterdam. I sit on the board of Downtown New Jersey and wrote <em>The Ten No-B.S. Rules for Successful Storefront Design</em>.</p>
+          <p>I trained in graphic design at Universidad San Francisco de Quito, in historic preservation (MFA) and architecture (M.Arch) at SCAD, and in urban management and development (M.Sc.) at IHS, Erasmus University Rotterdam. I serve on the board of Downtown New Jersey, co-founded the <a href="https://storefrontleague.com" rel="noopener">Storefront Renaissance League</a> and wrote <em>The Ten No-B.S. Rules for Successful Storefront Design</em>.</p>
           <p>For more than ten years I taught urban theory and architectural design studios at Universidad San Francisco de Quito and Universidad de las Américas. Today I speak at conferences and run workshops where business owners and downtown staff leave with something they can use the next morning.</p>
           <p>Commercial districts succeed or fail where four things meet: whether a passerby can read the place, the condition of the buildings, what the rules allow and whether the businesses can make money. The answers that change a district usually sit where those four overlap, and that is where I start.</p>
         </div>

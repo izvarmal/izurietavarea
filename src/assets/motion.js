@@ -199,7 +199,7 @@
   });
 
   // Map: the places light up one after another
-  var dots = document.querySelectorAll('.contact-map svg circle, .work-map circle');
+  var dots = document.querySelectorAll('.work-map .map-dot circle:first-of-type');
   if (dots.length) {
     gsap.from(dots, {
       scale: 0, transformOrigin: '50% 50%', duration: 0.5, ease: 'back.out(3)', stagger: 0.035,

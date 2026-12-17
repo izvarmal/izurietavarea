@@ -129,7 +129,7 @@ def render_home(site, studies):
             <div class="expertise-evidence"><span class="micro-label">See the work</span>{links}</div>
           </div>
         </li>''')
-    body = fill((T / "home.html").read_text(), work_cells="\n".join(cells), work_dots=dots, expertise_rows="\n".join(rows), work_count=len(cells))
+    body = fill((T / "home.html").read_text(), work_cells="\n".join(cells), work_dots=dots, expertise_rows="\n".join(rows), work_count=len(cells), work_map=(T / "partials" / "work-map.svg").read_text())
     return page(
         dict(title=esc(site["home_title"]), description=esc(site["home_description"]), og_type="website", root="", home=""),
         body,
