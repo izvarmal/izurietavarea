@@ -1629,3 +1629,10 @@ main p { line-height: 1.55; }
 .aaa-wrap .aaa-name { font-size: 32px; }
 @media (max-width: 900px) { .aaa-wrap .aaa { grid-template-columns: 1fr; } }
 .aaa-link { margin-top: 18px; }
+
+/* Ideas: section menu under the title */
+.hero-left .ideas-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.hero-left .ideas-jump a { font-size: 14px; line-height: 18px; font-weight: 400; color: var(--ink); padding: 8px 14px; border: 1px solid rgba(245,245,245,.22); border-bottom-width: 1px; border-radius: 999px; background: rgba(255,255,255,.03); transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease; }
+.hero-left .ideas-jump a:hover { border-color: var(--accent); background: rgba(215,165,130,.08); }
+.hero-left .ideas-jump a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 760px) { .hero-left .ideas-jump a { padding: 10px 14px; } }

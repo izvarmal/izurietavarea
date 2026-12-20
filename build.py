@@ -320,6 +320,7 @@ def carousel_block(items):
 
 def render_section(site, studies, data):
     rows = []
+    jumps = "".join(f'<a href="#{esc(r["id"])}">{esc(r["group"])}</a>' for r in data["rows"] if "group" in r)
     grouped = any("group" in r for r in data["rows"])
     hl = "h3" if grouped else "h2"
     for r in data["rows"]:
@@ -399,7 +400,8 @@ def render_section(site, studies, data):
         title_lines=title_lines(data["title_lines"]), role_title=esc(data["role_title"]), role_desc=esc(data["role_desc"]),
         frame_block=frame_block, nav_label=esc(data["nav"].title()), rows="\n".join(rows),
         hero_cta=(f'\n          <div class="hero-actions"><a href="#contact" class="text-cta">{esc(data["hero_cta"])}</a></div>' if data.get("hero_cta") else ""),
-        jump="".join(f'<a href="#{esc(r["id"])}">{esc(r["group"])}</a>' for r in data["rows"] if "group" in r))
+        jump_nav=(f'\n          <nav class="ideas-jump" aria-label="On this page">{jumps}</nav>' if jumps else ""),
+        role_title_html=("" if jumps else f'\n            <span class="hero-role-title">{esc(data["role_title"])}</span>'))
     return page(
         dict(title=esc(data["title"]), description=esc(data["description"]), og_type="website", root="", home="index.html"),
         body,
