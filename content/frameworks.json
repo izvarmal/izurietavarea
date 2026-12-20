@@ -1,13 +1,5 @@
 {
- "slug": "frameworks",
- "nav": "FRAMEWORKS",
- "title": "Frameworks and tools | Jaime Izurieta",
- "description": "The frameworks and field tools Jaime Izurieta built to diagnose commercial districts, align business owners and turn findings into action.",
- "title_lines": [
-  "Frameworks"
- ],
- "role_title": "Systems I built to make the work repeatable",
- "role_desc": "Each tool is a system I designed to solve a problem in a real engagement. They give owners, district managers and advisory teams a shared language and a sequence to follow.",
+ "role_desc": "The ideas the systems are built on: how a visit becomes belonging, how a district moves from agreement to action, and how a ground floor builds value for the whole property.",
  "rows": [
   {
    "title": "The Belonging Pyramid",
@@ -32,165 +24,29 @@
    }
   },
   {
-   "title": "Storyfront Deck",
-   "label": "A card game for owners and district managers",
+   "id": "align-assess-activate",
+   "title": "Align, Assess, Activate",
+   "label": "A path from agreement to action",
    "body": [
-    "Forty-eight cards in six families: Choose, Transform, Brand, Stage, Build and Activate. Each card names a move, the symptom that calls for it, how essential it is, what it costs and how long it takes. The back gives four steps, a test for when it is done, a quick win for this week and the most common trap.",
-    "Four games put the deck to work: a 15-minute quick fix for one owner, a plan from idea to opening, a storefront walk for an owner and a district manager, and a budget draft for a workshop of four to eight owners."
+    "A district moves when its people agree on where to go, know what each storefront needs, and commit to a few moves they can fund. Each step builds on the one before it, so nothing gets designed before the people paying for it agree, and nothing gets funded before it is measured."
    ],
-   "links": [
-    [
-     "Its first edition, in the Grand Rapids Experience Design Lab",
-     "work/grand-rapids.html"
-    ]
-   ],
-   "id": "storyfront-deck",
-   "card": {
-    "img": "storyfront-first-edition-card-768",
-    "desc": "Forty-eight cards in six families that give owners and district managers a shared set of moves."
-   },
-   "images": [
-    {
-     "base": "storyfront-hospitality",
-     "sizes": [
-      1200,
-      2200
-     ],
-     "fw": true,
-     "alt": "Front and back of card 12, Hospitality, from the second edition of the Storyfront Deck.",
-     "caption": "Second edition: card 12, Hospitality, front and back."
-    },
-    {
-     "base": "storyfront-first-edition-families",
-     "sizes": [
-      600,
-      768
-     ],
-     "fw": true,
-     "alt": "The first edition of the Storyfront Deck laid out by family, from the dark welcome card through purple, pink, orange, yellow, teal and blue cards.",
-     "caption": "First edition, sorted into its six families."
-    }
-   ]
+   "block": "aaa"
   },
   {
-   "title": "Storefront Performance Scorecard",
-   "label": "Field app, storefront level",
+   "id": "experience-equity",
+   "title": "Experience Equity",
+   "label": "How a ground floor builds value, 2026",
    "body": [
-    "It began as a one-page paper scorecard that owners fill in themselves, rating their storefront from 1 to 5 on Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, out of 25. Scoring their own storefront changes the owner's question from why a consultant wants their awning changed to how to fix it.",
-    "The app is the technical evolution of the paper scorecard. It scores each storefront line by line across five vital signs, ranks what to fix first, and produces a report with a palette, a concept budget and a verification checklist. Scored in batches, storefronts can be compared across a district, which shows the problems they share."
+    "Experience Equity is the value a place accumulates through the experiences it gives people, starting with anyone who walks past. It compounds upward. A good encounter on the sidewalk, repeated, makes the ground floor a community asset that people treat as partly theirs. Operators want to be where people already linger, so the space becomes a commercial address. And everyone reads the rest of the building through what happens at street level.",
+    "Three levers decide the first layer: access, activation and attraction. Underwriting usually starts inside the building and works out. Experience Equity traces value from the sidewalk up through the property, which changes what an owner should spend on first.",
+    "The evidence so far is indirect: more stops in front of active frontages, higher rents where community programs run, higher home prices near busy local retail. Measuring it building by building is the next step."
    ],
+   "block": "equity",
    "links": [
     [
-     "How the scorecard started",
-     "work/field-apps.html"
+     "Read the essay on The Vertical Sidewalk",
+     "https://storefrontmastery.substack.com/p/experience-equity-why-buildings-must"
     ]
-   ],
-   "viewers": [
-    {
-     "title": "The paper scorecard",
-     "pages": [
-      "scorecard-pdf-p1",
-      "scorecard-pdf-p2",
-      "scorecard-pdf-p3"
-     ],
-     "sizes": [
-      640,
-      1275
-     ],
-     "caption": "Filled in with each owner. Three pages: the five dimensions, element disposition and the scoring rubric."
-    },
-    {
-     "title": "The app's report",
-     "pages": [
-      "scorecard-report-p1",
-      "scorecard-report-p2",
-      "scorecard-report-p3",
-      "scorecard-report-p4",
-      "scorecard-report-p5",
-      "scorecard-report-p6",
-      "scorecard-report-p7"
-     ],
-     "sizes": [
-      640,
-      1275
-     ],
-     "caption": "Seven pages, shown with sample data: score, priorities, prescription, budget, verification checklist and full scorecard."
-    }
-   ],
-   "id": "scorecard",
-   "card": {
-    "img": "fw-scorecard-card-1600",
-    "desc": "A one-page self-assessment that became a field app scoring a storefront as you walk past it."
-   },
-   "images": [
-    {
-     "base": "fw-scorecard-card",
-     "sizes": [
-      800,
-      1600
-     ],
-     "fw": true,
-     "alt": "The one-page paper Storefront Performance Scorecard next to the first page of a scorecard report for a sample restaurant."
-    }
-   ]
-  },
-  {
-   "title": "Corridor Vital Signs",
-   "label": "Field app, corridor level",
-   "body": [
-    "Reads a whole commercial corridor on five dimensions and twenty indicators: Legibility, Invitation, Brand Coherence, Economic Contribution and Implementation Viability. Every score is labeled by the kind of evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.",
-    "Corridor and storefront scores stay separate. They answer different questions at different scales."
-   ],
-   "links": [
-    [
-     "Where it came from",
-     "work/field-apps.html"
-    ]
-   ],
-   "id": "corridor-vital-signs",
-   "card": {
-    "img": "fw-corridor-vital-signs-card-1600",
-    "desc": "Reads a whole corridor on five dimensions and twenty indicators, each tagged by the evidence behind it."
-   },
-   "images": [
-    {
-     "base": "fw-corridor-vital-signs-card",
-     "sizes": [
-      800,
-      1600
-     ],
-     "fw": true,
-     "alt": "Corridor Vital Signs on a phone: rate every storefront with six checks by day, good or bad, one tap each."
-    }
-   ]
-  },
-  {
-   "title": "Idea Factory",
-   "label": "Rapid diagnosis",
-   "body": [
-    "Two days in the field and three days of synthesis, producing a short list of strategies a client can act on. Used in Grand Rapids, Arcadia, Bound Brook, Plainfield and Perth Amboy, and inside a larger charrette in Midtown Kansas City."
-   ],
-   "links": [
-    [
-     "Read the Idea Factory case study",
-     "work/idea-factory.html"
-    ]
-   ],
-   "id": "idea-factory",
-   "card": {
-    "img": "idea-factory-card-1600",
-    "desc": "Two days in the field and three of synthesis, ending in a short list of strategies a client can act on."
-   },
-   "images": [
-    {
-     "base": "idea-factory-card",
-     "sizes": [
-      800,
-      1600
-     ],
-     "fw": true,
-     "alt": "Cover of an Idea Factory report next to its strategy spread with five numbered strategies."
-    }
    ]
   }
  ]

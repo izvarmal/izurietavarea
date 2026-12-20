@@ -6,8 +6,8 @@
  "title_lines": [
   "Ideas"
  ],
- "role_title": "Frameworks, writing and conversations",
- "role_desc": "The tools I build when I design systems to solve problems, the writing where I work out what the field is telling me, and the conversations where I test it in public.",
+ "role_title": "Systems, frameworks, writing and conversations",
+ "role_desc": "The systems I design to solve problems, the frameworks behind them, the writing where I work out what the field is telling me, and the conversations where I test it in public.",
  "rows": [
   {
    "title": "The Vertical Sidewalk",
@@ -149,15 +149,6 @@
       768
      ],
      "alt": "Two copies of Main Street Mavericks, with its pink cover, held in hand."
-    },
-    {
-     "base": "r-john-anderson-main-street-mavericks",
-     "sizes": [
-      600,
-      1024
-     ],
-     "alt": "Jaime with R. John Anderson at a Congress for the New Urbanism gathering, Anderson holding a copy of Main Street Mavericks.",
-     "caption": "With my mentor R. John Anderson, CNU, and Main Street Mavericks."
     }
    ]
   },
@@ -173,21 +164,6 @@
      "https://storefrontmastery.gumroad.com"
     ]
    ]
-  },
-  {
-   "title": "The Storefront Mastery Playbook",
-   "label": "Self-guided workbook, also published as The Storefront Transformation Guide",
-   "body": [
-    "A workbook that takes an owner through the storefront in four acts, from the business's story to the details on the facade, for owners who will do the work themselves."
-   ],
-   "image": {
-    "base": "playbook-cover",
-    "sizes": [
-     400,
-     800
-    ],
-    "alt": "Cover of The Storefront Transformation Guide."
-   }
   },
   {
    "title": "How To Choose The Perfect Sign",

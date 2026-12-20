@@ -1,0 +1,173 @@
+{
+ "role_desc": "Each tool is a system I designed to solve a problem in a real engagement. They give owners, district managers and advisory teams a shared language and a sequence to follow.",
+ "rows": [
+  {
+   "title": "The Storefront Transformation Guide",
+   "label": "Self-guided workbook, also published as The Storefront Mastery Playbook",
+   "body": [
+    "A workbook that takes an owner through the storefront in four acts, from the business's story to the details on the facade, for owners who will do the work themselves."
+   ],
+   "image": {
+    "base": "playbook-cover",
+    "sizes": [
+     400,
+     800
+    ],
+    "alt": "Cover of The Storefront Transformation Guide."
+   },
+   "id": "transformation-guide",
+   "card": {
+    "img": "sys-guide-card-1600",
+    "desc": "A workbook that takes an owner through the storefront in four acts, from the business's story to the facade."
+   }
+  },
+  {
+   "title": "Shop Talk",
+   "label": "Owner playbook, 2025",
+   "body": [
+    "A three-step playbook for turning foot traffic into paying customers. Vision: the Storefront Transformation Canvas, seven boxes for the public face of a business (its idea, the problem it solves, its value, its customers, its vibe, its secret sauce and how it converts visitors). Strategy: a customer journey map from the sidewalk to the checkout and beyond. Staging: a script that breaks the visit into four scenes and asks for director's notes on mood, color, light, sound, scent, props and action.",
+    "The canvas adapts the Business Model Canvas to everything a customer sees and experiences, which is the part those tools leave out."
+   ],
+   "image": {
+    "base": "shop-talk-cover",
+    "sizes": [
+     400,
+     660
+    ],
+    "alt": "Cover of Shop Talk, a Storefront Mastery product."
+   },
+   "id": "shop-talk",
+   "card": {
+    "img": "sys-shop-talk-card-1600",
+    "desc": "A three-step owner playbook, from the Storefront Transformation Canvas to staging the visit."
+   }
+  },
+  {
+   "title": "Storyfront Deck",
+   "label": "A card game for owners and district managers",
+   "body": [
+    "Forty-eight cards in six families: Choose, Transform, Brand, Stage, Build and Activate. Each card names a move, the symptom that calls for it, how essential it is, what it costs and how long it takes. The back gives four steps, a test for when it is done, a quick win for this week and the most common trap.",
+    "Four games put the deck to work: a 15-minute quick fix for one owner, a plan from idea to opening, a storefront walk for an owner and a district manager, and a budget draft for a workshop of four to eight owners."
+   ],
+   "links": [
+    [
+     "Its first edition, in the Grand Rapids Experience Design Lab",
+     "work/grand-rapids.html"
+    ]
+   ],
+   "id": "storyfront-deck",
+   "card": {
+    "img": "storyfront-first-edition-card-768",
+    "desc": "Forty-eight cards in six families that give owners and district managers a shared set of moves."
+   },
+   "flipcards": [
+    {
+     "name": "who-are-you",
+     "family": "Choose"
+    },
+    {
+     "name": "storyline",
+     "family": "Experience"
+    },
+    {
+     "name": "color-palette",
+     "family": "Symbols"
+    },
+    {
+     "name": "entrance-funnel",
+     "family": "Staging"
+    },
+    {
+     "name": "dynamic-display",
+     "family": "Props"
+    },
+    {
+     "name": "display-lighting",
+     "family": "Special Effects"
+    }
+   ],
+   "flip_note": "Cards from the first edition, one from each family. Tap a card to turn it over."
+  },
+  {
+   "title": "Corridor Vital Signs",
+   "label": "Field app, corridor level",
+   "body": [
+    "Reads a whole commercial corridor on five dimensions and twenty indicators: Legibility, Invitation, Brand Coherence, Economic Contribution and Implementation Viability. Every score is labeled by the kind of evidence behind it: a count anyone can repeat, an expert judgment against a fixed rubric, or information the client supplied.",
+    "Corridor and storefront scores stay separate. They answer different questions at different scales."
+   ],
+   "links": [
+    [
+     "Where it came from",
+     "work/field-apps.html"
+    ]
+   ],
+   "id": "corridor-vital-signs",
+   "card": {
+    "img": "fw-corridor-vital-signs-card-1600",
+    "desc": "Reads a whole corridor on five dimensions and twenty indicators, each tagged by the evidence behind it."
+   },
+   "images": [
+    {
+     "base": "fw-corridor-vital-signs-card",
+     "sizes": [
+      800,
+      1600
+     ],
+     "fw": true,
+     "alt": "Corridor Vital Signs on a phone: rate every storefront with six checks by day, good or bad, one tap each."
+    }
+   ]
+  },
+  {
+   "title": "Storefront Performance Scorecard",
+   "label": "Field app, storefront level",
+   "body": [
+    "It began as a one-page paper scorecard that owners fill in themselves, rating their storefront from 1 to 5 on Legibility, Invitation, Condition and Care, Brand Coherence and District Contribution, out of 25. Scoring their own storefront changes the owner's question from why a consultant wants their awning changed to how to fix it.",
+    "The app is the technical evolution of the paper scorecard. It scores each storefront line by line across five vital signs, ranks what to fix first, and produces a report with a palette, a concept budget and a verification checklist. Scored in batches, storefronts can be compared across a district, which shows the problems they share."
+   ],
+   "links": [
+    [
+     "How the scorecard started",
+     "work/field-apps.html"
+    ]
+   ],
+   "viewers": [
+    {
+     "title": "The paper scorecard",
+     "pages": [
+      "scorecard-pdf-p1",
+      "scorecard-pdf-p2",
+      "scorecard-pdf-p3"
+     ],
+     "sizes": [
+      640,
+      1275
+     ],
+     "caption": "Filled in with each owner. Three pages: the five dimensions, element disposition and the scoring rubric."
+    },
+    {
+     "title": "The app's report",
+     "pages": [
+      "scorecard-report-p1",
+      "scorecard-report-p2",
+      "scorecard-report-p3",
+      "scorecard-report-p4",
+      "scorecard-report-p5",
+      "scorecard-report-p6",
+      "scorecard-report-p7"
+     ],
+     "sizes": [
+      640,
+      1275
+     ],
+     "caption": "Seven pages, shown with sample data: score, priorities, prescription, budget, verification checklist and full scorecard."
+    }
+   ],
+   "id": "scorecard",
+   "card": {
+    "img": "fw-scorecard-card-1600",
+    "desc": "A one-page self-assessment that became a field app scoring a storefront as you walk past it."
+   }
+  }
+ ]
+}

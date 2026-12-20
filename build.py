@@ -300,7 +300,7 @@ def carousel_block(items):
     if not items:
         return ""
     btns = "".join(
-        f'<button type="button" class="ring-btn {k}" aria-label="{"Previous" if k == "prev" else "Next"} framework">'
+        f'<button type="button" class="ring-btn {k}" aria-label="{"Previous" if k == "prev" else "Next"} system">'
         f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ARROW[k]}</svg></button>'
         for k in ("prev", "next"))
     cards = "".join(
@@ -309,11 +309,11 @@ def carousel_block(items):
         f'<div class="cv-meta"><span class="micro-label">{esc(r["label"])}</span><span class="cv-place">{esc(r["title"])}</span>'
         f'<p class="cv-desc">{esc(r["card"]["desc"])}</p><span class="cv-read">Read more ↓</span></div></a>'
         for i, r in enumerate(items))
-    dots = "".join(f'<button type="button" class="cv-dot" data-i="{i}" aria-label="Show framework {i + 1}"></button>' for i in range(len(items)))
+    dots = "".join(f'<button type="button" class="cv-dot" data-i="{i}" aria-label="Show system {i + 1}"></button>' for i in range(len(items)))
     return f'''
           <div class="cv-block" data-carousel>
-            <div class="cv-controls"><div class="ring-arrows" role="group" aria-label="Framework navigation">{btns}</div><span class="section-count" aria-live="polite">1 / {len(items)}</span></div>
-            <div class="cv-stage" tabindex="0" aria-roledescription="carousel" aria-label="Frameworks">{cards}</div>
+            <div class="cv-controls"><div class="ring-arrows" role="group" aria-label="Systems navigation">{btns}</div><span class="section-count" aria-live="polite">1 / {len(items)}</span></div>
+            <div class="cv-stage" tabindex="0" aria-roledescription="carousel" aria-label="Systems">{cards}</div>
             <div class="cv-dots">{dots}</div>
           </div>'''
 
@@ -342,6 +342,20 @@ def render_section(site, studies, data):
         if r.get("latest_substack"):
             # Filled in the visitor's browser from the Substack feed, through the izv-relay Worker (see relay/)
             wide_parts.append('<div class="latest-wrap expertise-content" data-latest-feed hidden></div>')
+        if r.get("flipcards"):
+            cards = "".join(
+                f'<button type="button" class="flip" aria-pressed="false" aria-label="{esc(c["family"])} card. Turn over">'
+                f'<span class="flip-inner"><img class="flip-face flip-front" src="assets/img/storyfront-{c["name"]}-front-560.jpg" alt="{esc(c["family"])} card, front" loading="lazy" decoding="async">'
+                f'<img class="flip-face flip-back" src="assets/img/storyfront-{c["name"]}-back-560.jpg" alt="{esc(c["family"])} card, back" loading="lazy" decoding="async"></span></button>'
+                for c in r["flipcards"])
+            note = f'<p class="flip-note micro-label">{esc(r["flip_note"])}</p>' if r.get("flip_note") else ""
+            parts.append(f'<div class="flip-grid">{cards}</div>{note}')
+        if r.get("block"):
+            html = (T / "partials" / f'{r["block"]}.html').read_text()
+            if r["block"] == "aaa":
+                wide_parts.append(f'<div class="aaa-wrap expertise-content">{html}</div>')
+            else:
+                parts.append(html)
         if r.get("papers"):
             ps = "".join(
                 f'<li class="episode"><a href="{esc(p["url"])}" rel="noopener" class="episode-title">{esc(p["title"])}</a>'
@@ -509,18 +523,20 @@ def main():
     (out / "index.html").write_text(seo(render_home(site, studies), ""))
     for i, s in enumerate(studies):
         (out / "work" / f'{s["slug"]}.html').write_text(seo(render_case(site, studies, i), f'work/{s["slug"]}.html'))
-    # Ideas: frameworks, writing and conversations on one page
+    # Ideas: systems, frameworks, writing and conversations on one page
+    sy = json.loads((C / "systems.json").read_text())
     fw = json.loads((C / "frameworks.json").read_text())
     ideas = json.loads((C / "ideas.json").read_text())
     writing = [r for r in ideas["rows"] if r.get("id") != "conversations"]
     convo = [r for r in ideas["rows"] if r.get("id") == "conversations"]
     for r in convo:
         r.pop("id")
-    ideas["rows"] = ([dict(group="Frameworks", id="frameworks", desc=fw["role_desc"], carousel=[r for r in fw["rows"] if r.get("card")])] + fw["rows"]
-        + [dict(group="Writing", id="writing", desc="Books, essays and reports, written to work out what the field work is telling me.")] + writing
+    ideas["rows"] = ([dict(group="Systems", id="systems", desc=sy["role_desc"], carousel=[r for r in sy["rows"] if r.get("card")])] + sy["rows"]
+        + [dict(group="Frameworks", id="frameworks", desc=fw["role_desc"])] + fw["rows"]
+        + [dict(group="Writing", id="writing", desc="Books, essays, papers and reports, written to work out what the field work is telling me.")] + writing
         + [dict(group="Conversations", id="conversations", desc="Podcast hosts who work on towns, buildings and local business have asked me onto their shows.")] + convo)
     (out / "ideas.html").write_text(seo(render_section(site, studies, ideas), "ideas.html"))
-    for old, anchor in (("frameworks", "frameworks"), ("writing", "writing")):
+    for old, anchor in (("frameworks", "systems"), ("writing", "writing")):
         (out / f"{old}.html").write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ideas | Jaime Izurieta</title>'
             f'<link rel="canonical" href="https://izurietavarea.com/ideas.html"><meta http-equiv="refresh" content="0; url=ideas.html#{anchor}">'
             f'</head><body><a href="ideas.html#{anchor}">This page moved to Ideas.</a></body></html>')

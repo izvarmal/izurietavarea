@@ -517,3 +517,12 @@
   }, { threshold: [0, 0.15, 0.35, 0.6] });
   Object.keys(names).forEach(function (id) { var el = document.getElementById(id); if (el) obs.observe(el); });
 })();
+
+// Storyfront sample cards: tap to turn over
+document.querySelectorAll('.flip').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var on = b.getAttribute('aria-pressed') !== 'true';
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.setAttribute('aria-label', b.getAttribute('aria-label').replace(on ? 'Turn over' : 'Turn back', on ? 'Turn back' : 'Turn over'));
+  });
+});
