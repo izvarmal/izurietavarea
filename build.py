@@ -355,6 +355,8 @@ def render_section(site, studies, data):
             html = (T / "partials" / f'{r["block"]}.html').read_text()
             if r["block"] == "aaa":
                 wide_parts.append(f'<div class="aaa-wrap expertise-content">{html}</div>')
+            elif r["block"] == "ee_slider":
+                wide_parts.append(f'<div class="ee-wrap expertise-content">{html}</div>')
             else:
                 parts.append(html)
         if r.get("papers"):

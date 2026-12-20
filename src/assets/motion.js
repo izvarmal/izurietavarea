@@ -16,7 +16,7 @@
   });
 
   // ---- Lightbox: case-page images open full screen ----
-  var shots = Array.prototype.slice.call(document.querySelectorAll('.case-main .frame-figure img, .case-main .row-figure img'));
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.case-main .frame-figure img, .case-main .row-figure img, .ee-slide img'));
   if (shots.length) {
     var box = document.createElement('div');
     box.className = 'lightbox';

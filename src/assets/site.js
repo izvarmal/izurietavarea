@@ -526,3 +526,24 @@ document.querySelectorAll('.flip').forEach(function (b) {
     b.setAttribute('aria-label', b.getAttribute('aria-label').replace(on ? 'Turn over' : 'Turn back', on ? 'Turn back' : 'Turn over'));
   });
 });
+
+// Experience Equity illustrations: arrows scroll the strip one slide at a time
+document.querySelectorAll('.ee-slider').forEach(function (s) {
+  var track = s.querySelector('.ee-track'), slides = track.querySelectorAll('.ee-slide'), count = s.querySelector('.ee-count');
+  var at = function () {
+    var x = track.scrollLeft, best = 0;
+    slides.forEach(function (el, i) { if (Math.abs(el.offsetLeft - track.offsetLeft - x) < Math.abs(slides[best].offsetLeft - track.offsetLeft - x)) best = i; });
+    return best;
+  };
+  var go = function (i) {
+    i = (i + slides.length) % slides.length;
+    track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft });
+  };
+  s.querySelector('.ee-prev').addEventListener('click', function () { go(at() - 1); });
+  s.querySelector('.ee-next').addEventListener('click', function () { go(at() + 1); });
+  track.addEventListener('scroll', function () { count.textContent = (at() + 1) + ' / ' + slides.length; }, { passive: true });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(at() + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(at() - 1); }
+  });
+});

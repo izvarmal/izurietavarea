@@ -1636,3 +1636,18 @@ main p { line-height: 1.55; }
 .hero-left .ideas-jump a:hover { border-color: var(--accent); background: rgba(215,165,130,.08); }
 .hero-left .ideas-jump a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 760px) { .hero-left .ideas-jump a { padding: 10px 14px; } }
+
+/* Frameworks: Experience Equity illustrations */
+.ee-wrap { grid-column: 1 / -1; }
+.ee-controls { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.ee-track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; overscroll-behavior-x: contain; }
+.ee-track::-webkit-scrollbar { display: none; }
+.ee-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.ee-slide { flex: 0 0 min(1100px, 88%); margin: 0; scroll-snap-align: start; }
+.ee-slide img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; background: #f3ece0; border-radius: 3px; }
+.ee-slide figcaption { display: block; margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .ee-track { scroll-behavior: auto; } }
+@media (max-width: 760px) { .ee-slide { flex-basis: 92%; } }
+.ee-wrap, .ee-slider, .ee-track { min-width: 0; max-width: 100%; }
+.ee-slide { flex-basis: min(960px, 88%); }
+@media (max-width: 760px) { .ee-slide { flex-basis: 92%; } }
