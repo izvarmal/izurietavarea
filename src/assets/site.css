@@ -1581,3 +1581,7 @@ main p { line-height: 1.55; }
 .row-figure + .row-figure { margin-top: 18px; }
 .row-figure figcaption.micro-label { display: block; margin-top: 8px; }
 .paper-list { columns: 1; margin-top: 18px; }
+
+/* Hero: role reads as a title, not a caption */
+.hero-portrait .hero-role-title { font-size: clamp(20px, 1.7vw, 26px) !important; line-height: 1.2 !important; letter-spacing: -.005em !important; text-transform: none; font-weight: 300; color: var(--ink) !important; margin-top: 16px !important; white-space: nowrap; }
+@media (max-width: 760px) { .hero-portrait .hero-role-title { font-size: 20px !important; } }
