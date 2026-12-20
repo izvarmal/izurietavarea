@@ -293,7 +293,15 @@ LATEST = None
 
 def render_section(site, studies, data):
     rows = []
+    grouped = any("group" in r for r in data["rows"])
+    hl = "h3" if grouped else "h2"
     for r in data["rows"]:
+        if "group" in r:
+            rows.append(f'''        <li class="ideas-group" id="{esc(r["id"])}">
+          <h2 class="ideas-group-title">{esc(r["group"])}</h2>
+          <p class="ideas-group-desc">{esc(r["desc"])}</p>
+        </li>''')
+            continue
         parts = [f'<span class="micro-label">{esc(r["label"])}</span>']
         wide_parts = []
         parts += [f'<p class="expertise-summary">{esc(t)}</p>' for t in r.get("body", [])]
@@ -307,6 +315,12 @@ def render_section(site, studies, data):
         if r.get("latest_substack"):
             # Filled in the visitor's browser from the Substack feed, through the izv-relay Worker (see relay/)
             wide_parts.append('<div class="latest-wrap expertise-content" data-latest-feed hidden></div>')
+        if r.get("episodes"):
+            eps = "".join(
+                f'<li class="episode"><a href="{esc(e["url"])}" rel="noopener" class="episode-title">{esc(e["title"])}</a>'
+                f'<span class="episode-meta">{esc(e["show"])} · {esc(e["host"])}</span></li>'
+                for e in r["episodes"])
+            wide_parts.append(f'<ul class="episode-list expertise-content">{eps}</ul>')
         if r.get("pyramid"):
             n = len(r["pyramid"])
             items = "".join(
@@ -318,9 +332,10 @@ def render_section(site, studies, data):
                 f'<a href="{esc(u)}"' + (' rel="noopener"' if u.startswith("http") else "") + f'>{esc(t)}</a>'
                 for t, u in r["links"])
             parts.append(f'<div class="expertise-evidence">{ls}</div>')
-        rows.append(f'''        <li class="expertise-row">
+        rid = f' id="{esc(r["id"])}"' if r.get("id") else ""
+        rows.append(f'''        <li class="expertise-row"{rid}>
           <span class="expertise-rule" aria-hidden="true"></span>
-          <h2 class="expertise-title expertise-content">{esc(r["title"])}</h2>
+          <{hl} class="expertise-title expertise-content">{esc(r["title"])}</{hl}>
           <div class="expertise-summary-wrap expertise-content">
             {"".join(parts)}
           </div>
@@ -335,7 +350,8 @@ def render_section(site, studies, data):
             bottom_right=esc(f["bottom_right"]), frame_body=fb)
     body = fill((T / "section-page.html").read_text(),
         title_lines=title_lines(data["title_lines"]), role_title=esc(data["role_title"]), role_desc=esc(data["role_desc"]),
-        frame_block=frame_block, nav_label=esc(data["nav"].title()), rows="\n".join(rows))
+        frame_block=frame_block, nav_label=esc(data["nav"].title()), rows="\n".join(rows),
+        jump="".join(f'<a href="#{esc(r["id"])}">{esc(r["group"])}</a>' for r in data["rows"] if "group" in r))
     return page(
         dict(title=esc(data["title"]), description=esc(data["description"]), og_type="website", root="", home="index.html"),
         body,
@@ -459,9 +475,22 @@ def main():
     (out / "index.html").write_text(seo(render_home(site, studies), ""))
     for i, s in enumerate(studies):
         (out / "work" / f'{s["slug"]}.html').write_text(seo(render_case(site, studies, i), f'work/{s["slug"]}.html'))
-    for name in ("frameworks", "writing"):
-        data = json.loads((C / f"{name}.json").read_text())
-        (out / f"{name}.html").write_text(seo(render_section(site, studies, data), f"{name}.html"))
+    # Ideas: frameworks, writing and conversations on one page
+    fw = json.loads((C / "frameworks.json").read_text())
+    ideas = json.loads((C / "ideas.json").read_text())
+    writing = [r for r in ideas["rows"] if r.get("id") != "conversations"]
+    convo = [r for r in ideas["rows"] if r.get("id") == "conversations"]
+    for r in convo:
+        r.pop("id")
+    ideas["frame"] = fw["frame"]
+    ideas["rows"] = ([dict(group="Frameworks", id="frameworks", desc=fw["role_desc"])] + fw["rows"]
+        + [dict(group="Writing", id="writing", desc="Books, essays and reports, written to work out what the field work is telling me.")] + writing
+        + [dict(group="Conversations", id="conversations", desc="Podcast hosts who work on towns, buildings and local business have asked me onto their shows.")] + convo)
+    (out / "ideas.html").write_text(seo(render_section(site, studies, ideas), "ideas.html"))
+    for old, anchor in (("frameworks", "frameworks"), ("writing", "writing")):
+        (out / f"{old}.html").write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ideas | Jaime Izurieta</title>'
+            f'<link rel="canonical" href="https://izurietavarea.com/ideas.html"><meta http-equiv="refresh" content="0; url=ideas.html#{anchor}">'
+            f'</head><body><a href="ideas.html#{anchor}">This page moved to Ideas.</a></body></html>')
 
     (out / "404.html").write_text(page(
         dict(title="Page not found | Jaime Izurieta", description="This page does not exist.", og_type="website", root="/", home="/index.html"),

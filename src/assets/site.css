@@ -1542,3 +1542,28 @@ main p { line-height: 1.55; }
   .nj-close { display: block; position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; background: none; border: 0; color: #f5f5f5; font-size: 22px; cursor: pointer; }
   .work-map-figure .nj-mini { opacity: 1; }
 }
+/* Ideas: podcast conversations */
+.episode-list { list-style: none; margin: 18px 0 0; padding: 0; max-width: 960px; columns: 2 380px; column-gap: 44px; }
+.episode { break-inside: avoid; display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid var(--rule); }
+.episode-title { font-size: 17px; line-height: 22px; font-weight: 300; color: var(--ink); text-wrap: pretty; transition: color 180ms ease; }
+.episode-title:hover { color: var(--accent); }
+.episode-meta { font-size: 13px; line-height: 17px; color: var(--muted); letter-spacing: 0.2px; }
+.expertise-row[id] { scroll-margin-top: 90px; }
+
+/* Home: heard on */
+.heard-on { margin-top: 18px; font-size: 14px; line-height: 20px; color: var(--muted); max-width: 520px; }
+.heard-on a { color: var(--muted-alt); border-bottom: 1px solid var(--rule); padding-bottom: 2px; transition: color 180ms ease, border-color 180ms ease; }
+.heard-on a:hover { color: var(--ink); border-bottom-color: var(--accent); }
+.episode-list { grid-column: 2; }
+@media (max-width: 1000px) { .episode-list { grid-column: 1 / -1; } }
+
+/* Ideas page groups */
+.ideas-jump { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+.ideas-jump:empty { display: none; }
+.ideas-jump a { font-size: 18px; line-height: 22px; font-weight: 300; color: var(--ink); padding-bottom: 4px; border-bottom: 1px solid var(--rule); transition: border-color 180ms ease; }
+.ideas-jump a:hover { border-bottom-color: var(--accent); }
+.ideas-group { list-style: none; padding: 96px 0 8px; scroll-margin-top: 70px; }
+.ideas-group:first-child { padding-top: 24px; }
+.ideas-group-title { font-size: 48px; line-height: 52px; font-weight: 300; color: var(--ink); letter-spacing: -0.5px; }
+.ideas-group-desc { margin-top: 12px; max-width: 560px; font-size: 18px; line-height: 24px; font-weight: 300; color: var(--muted-alt); }
+@media (max-width: 1000px) { .ideas-group { padding-top: 64px; } .ideas-group-title { font-size: 36px; line-height: 40px; } }

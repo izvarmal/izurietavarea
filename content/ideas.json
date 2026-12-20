@@ -1,0 +1,201 @@
+{
+ "slug": "ideas",
+ "nav": "IDEAS",
+ "title": "Ideas | Jaime Izurieta",
+ "description": "Frameworks, essays, books and podcast conversations by Jaime Izurieta on storefronts, downtowns, regulation and the economics of commercial districts.",
+ "title_lines": [
+  "Ideas"
+ ],
+ "role_title": "Frameworks, writing and conversations",
+ "role_desc": "The tools I built when the work kept stalling the same way, the writing where I work out what the field is telling me, and the conversations where I test it in public.",
+ "rows": [
+  {
+   "title": "The Vertical Sidewalk",
+   "label": "Essays, since 2020",
+   "body": [
+    "My newsletter on the ground floors that frame our walks around town: storefronts, downtowns, the rules that shape them and the economics underneath. Its essays argue, among other things, that every Main Street business is a hospitality business, and that regulatory friction holds back more commercial districts than weak demand does."
+   ],
+   "links": [
+    [
+     "Read The Vertical Sidewalk",
+     "https://storefrontmastery.substack.com"
+    ]
+   ],
+   "latest_substack": true
+  },
+  {
+   "id": "conversations",
+   "title": "Podcast episodes",
+   "label": "Podcasts, 13 episodes",
+   "body": [
+    "Storefronts, experience-led downtowns, retail and the rules that shape the street."
+   ],
+   "episodes": [
+    {
+     "show": "The Bottom-Up Revolution (Strong Towns)",
+     "host": "Tiffany Owens Reed",
+     "title": "The Bottom-Up Revolution Is… Improving Downtown Success by Building Experiences",
+     "url": "https://littlethings.strongtowns.org/e/the-bottom-up-revolution-is%E2%80%A6improving-downtown-success-by-building-experiences/"
+    },
+    {
+     "show": "The Building Culture Podcast",
+     "host": "Austin Tunnell",
+     "title": "#25 Jaime Izurieta: Reviving Main Street, Designing Authentic Experiences with “The Storefront Guy”",
+     "url": "https://www.buildingculture.com/podcast/25-jaime-izurieta-reviving-main-street-designing-authentic-experiences-with-the-storefront-guy"
+    },
+    {
+     "show": "The Messy City Podcast",
+     "host": "Kevin Klinkenberg",
+     "title": "The Past and Future of Retailing",
+     "url": "https://podcasts.apple.com/us/podcast/the-past-and-future-of-retailing/id1674350681?i=1000715296697"
+    },
+    {
+     "show": "The Messy City Podcast",
+     "host": "Kevin Klinkenberg",
+     "title": "Property Taxes: How We Got Here",
+     "url": "https://podcasts.apple.com/us/podcast/property-taxes-how-we-got-here/id1674350681?i=1000789788325"
+    },
+    {
+     "show": "Chamber Chat Podcast",
+     "host": "Brandon Burton",
+     "title": "Experience-based downtown revitalization with Jaime Izurieta",
+     "url": "https://podcasts.apple.com/us/podcast/experience-based-downtown-revitalization-with-jaime/id1450044916?i=1000798313770"
+    },
+    {
+     "show": "The Growing Small Towns Show",
+     "host": "Rebecca Undem",
+     "title": "Ep. 138 Reimagining Main Streets with Jaime Izurieta",
+     "url": "https://www.growingsmalltowns.org/post/episode138"
+    },
+    {
+     "show": "A Matter of Place",
+     "host": "Jeff Siegler",
+     "title": "Jaime Izurieta",
+     "url": "https://open.spotify.com/episode/0FlxxUtOCvWeqDK2H0DoGy"
+    },
+    {
+     "show": "Eyes On The Street",
+     "host": "Ryan Short",
+     "title": "Main Street Mavericks, with Jaime Izurieta",
+     "url": "https://www.civicbrand.com/insights/podcasts/main-street-mavericks-with-jaime-izurieta"
+    },
+    {
+     "show": "Sidewalk Ballet",
+     "host": "Chip, with guest host Josh Yeager",
+     "title": "Retail Roundup",
+     "url": "https://www.sidewalkballet.com/episodes/retail-roundup"
+    },
+    {
+     "show": "Yeoman",
+     "host": "Geoff Graham",
+     "title": "Authenticity on Main Street and the Experience Economy, #14",
+     "url": "https://yeomanpodcast.com/2024/08/24/episode-14-jaime-izurieta-varea/"
+    },
+    {
+     "show": "Hustle and Heart: Conversations with Culture Creators",
+     "host": "Edie Weintraub",
+     "title": "Culture Creator and Expert in Urban Design",
+     "url": "https://podcasts.apple.com/us/podcast/jaime-izurieta-varea-culture-creator-and-expert-in/id1750502470?i=1000674215170"
+    },
+    {
+     "show": "Rural Strong",
+     "host": "Joe Barker",
+     "title": "Jaime Izurieta",
+     "url": "https://www.youtube.com/watch?v=NhdxZKJsoKI"
+    },
+    {
+     "show": "Property Potential Podcast",
+     "host": "Robert Zalkin",
+     "title": "“The Storefront Guy”: Founder and Experience Designer at Storefront Mastery",
+     "url": "https://www.youtube.com/watch?v=zikcxMCQR6g"
+    }
+   ]
+  },
+  {
+   "title": "Main Street Mavericks",
+   "label": "Book, Storyfront Publishing, 2024",
+   "body": [
+    "Innovation, leadership and a bright future for Main Street businesses. The book looks at local businesses through product, value proposition and operations, and proposes a collaborative path in which the strongest businesses lift the rest of the street. Its taxonomy of Main Street businesses still informs how I read a district."
+   ],
+   "links": [
+    [
+     "About the book",
+     "https://mainstreetmavericks.carrd.co"
+    ],
+    [
+     "Buy the e-book",
+     "https://storefrontmastery.gumroad.com/l/mainstreetmavericks"
+    ]
+   ],
+   "image": {
+    "base": "r-john-anderson-main-street-mavericks",
+    "sizes": [
+     600,
+     1024
+    ],
+    "alt": "Jaime with R. John Anderson at a Congress for the New Urbanism gathering, Anderson holding a copy of Main Street Mavericks.",
+    "caption": "With my mentor R. John Anderson, CNU, and Main Street Mavericks."
+   }
+  },
+  {
+   "title": "The Ten No-B.S. Rules for Successful Storefront Design",
+   "label": "Book, third edition forthcoming in 2027",
+   "body": [
+    "Ten direct rules for owners and place managers who need to make decisions about their storefronts. The third edition, in English and Spanish, is in production for 2027."
+   ],
+   "links": [
+    [
+     "Books on Gumroad",
+     "https://storefrontmastery.gumroad.com"
+    ]
+   ]
+  },
+  {
+   "title": "How To Choose The Perfect Sign",
+   "label": "Picture book, 2020",
+   "body": [
+    "A short illustrated guide to brand types, typefaces, color, sign types, lighting, materials and sizing, for owners choosing a sign. All photographs are mine."
+   ],
+   "image": {
+    "base": "perfect-sign-cover",
+    "sizes": [
+     800,
+     1400
+    ],
+    "alt": "Cover of How To Choose The Perfect Sign: the title painted on the sign band of a dark green historic storefront with a large multi-pane window."
+   },
+   "links": [
+    [
+     "Get the guidebook on Gumroad",
+     "https://storefrontmastery.gumroad.com/l/perfectsign"
+    ]
+   ]
+  },
+  {
+   "title": "Downtown Trends Report",
+   "label": "Annual report, since 2026",
+   "body": [
+    "A yearly read of the forces shaping downtowns and what they mean for district managers and business owners."
+   ],
+   "links": [
+    [
+     "Read the 2027 edition (PDF)",
+     "https://izvarmal.github.io/documents/2027-downtown-trends-report.pdf"
+    ]
+   ]
+  },
+  {
+   "title": "Southern Urbanism Magazine",
+   "label": "Editor and contributor",
+   "body": [
+    "I edit and write for Southern Urbanism Magazine, including its America 250 essay series."
+   ],
+   "links": [
+    [
+     "Read Southern Urbanism",
+     "https://www.southernurbanism.org"
+    ]
+   ]
+  }
+ ]
+}
