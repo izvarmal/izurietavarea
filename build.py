@@ -332,16 +332,22 @@ def render_section(site, studies, data):
         parts = [f'<span class="micro-label">{esc(r["label"])}</span>']
         wide_parts = []
         parts += [f'<p class="expertise-summary">{esc(t)}</p>' for t in r.get("body", [])]
-        if r.get("image"):
-            im = r["image"]
+        for im in r.get("images") or ([r["image"]] if r.get("image") else []):
             srcset = ", ".join(f'assets/img/{im["base"]}-{w}.jpg {w}w' for w in im["sizes"])
-            cls = "row-figure wide expertise-content" if im.get("wide") else "row-figure"
+            cls = "row-figure wide expertise-content" if im.get("wide") else ("row-figure fw" if im.get("fw") else "row-figure")
+            cap = f'<figcaption class="micro-label">{esc(im["caption"])}</figcaption>' if im.get("caption") else ""
             (wide_parts if im.get("wide") else parts).append(f'<figure class="{cls}"><img src="assets/img/{im["base"]}-{im["sizes"][0]}.jpg" srcset="{srcset}" '
-                         f'sizes="{"(max-width: 1000px) 100vw, 960px" if im.get("wide") else "220px"}" alt="{esc(im["alt"])}" loading="lazy" decoding="async"></figure>')
+                         f'sizes="{"(max-width: 1000px) 100vw, 960px" if im.get("wide") else ("(max-width: 760px) 90vw, 460px" if im.get("fw") else "240px")}" alt="{esc(im["alt"])}" loading="lazy" decoding="async">{cap}</figure>')
         wide_parts.append(viewers_block(r.get("viewers", []), ""))
         if r.get("latest_substack"):
             # Filled in the visitor's browser from the Substack feed, through the izv-relay Worker (see relay/)
             wide_parts.append('<div class="latest-wrap expertise-content" data-latest-feed hidden></div>')
+        if r.get("papers"):
+            ps = "".join(
+                f'<li class="episode"><a href="{esc(p["url"])}" rel="noopener" class="episode-title">{esc(p["title"])}</a>'
+                f'<span class="episode-meta">{esc(p["meta"])}</span></li>'
+                for p in r["papers"])
+            parts.append(f'<ul class="episode-list paper-list">{ps}</ul>')
         if r.get("episodes"):
             eps = "".join(
                 f'<li class="episode"><a href="{esc(e["url"])}" rel="noopener" class="episode-title">{esc(e["title"])}</a>'

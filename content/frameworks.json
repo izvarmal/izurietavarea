@@ -23,7 +23,7 @@
      1600
     ],
     "alt": "The Belonging Pyramid. From the base: Awareness, people hear about you or spot you; Arrival, they choose a local business and come through the door; Engagement, they look, ask, try or taste; Transaction, they buy or book; Return, they come back; Loyalty, they keep choosing you over the alternatives; Belonging, they feel part of the community. Brackets group Awareness and Arrival as Getting in, Engagement through Return as Doing business, and Loyalty and Belonging as Staying.",
-    "wide": true
+    "fw": true
    },
    "id": "belonging-pyramid",
    "card": {
@@ -46,9 +46,31 @@
    ],
    "id": "storyfront-deck",
    "card": {
-    "img": "storyfront-hospitality-1200",
+    "img": "storyfront-first-edition-card-768",
     "desc": "Forty-eight cards in six families that give owners and district managers a shared set of moves."
-   }
+   },
+   "images": [
+    {
+     "base": "storyfront-hospitality",
+     "sizes": [
+      1200,
+      2200
+     ],
+     "fw": true,
+     "alt": "Front and back of card 12, Hospitality, from the second edition of the Storyfront Deck.",
+     "caption": "Second edition: card 12, Hospitality, front and back."
+    },
+    {
+     "base": "storyfront-first-edition-families",
+     "sizes": [
+      600,
+      768
+     ],
+     "fw": true,
+     "alt": "The first edition of the Storyfront Deck laid out by family, from the dark welcome card through purple, pink, orange, yellow, teal and blue cards.",
+     "caption": "First edition, sorted into its six families."
+    }
+   ]
   },
   {
    "title": "Storefront Performance Scorecard",
@@ -99,7 +121,18 @@
    "card": {
     "img": "fw-scorecard-card-1600",
     "desc": "A one-page self-assessment that became a field app scoring a storefront as you walk past it."
-   }
+   },
+   "images": [
+    {
+     "base": "fw-scorecard-card",
+     "sizes": [
+      800,
+      1600
+     ],
+     "fw": true,
+     "alt": "The one-page paper Storefront Performance Scorecard next to the first page of a scorecard report for a sample restaurant."
+    }
+   ]
   },
   {
    "title": "Corridor Vital Signs",
@@ -118,7 +151,18 @@
    "card": {
     "img": "fw-corridor-vital-signs-card-1600",
     "desc": "Reads a whole corridor on five dimensions and twenty indicators, each tagged by the evidence behind it."
-   }
+   },
+   "images": [
+    {
+     "base": "fw-corridor-vital-signs-card",
+     "sizes": [
+      800,
+      1600
+     ],
+     "fw": true,
+     "alt": "Corridor Vital Signs on a phone: rate every storefront with six checks by day, good or bad, one tap each."
+    }
+   ]
   },
   {
    "title": "Idea Factory",
@@ -136,7 +180,18 @@
    "card": {
     "img": "idea-factory-card-1600",
     "desc": "Two days in the field and three of synthesis, ending in a short list of strategies a client can act on."
-   }
+   },
+   "images": [
+    {
+     "base": "idea-factory-card",
+     "sizes": [
+      800,
+      1600
+     ],
+     "fw": true,
+     "alt": "Cover of an Idea Factory report next to its strategy spread with five numbered strategies."
+    }
+   ]
   }
  ]
 }

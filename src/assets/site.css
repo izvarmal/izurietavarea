@@ -1575,3 +1575,9 @@ main p { line-height: 1.55; }
 .ideas-group .cv-img img { object-fit: cover; }
 .expertise-row[id] { scroll-margin-top: 90px; }
 .cv-block { overflow-x: clip; }
+
+/* Framework graphics and papers */
+.section-main .expertise-summary-wrap .row-figure.fw img { max-width: 460px; width: 100%; }
+.row-figure + .row-figure { margin-top: 18px; }
+.row-figure figcaption.micro-label { display: block; margin-top: 8px; }
+.paper-list { columns: 1; margin-top: 18px; }

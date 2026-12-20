@@ -24,6 +24,20 @@
    "latest_substack": true
   },
   {
+   "title": "Academic papers",
+   "label": "Peer-reviewed journals",
+   "body": [
+    "Lifeline to launchpad argues that downtowns grow fastest when support goes to the businesses already drawing people in, and sets out four pillars to do it: focused investment, visibility and staging, mentorship inside thriving businesses, and metrics that track outcomes such as business survival over activity."
+   ],
+   "papers": [
+    {
+     "title": "Lifeline to launchpad: Redefining downtown revitalisation around high-performing anchors",
+     "meta": "Journal of Urban Regeneration and Renewal, Vol. 19, No. 2, 2025, pp. 141–149",
+     "url": "https://doi.org/10.69554/FVRL1033"
+    }
+   ]
+  },
+  {
    "id": "conversations",
    "title": "Podcast episodes",
    "label": "Podcasts, 13 episodes",
@@ -127,15 +141,25 @@
      "https://storefrontmastery.gumroad.com/l/mainstreetmavericks"
     ]
    ],
-   "image": {
-    "base": "r-john-anderson-main-street-mavericks",
-    "sizes": [
-     600,
-     1024
-    ],
-    "alt": "Jaime with R. John Anderson at a Congress for the New Urbanism gathering, Anderson holding a copy of Main Street Mavericks.",
-    "caption": "With my mentor R. John Anderson, CNU, and Main Street Mavericks."
-   }
+   "images": [
+    {
+     "base": "main-street-mavericks-books",
+     "sizes": [
+      600,
+      768
+     ],
+     "alt": "Two copies of Main Street Mavericks, with its pink cover, held in hand."
+    },
+    {
+     "base": "r-john-anderson-main-street-mavericks",
+     "sizes": [
+      600,
+      1024
+     ],
+     "alt": "Jaime with R. John Anderson at a Congress for the New Urbanism gathering, Anderson holding a copy of Main Street Mavericks.",
+     "caption": "With my mentor R. John Anderson, CNU, and Main Street Mavericks."
+    }
+   ]
   },
   {
    "title": "The Ten No-B.S. Rules for Successful Storefront Design",
