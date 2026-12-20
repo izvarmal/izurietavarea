@@ -384,6 +384,7 @@ def render_section(site, studies, data):
     body = fill((T / "section-page.html").read_text(),
         title_lines=title_lines(data["title_lines"]), role_title=esc(data["role_title"]), role_desc=esc(data["role_desc"]),
         frame_block=frame_block, nav_label=esc(data["nav"].title()), rows="\n".join(rows),
+        hero_cta=(f'\n          <div class="hero-actions"><a href="#contact" class="text-cta">{esc(data["hero_cta"])}</a></div>' if data.get("hero_cta") else ""),
         jump="".join(f'<a href="#{esc(r["id"])}">{esc(r["group"])}</a>' for r in data["rows"] if "group" in r))
     return page(
         dict(title=esc(data["title"]), description=esc(data["description"]), og_type="website", root="", home="index.html"),
