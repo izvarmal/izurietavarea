@@ -1567,3 +1567,11 @@ main p { line-height: 1.55; }
 .ideas-group-title { font-size: 48px; line-height: 52px; font-weight: 300; color: var(--ink); letter-spacing: -0.5px; }
 .ideas-group-desc { margin-top: 12px; max-width: 560px; font-size: 18px; line-height: 24px; font-weight: 300; color: var(--muted-alt); }
 @media (max-width: 1000px) { .ideas-group { padding-top: 64px; } .ideas-group-title { font-size: 36px; line-height: 40px; } }
+
+/* Ideas: frameworks carousel */
+.cv-block { margin-top: 40px; }
+.cv-block .cv-stage { margin-top: 20px; }
+.cv-controls { display: flex; align-items: center; justify-content: space-between; }
+.ideas-group .cv-img img { object-fit: cover; }
+.expertise-row[id] { scroll-margin-top: 90px; }
+.cv-block { overflow-x: clip; }

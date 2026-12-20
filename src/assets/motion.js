@@ -102,7 +102,7 @@
       var t = e.target.closest && e.target.closest('.cv-card, .zoomable');
       var label = '';
       if (t && t.classList.contains('zoomable')) label = 'Enlarge';
-      else if (t && t.classList.contains('is-center')) label = 'View case';
+      else if (t && t.classList.contains('is-center')) label = t.dataset.cursor || 'View case';
       else if (t) label = 'Bring forward';
       if (label) {
         tag.textContent = label;

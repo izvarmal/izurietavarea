@@ -291,6 +291,33 @@ def latest_post_html(p):
 LATEST = None
 
 
+ARROW = {"prev": '<line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline>',
+         "next": '<line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline>'}
+
+
+def carousel_block(items):
+    """Coverflow carousel of framework cards; each card jumps to its row below."""
+    if not items:
+        return ""
+    btns = "".join(
+        f'<button type="button" class="ring-btn {k}" aria-label="{"Previous" if k == "prev" else "Next"} framework">'
+        f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ARROW[k]}</svg></button>'
+        for k in ("prev", "next"))
+    cards = "".join(
+        f'<a class="cv-card" href="#{esc(r["id"])}" data-i="{i}" data-cursor="Read more">'
+        f'<div class="cv-img"><img src="assets/img/{r["card"]["img"]}.jpg" alt="{esc(r["title"])}" loading="lazy" decoding="async"></div>'
+        f'<div class="cv-meta"><span class="micro-label">{esc(r["label"])}</span><span class="cv-place">{esc(r["title"])}</span>'
+        f'<p class="cv-desc">{esc(r["card"]["desc"])}</p><span class="cv-read">Read more ↓</span></div></a>'
+        for i, r in enumerate(items))
+    dots = "".join(f'<button type="button" class="cv-dot" data-i="{i}" aria-label="Show framework {i + 1}"></button>' for i in range(len(items)))
+    return f'''
+          <div class="cv-block" data-carousel>
+            <div class="cv-controls"><div class="ring-arrows" role="group" aria-label="Framework navigation">{btns}</div><span class="section-count" aria-live="polite">1 / {len(items)}</span></div>
+            <div class="cv-stage" tabindex="0" aria-roledescription="carousel" aria-label="Frameworks">{cards}</div>
+            <div class="cv-dots">{dots}</div>
+          </div>'''
+
+
 def render_section(site, studies, data):
     rows = []
     grouped = any("group" in r for r in data["rows"])
@@ -299,7 +326,7 @@ def render_section(site, studies, data):
         if "group" in r:
             rows.append(f'''        <li class="ideas-group" id="{esc(r["id"])}">
           <h2 class="ideas-group-title">{esc(r["group"])}</h2>
-          <p class="ideas-group-desc">{esc(r["desc"])}</p>
+          <p class="ideas-group-desc">{esc(r["desc"])}</p>{carousel_block(r.get("carousel"))}
         </li>''')
             continue
         parts = [f'<span class="micro-label">{esc(r["label"])}</span>']
@@ -482,8 +509,7 @@ def main():
     convo = [r for r in ideas["rows"] if r.get("id") == "conversations"]
     for r in convo:
         r.pop("id")
-    ideas["frame"] = fw["frame"]
-    ideas["rows"] = ([dict(group="Frameworks", id="frameworks", desc=fw["role_desc"])] + fw["rows"]
+    ideas["rows"] = ([dict(group="Frameworks", id="frameworks", desc=fw["role_desc"], carousel=[r for r in fw["rows"] if r.get("card")])] + fw["rows"]
         + [dict(group="Writing", id="writing", desc="Books, essays and reports, written to work out what the field work is telling me.")] + writing
         + [dict(group="Conversations", id="conversations", desc="Podcast hosts who work on towns, buildings and local business have asked me onto their shows.")] + convo)
     (out / "ideas.html").write_text(seo(render_section(site, studies, ideas), "ideas.html"))

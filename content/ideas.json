@@ -151,6 +151,21 @@
    ]
   },
   {
+   "title": "The Storefront Mastery Playbook",
+   "label": "Self-guided workbook, also published as The Storefront Transformation Guide",
+   "body": [
+    "A workbook that takes an owner through the storefront in four acts, from the business's story to the details on the facade, for owners who will do the work themselves."
+   ],
+   "image": {
+    "base": "playbook-cover",
+    "sizes": [
+     400,
+     800
+    ],
+    "alt": "Cover of The Storefront Transformation Guide."
+   }
+  },
+  {
    "title": "How To Choose The Perfect Sign",
    "label": "Picture book, 2020",
    "body": [

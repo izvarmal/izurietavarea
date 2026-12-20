@@ -17,9 +17,8 @@
   }
 
   // Selected work carousel: center card large, neighbors smaller; loops forever
-  var stage = document.querySelector('.cv-stage');
-  if (stage) {
-    var section = document.getElementById('work');
+  document.querySelectorAll('.cv-stage').forEach(function (stage) {
+    var section = stage.closest('[data-carousel]') || document.getElementById('work');
     var cards = Array.prototype.slice.call(stage.querySelectorAll('.cv-card'));
     var dots = Array.prototype.slice.call(section.querySelectorAll('.cv-dot'));
     var count = section.querySelector('.section-count');
@@ -64,7 +63,7 @@
     });
     window.addEventListener('resize', render);
     render();
-  }
+  });
 
   // ---- First screen: size the portrait so name, portrait, role and tagline fit the window ----
   var fold = document.querySelector('.hero-fold');
