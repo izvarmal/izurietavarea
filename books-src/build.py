@@ -50,7 +50,7 @@ def page(code):
     alts = "".join(f'<link rel="alternate" hreflang="{HL[c]}" href="{BASE}{T[c]["path"]}">' for c, *_ in ORDER)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Book", "name": T["en"][k]["h"], "author": {"@type": "Person", "name": "Jaime J. Izurieta"}, "bookFormat": "https://schema.org/EBook",
-         "inLanguage": ["en", "es"] if k == "rules" else "en", "image": f"{BASE}assets/img/{'rules-en' if k == 'rules' else k}.webp",
+         "inLanguage": "en", "image": f"{BASE}assets/img/{'rules-en' if k == 'rules' else k}.webp",
          "offers": {"@type": "Offer", "price": T["en"][k]["price"].strip("$"), "priceCurrency": "USD", "url": URL[k], "availability": "https://schema.org/InStock"}} for k in books]}
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
     zhf = f'<link rel="stylesheet" href="{r}assets/{ver("zh.css")}">' if code == "zh" else ""
