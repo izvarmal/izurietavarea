@@ -28,6 +28,7 @@ h1{font-size:clamp(3.1rem,7.7vw,6.3rem);line-height:.92;letter-spacing:-.015em}
 .fan{position:relative;aspect-ratio:1/1.02}.fan img{position:absolute;box-shadow:0 18px 34px rgb(23 19 15/.32)}
 .f1{width:54%;left:0;bottom:0;transform:rotate(-5deg)}.f2{width:45%;left:49%;top:0;transform:rotate(4deg)}.f1{z-index:2}.f3{width:38%;right:-3%;bottom:0;transform:rotate(9deg);z-index:1}
 .fan.solo .f1{width:76%;left:14%;bottom:3%;transform:rotate(4deg)}
+.soon{display:inline-block;background:var(--ink);color:var(--yellow);font:850 clamp(1.5rem,2.6vw,2.1rem)/1 var(--display);font-stretch:76%;padding:.42em .55em .36em;margin-bottom:20px}
 /* books as shopfronts */
 .pick{padding:88px 0 96px;scroll-margin-top:0}.lead{margin:14px 0 40px;font-size:1.25rem}
 .front{background:var(--bg);color:var(--fg);display:flex;flex-direction:column}

@@ -62,14 +62,16 @@ T["en"] = dict(
  foot="© 2026 Jaime J. Izurieta", contact="Questions?", bar="10 rules, $17", bar_btn="Get it")
 
 T["es"] = dict(
- lang="es", path="es/", root="../", og_locale="es_US", rules_cover="rules-es",
+ lang="es", path="es/", root="../",
+ # Under construction: shows the label and sends every button to the English page. Delete this line to sell in Spanish again.
+ soon="En construcción", og_locale="es_US", rules_cover="rules-es",
  title="Haz que más gente entre a tu local | 10 reglas sin rodeos, de Jaime J. Izurieta",
- desc="Diez reglas cortas para que tu fachada atraiga más clientes, de Jaime J. Izurieta, diseñador de fachadas comerciales. Libro en español, en PDF. Descárgalo y empieza hoy.",
+ desc="Diez reglas cortas para que tu fachada atraiga más clientes, de Jaime J. Izurieta, diseñador de fachadas comerciales. La edición en español está en preparación. Ya disponible en inglés.",
  skip="Ir al libro", brand="Un libro de Jaime J. Izurieta", langs="Idioma",
  h1="Haz que más gente entre a tu local.",
  sub="Tu fachada le habla a cada persona que pasa. Este libro te ayuda a corregir lo que dice, con diez reglas cortas y cambios que puedes hacer tú.",
- cta="Quiero las 10 reglas por $17", cta2="Ver las diez reglas",
- micro="En español. PDF al instante. Se lee bien en el celular.",
+ cta="Ver el libro en inglés", cta2="Ver las diez reglas",
+ micro="La edición en español está en preparación. Mientras tanto, el libro está a la venta en inglés.",
  cover_rules="Portada de 10 reglas sin rodeos para que más gente entre a tu local, tercera edición, 2027.",
  pick_h="¿Te suena conocido?",
  pick_p="Casi siempre el motivo es un detalle que puedes arreglar.",
@@ -79,7 +81,7 @@ T["es"] = dict(
   pts=["El embudo de entrada: descubre dónde pierdes gente entre la esquina y la caja",
        "Cambios pequeños que rinden mucho: una banca, unas macetas, mejores focos, un toldo",
        "Ocho mejoras prácticas y seis negocios reales, explicados decisión por decisión"],
-  meta="Tercera edición, 2027. PDF de 60 páginas. En español y en inglés.", price="$17", btn="Quiero las 10 reglas",
+  meta="Tercera edición, 2027. PDF de 60 páginas. Edición en español en preparación.", price="$17", btn="Ver el libro en inglés",
   list_h="Las diez reglas", list=["Decide qué quieres que la gente se lleve","Cuenta tu historia","Prepara la escena","Dale carácter a tu negocio","Sal al encuentro de quien pasa","Ofrece un lugar para sentarse","Deja ver lo que haces","Guía el recorrido","La regla de las proporciones","Ponle tu sello"],
   tag="El libro"),
  proof_h="El nombre se quedó.|La fachada despertó.",
@@ -96,11 +98,11 @@ T["es"] = dict(
       ("¿Los arreglos cuestan mucho?","Muchos cuestan poco y algunos toman una tarde. Puedes empezar con una banca, unas macetas o mejores focos."),
       ("¿Me conviene contratar a un diseñador?","Contrátalo si el trabajo lo pide. Lee primero y llegarás a esa reunión sabiendo qué pedir."),
       ("Alquilo el local. ¿Me sirve?","Sí. Luces, vitrinas, plantas y asientos suelen ser lo más fácil para empezar. Revisa tu contrato y las normas locales antes de cambiar letreros, toldos o pintura."),
-      ("¿El libro está en español?","Sí, completo. También hay una edición en inglés."),
-      ("¿Dónde pago?","En Gumroad, con pago seguro y en dólares. El precio que ves es el mínimo y recibes el PDF enseguida.")],
+      ("¿El libro está en español?","La edición en español está en preparación y todavía no está a la venta. La edición en inglés ya está disponible."),
+      ("¿Dónde pago?","Por ahora, desde la página en inglés. El pago es en Gumroad, en dólares, y recibes el PDF enseguida.")],
  end_h="Mañana temprano, cruza la calle y mira tu local.",
  end_p="Dale tres segundos. Si tú seguirías de largo, abre el libro.",
- foot="© 2026 Jaime J. Izurieta", contact="¿Preguntas?", bar="10 reglas, $17", bar_btn="Lo quiero")
+ foot="© 2026 Jaime J. Izurieta", contact="¿Preguntas?", bar="En construcción", bar_btn="Ver en inglés")
 
 T["zh"] = dict(
  lang="zh-Hans", path="zh/", root="../", og_locale="zh_CN", rules_cover="rules-en",

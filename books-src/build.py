@@ -9,6 +9,10 @@ MAIL = "hello@storefrontmastery.com"
 def e(s):
     """Escape, set curly apostrophes, and turn | into a chosen line break."""
     return html.escape(s.replace("'", "\u2019")).replace("|", "<br>")
+def link(t, k):
+    """Buy link, or the English page while a language is under construction."""
+    return t["root"] if t.get("soon") else URL[k]
+
 ORDER = [("en", "EN", "English"), ("es", "ES", "Español"), ("zh", "中文", "中文")]
 HL = {"en": "en", "es": "es", "zh": "zh-Hans"}
 
@@ -17,8 +21,8 @@ def scallop(a, b, n=24):
         f'<path d="M{10*i} 0h10v11a5 5 0 0 1-10 0z" fill="{a if i % 2 == 0 else b}"/>' for i in range(n)) + "</svg>")
 
 def buy(t, k, cls="btn"):
-    b = t[k]
-    return f'<a class="{cls}" href="{URL[k]}" rel="noopener"><span>{e(b["btn"])}</span><span class="price">{b["price"]}</span></a>'
+    b = t[k]; price = "" if t.get("soon") else f'<span class="price">{b["price"]}</span>'
+    return f'<a class="{cls}" href="{link(t,k)}" rel="noopener"><span>{e(b["btn"])}</span>{price}</a>'
 
 def front(t, k):
     b = t[k]; img = t["rules_cover"] if k == "rules" else k
@@ -32,7 +36,7 @@ def front(t, k):
         lst = f'<div class="ten"><h4>{e(b["list_h"])}</h4><ol>' + "".join(f"<li><span>{e(x)}</span></li>" for x in b["list"]) + "</ol></div>"
     return f'''<article class="front {k}" id="{k}" aria-labelledby="h-{k}">{scallop(*sc)}
 <p class="sign">{e(b["sign"])}</p>
-<div class="front-in"><div class="cover"><a href="{URL[k]}" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{t["root"]}assets/img/{img}.webp" width="{w}" height="{h}" alt="{e(alt)}" loading="lazy" decoding="async"></a></div>
+<div class="front-in"><div class="cover"><a href="{link(t,k)}" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{t["root"]}assets/img/{img}.webp" width="{w}" height="{h}" alt="{e(alt)}" loading="lazy" decoding="async"></a></div>
 <div class="txt"><p class="tag">{e(b["tag"])}</p><h3 id="h-{k}"{en}>{e(b["h"])}</h3>{gl}<p class="pitch">{e(b["pitch"])}</p>
 <ul>{"".join(f"<li>{e(x)}</li>" for x in b["pts"])}</ul>{buy(t,k)}<p class="meta">{e(b["meta"])}</p></div></div>{lst}</article>'''
 
@@ -46,6 +50,7 @@ def page(code):
          "offers": {"@type": "Offer", "price": T["en"][k]["price"].strip("$"), "priceCurrency": "USD", "url": URL[k], "availability": "https://schema.org/InStock"}} for k in books]}
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
     zhf = f'<link rel="stylesheet" href="{r}assets/zh.css">' if code == "zh" else ""
+    soon = f'<p class="soon">{e(t["soon"])}</p>' if t.get("soon") else ""
     quote = f'<blockquote><p>{e(t["quote"])}</p><footer>{e(t["quote_by"])}</footer></blockquote>' if t.get("quote") else ""
     others = "" if solo else (f'<img class="f3" src="{r}assets/img/mavericks.webp" width="771" height="1199" alt="{e(t["cover_mav"])}">'
         f'<img class="f2" src="{r}assets/img/guide.webp" width="800" height="1132" alt="{e(t["cover_guide"])}">')
@@ -58,21 +63,21 @@ def page(code):
 <meta name="theme-color" content="#ffc42e"><link rel="icon" href="{r}assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="{r}assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{r}assets/books.css">{zhf}
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
+{"" if soon else f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'}</head>
 <body><a class="skip" href="#books">{e(t["skip"])}</a>
 <div class="hero">{scallop("#17130f","#f5f0e4",32)}
 <header class="wrap top"><p>{e(t["brand"])}</p><nav aria-label="{e(t["langs"])}">{nav}</nav></header>
-<main id="main"><section class="wrap hero-in"><div class="hero-t"><h1>{e(t["h1"])}</h1><p class="sub">{e(t["sub"])}</p>
-<div class="acts"><a class="btn hero-btn" href="{URL["rules"]}" rel="noopener">{e(t["cta"])}</a><a class="more" href="#books">{e(t["cta2"])}</a></div><p class="micro">{e(t["micro"])}</p></div>
+<main id="main"><section class="wrap hero-in"><div class="hero-t">{soon}<h1>{e(t["h1"])}</h1><p class="sub">{e(t["sub"])}</p>
+<div class="acts"><a class="btn hero-btn" href="{link(t,"rules")}" rel="noopener">{e(t["cta"])}</a><a class="more" href="#books">{e(t["cta2"])}</a></div><p class="micro">{e(t["micro"])}</p></div>
 <div class="fan{" solo" if solo else ""}">{others}<img class="f1" src="{r}assets/img/{t["rules_cover"]}.webp" width="800" height="1000" alt="{e(t["cover_rules"])}" fetchpriority="high"></div></section></div>
 <section class="pick" id="books"><div class="wrap"><h2>{e(t["pick_h"])}</h2><p class="lead">{e(t["pick_p"])}</p>{front(t,"rules")}{pair}</div></section>
 <section class="proof"><div class="wrap"><div class="proof-t"><h2>{e(t["proof_h"])}</h2><p>{e(t["proof_p"])}</p></div>
 <div class="ba"><figure><img src="{r}assets/img/deli-before.webp" width="824" height="824" loading="lazy" alt="{e(t["before_alt"])}"><figcaption>{e(t["before"])}</figcaption></figure><figure><img src="{r}assets/img/deli-after.webp" width="824" height="824" loading="lazy" alt="{e(t["after_alt"])}"><figcaption>{e(t["after"])}</figcaption></figure></div></div></section>
 <section class="who"><div class="wrap who-in"><img src="{r}assets/img/jaime.webp" width="640" height="728" loading="lazy" alt="{e(t["who_alt"])}"><div><h2>{e(t["who_h"])}</h2>{"".join(f"<p>{e(p)}</p>" for p in t["who_p"])}{quote}</div></div></section>
 <section class="faq"><div class="wrap faq-in"><h2>{e(t["faq_h"])}</h2><div>{faq}</div></div></section>
-<section class="end"><div class="wrap"><h2>{e(t["end_h"])}</h2><p>{e(t["end_p"])}</p><div class="acts"><a class="btn" href="{URL["rules"]}" rel="noopener">{e(t["cta"])}</a><a class="more" href="#books">{e(t["cta2"])}</a></div></div></section></main>
+<section class="end"><div class="wrap"><h2>{e(t["end_h"])}</h2><p>{e(t["end_p"])}</p><div class="acts"><a class="btn" href="{link(t,"rules")}" rel="noopener">{e(t["cta"])}</a><a class="more" href="#books">{e(t["cta2"])}</a></div></div></section></main>
 <footer class="foot"><div class="wrap"><p>{e(t["foot"])}</p><p>{e(t["contact"])} <a href="mailto:{MAIL}">{MAIL}</a></p></div></footer>
-<div class="bar" inert><span>{e(t["bar"])}</span><a class="btn" href="{URL["rules"]}" rel="noopener">{e(t["bar_btn"])}</a></div>
+<div class="bar" inert><span>{e(t["bar"])}</span><a class="btn" href="{link(t,"rules")}" rel="noopener">{e(t["bar_btn"])}</a></div>
 <script src="{r}assets/books.js" defer></script></body></html>
 '''
 
