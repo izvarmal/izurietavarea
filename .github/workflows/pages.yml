@@ -24,6 +24,8 @@ jobs:
           python-version: "3.12"
       # Release mode: the build fails if any placeholder text remains
       - run: python3 build.py --release
+      # Standalone books landing page, served at /books. Separate from the site build above.
+      - run: cp -r books dist/books
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

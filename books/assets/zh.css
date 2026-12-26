@@ -1,0 +1,3 @@
+@font-face{font-family:SCHead;src:url(fonts/zh-head.woff2) format("woff2");font-weight:800 900;font-display:swap}
+:root{--display:Archivo,SCHead,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;--body:Atkinson,"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+body{line-height:1.75}h1,h2,.end h2{line-height:1.12;letter-spacing:0}h1{font-size:clamp(2.7rem,6vw,5rem)}h2{font-size:clamp(2.1rem,4.4vw,3.3rem)}.end h2{font-size:clamp(2.3rem,5.4vw,4.2rem)}.sign{line-height:1.2}.front li{line-height:1.6}h1,h2,.sign,.btn,.fixes button,summary{word-break:auto-phrase}
