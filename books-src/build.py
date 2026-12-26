@@ -1,11 +1,15 @@
 """Builds the standalone /books landing page (EN, ES, ZH) into ../books. Run: python3 books-src/build.py
 Copy lives in content.py. Independent of the main site: nothing here reads or writes it."""
-import html, json
+import hashlib, html, json
 from pathlib import Path
 from content import T, URL
 OUT = Path(__file__).resolve().parent.parent / "books"
 BASE = "https://izurietavarea.com/books/"
 MAIL = "hello@storefrontmastery.com"
+def ver(f):
+    """Content hash on asset links, so an update never meets a cached old file."""
+    return f + "?v=" + hashlib.md5((OUT / "assets" / f).read_bytes()).hexdigest()[:8]
+
 def e(s):
     """Escape, set curly apostrophes, and turn | into a chosen line break."""
     return html.escape(s.replace("'", "\u2019")).replace("|", "<br>")
@@ -49,7 +53,7 @@ def page(code):
          "inLanguage": ["en", "es"] if k == "rules" else "en", "image": f"{BASE}assets/img/{'rules-en' if k == 'rules' else k}.webp",
          "offers": {"@type": "Offer", "price": T["en"][k]["price"].strip("$"), "priceCurrency": "USD", "url": URL[k], "availability": "https://schema.org/InStock"}} for k in books]}
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
-    zhf = f'<link rel="stylesheet" href="{r}assets/zh.css">' if code == "zh" else ""
+    zhf = f'<link rel="stylesheet" href="{r}assets/{ver("zh.css")}">' if code == "zh" else ""
     soon = f'<p class="soon">{e(t["soon"])}</p>' if t.get("soon") else ""
     quote = f'<blockquote><p>{e(t["quote"])}</p><footer>{e(t["quote_by"])}</footer></blockquote>' if t.get("quote") else ""
     others = "" if solo else (f'<img class="f3" src="{r}assets/img/mavericks.webp" width="771" height="1199" alt="{e(t["cover_mav"])}">'
@@ -62,7 +66,7 @@ def page(code):
 <meta property="og:type" content="website"><meta property="og:title" content="{e(t["h1"])}"><meta property="og:description" content="{e(t["desc"])}"><meta property="og:url" content="{url}"><meta property="og:locale" content="{t["og_locale"]}"><meta property="og:image" content="{BASE}assets/img/og-{code}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffc42e"><link rel="icon" href="{r}assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="{r}assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{r}assets/books.css">{zhf}
+<link rel="stylesheet" href="{r}assets/{ver("books.css")}">{zhf}
 {"" if soon else f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'}</head>
 <body><a class="skip" href="#books">{e(t["skip"])}</a>
 <div class="hero">{scallop("#17130f","#f5f0e4",32)}
@@ -78,7 +82,7 @@ def page(code):
 <section class="end"><div class="wrap"><h2>{e(t["end_h"])}</h2><p>{e(t["end_p"])}</p><div class="acts"><a class="btn" href="{link(t,"rules")}" rel="noopener">{e(t["cta"])}</a><a class="more" href="#books">{e(t["cta2"])}</a></div></div></section></main>
 <footer class="foot"><div class="wrap"><p>{e(t["foot"])}</p><p>{e(t["contact"])} <a href="mailto:{MAIL}">{MAIL}</a></p></div></footer>
 <div class="bar" inert><span>{e(t["bar"])}</span><a class="btn" href="{link(t,"rules")}" rel="noopener">{e(t["bar_btn"])}</a></div>
-<script src="{r}assets/books.js" defer></script></body></html>
+<script src="{r}assets/{ver("books.js")}" defer></script></body></html>
 '''
 
 for c in T:
