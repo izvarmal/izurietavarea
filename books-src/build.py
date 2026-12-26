@@ -37,16 +37,19 @@ def front(t, k):
 <ul>{"".join(f"<li>{e(x)}</li>" for x in b["pts"])}</ul>{buy(t,k)}<p class="meta">{e(b["meta"])}</p></div></div>{lst}</article>'''
 
 def page(code):
-    t = T[code]; r = t["root"]; url = BASE + t["path"]
+    t = T[code]; books = [k for k in URL if k in t]; solo = len(books) == 1; r = t["root"]; url = BASE + t["path"]
     nav = "".join(f'<a href="{r or "./"}{T[c]["path"]}" lang="{HL[c]}" hreflang="{HL[c]}" aria-label="{full}"{" aria-current=page" if c == code else ""}>{lab}</a>' for c, lab, full in ORDER)
     alts = "".join(f'<link rel="alternate" hreflang="{HL[c]}" href="{BASE}{T[c]["path"]}">' for c, *_ in ORDER)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Book", "name": T["en"][k]["h"], "author": {"@type": "Person", "name": "Jaime J. Izurieta"}, "bookFormat": "https://schema.org/EBook",
          "inLanguage": ["en", "es"] if k == "rules" else "en", "image": f"{BASE}assets/img/{'rules-en' if k == 'rules' else k}.webp",
-         "offers": {"@type": "Offer", "price": T["en"][k]["price"].strip("$"), "priceCurrency": "USD", "url": URL[k], "availability": "https://schema.org/InStock"}} for k in URL]}
+         "offers": {"@type": "Offer", "price": T["en"][k]["price"].strip("$"), "priceCurrency": "USD", "url": URL[k], "availability": "https://schema.org/InStock"}} for k in books]}
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
     zhf = f'<link rel="stylesheet" href="{r}assets/zh.css">' if code == "zh" else ""
-    note = f'<p class="qnote">{e(t["quote_note"])}</p>' if t["quote_note"] else ""
+    quote = f'<blockquote><p>{e(t["quote"])}</p><footer>{e(t["quote_by"])}</footer></blockquote>' if t.get("quote") else ""
+    others = "" if solo else (f'<img class="f3" src="{r}assets/img/mavericks.webp" width="771" height="1199" alt="{e(t["cover_mav"])}">'
+        f'<img class="f2" src="{r}assets/img/guide.webp" width="800" height="1132" alt="{e(t["cover_guide"])}">')
+    pair = "" if solo else f'<div class="pair">{front(t,"guide")}{front(t,"mavericks")}</div>'
     return f'''<!doctype html>
 <html lang="{t["lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(t["title"]).replace("<br>","|")}</title><meta name="description" content="{e(t["desc"])}">
@@ -61,12 +64,11 @@ def page(code):
 <header class="wrap top"><p>{e(t["brand"])}</p><nav aria-label="{e(t["langs"])}">{nav}</nav></header>
 <main id="main"><section class="wrap hero-in"><div class="hero-t"><h1>{e(t["h1"])}</h1><p class="sub">{e(t["sub"])}</p>
 <div class="acts"><a class="btn hero-btn" href="{URL["rules"]}" rel="noopener">{e(t["cta"])}</a><a class="more" href="#books">{e(t["cta2"])}</a></div><p class="micro">{e(t["micro"])}</p></div>
-<div class="fan"><img class="f3" src="{r}assets/img/mavericks.webp" width="771" height="1199" alt="{e(t["cover_mav"])}"><img class="f2" src="{r}assets/img/guide.webp" width="800" height="1132" alt="{e(t["cover_guide"])}"><img class="f1" src="{r}assets/img/{t["rules_cover"]}.webp" width="800" height="1000" alt="{e(t["cover_rules"])}" fetchpriority="high"></div></section></div>
-<section class="pick" id="books"><div class="wrap"><h2>{e(t["pick_h"])}</h2><p class="lead">{e(t["pick_p"])}</p>{front(t,"rules")}<div class="pair">{front(t,"guide")}{front(t,"mavericks")}</div></div></section>
+<div class="fan{" solo" if solo else ""}">{others}<img class="f1" src="{r}assets/img/{t["rules_cover"]}.webp" width="800" height="1000" alt="{e(t["cover_rules"])}" fetchpriority="high"></div></section></div>
+<section class="pick" id="books"><div class="wrap"><h2>{e(t["pick_h"])}</h2><p class="lead">{e(t["pick_p"])}</p>{front(t,"rules")}{pair}</div></section>
 <section class="proof"><div class="wrap"><div class="proof-t"><h2>{e(t["proof_h"])}</h2><p>{e(t["proof_p"])}</p></div>
 <div class="ba"><figure><img src="{r}assets/img/deli-before.webp" width="824" height="824" loading="lazy" alt="{e(t["before_alt"])}"><figcaption>{e(t["before"])}</figcaption></figure><figure><img src="{r}assets/img/deli-after.webp" width="824" height="824" loading="lazy" alt="{e(t["after_alt"])}"><figcaption>{e(t["after"])}</figcaption></figure></div></div></section>
-<section class="who"><div class="wrap who-in"><img src="{r}assets/img/jaime.webp" width="640" height="728" loading="lazy" alt="{e(t["who_alt"])}"><div><h2>{e(t["who_h"])}</h2>{"".join(f"<p>{e(p)}</p>" for p in t["who_p"])}
-<blockquote><p>{e(t["quote"])}</p><footer>{e(t["quote_by"])}</footer>{note}</blockquote></div></div></section>
+<section class="who"><div class="wrap who-in"><img src="{r}assets/img/jaime.webp" width="640" height="728" loading="lazy" alt="{e(t["who_alt"])}"><div><h2>{e(t["who_h"])}</h2>{"".join(f"<p>{e(p)}</p>" for p in t["who_p"])}{quote}</div></div></section>
 <section class="faq"><div class="wrap faq-in"><h2>{e(t["faq_h"])}</h2><div>{faq}</div></div></section>
 <section class="end"><div class="wrap"><h2>{e(t["end_h"])}</h2><p>{e(t["end_p"])}</p><div class="acts"><a class="btn" href="{URL["rules"]}" rel="noopener">{e(t["cta"])}</a><a class="more" href="#books">{e(t["cta2"])}</a></div></div></section></main>
 <footer class="foot"><div class="wrap"><p>{e(t["foot"])}</p><p>{e(t["contact"])} <a href="mailto:{MAIL}">{MAIL}</a></p></div></footer>

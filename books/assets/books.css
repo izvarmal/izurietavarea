@@ -27,6 +27,7 @@ h1{font-size:clamp(3.1rem,7.7vw,6.3rem);line-height:.92;letter-spacing:-.015em}
 .sub{font-size:clamp(1.15rem,1.7vw,1.35rem);line-height:1.45;max-width:31em;margin:24px 0 26px}.micro{margin-top:12px;font-size:1rem}
 .fan{position:relative;aspect-ratio:1/1.02}.fan img{position:absolute;box-shadow:0 18px 34px rgb(23 19 15/.32)}
 .f1{width:54%;left:0;bottom:0;transform:rotate(-5deg)}.f2{width:45%;left:49%;top:0;transform:rotate(4deg)}.f1{z-index:2}.f3{width:38%;right:-3%;bottom:0;transform:rotate(9deg);z-index:1}
+.fan.solo .f1{width:76%;left:14%;bottom:3%;transform:rotate(4deg)}
 /* books as shopfronts */
 .pick{padding:88px 0 96px;scroll-margin-top:0}.lead{margin:14px 0 40px;font-size:1.25rem}
 .front{background:var(--bg);color:var(--fg);display:flex;flex-direction:column}
@@ -57,7 +58,7 @@ blockquote{margin:34px 0 0;padding-top:24px;border-top:3px solid var(--ink)}bloc
 :lang(en) blockquote>p:first-child::before{content:"“"}:lang(en) blockquote>p:first-child::after{content:"”"}
 :lang(es) blockquote>p:first-child::before{content:"«"}:lang(es) blockquote>p:first-child::after{content:"»"}
 :lang(zh) blockquote>p:first-child::before{content:"“"}:lang(zh) blockquote>p:first-child::after{content:"”"}
-blockquote footer{margin-top:12px;font-size:1rem}.qnote{font-size:.95rem}
+blockquote footer{margin-top:12px;font-size:1rem}
 /* faq */
 .faq{padding:0 0 96px}.faq-in{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:24px 64px}
 details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
